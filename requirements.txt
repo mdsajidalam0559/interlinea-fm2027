@@ -1,0 +1,11 @@
+glossing==1.0.9
+regex
+pandas
+pyarrow
+scikit-learn
+torch
+transformers
+huggingface_hub
+peft
+# GPU steps only:
+# vllm

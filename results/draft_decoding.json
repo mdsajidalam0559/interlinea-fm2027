@@ -1,0 +1,31 @@
+{
+ "note": "Core (preset uniform) on dev, leave-one-out, with the PolyGloss draft decoded greedily vs beam 4. Test submissions v4_* use beam-4 test drafts (v3_* had greedy test drafts for 1798/1806 sentences, mismatching dev). Recomputed 2 Dec 2026 on the data without the stand-alone NINJAL Ainu rows.",
+ "beam4": {
+  "git": 0.122,
+  "ain": 0.104,
+  "lez": 0.22,
+  "ntu": 0.054,
+  "nyb": 0.114,
+  "ami": 0.361,
+  "eve": 0.629,
+  "jya": 0.125,
+  "ckb": 0.733,
+  "tsu": 0.395,
+  "AVG_existing": 0.123,
+  "AVG_new": 0.449
+ },
+ "greedy": {
+  "git": 0.123,
+  "ain": 0.107,
+  "lez": 0.236,
+  "ntu": 0.054,
+  "nyb": 0.114,
+  "ami": 0.337,
+  "eve": 0.626,
+  "jya": 0.127,
+  "ckb": 0.767,
+  "tsu": 0.391,
+  "AVG_existing": 0.127,
+  "AVG_new": 0.45
+ }
+}

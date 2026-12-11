@@ -1,0 +1,19 @@
+{
+ "note": "Core (preset best) on dev, leave-one-out, PolyGloss draft with and without the consistency vote (fm27/consistency.py, share 0.8, count 5, pool = all dev and test drafts). Recomputed 3 Dec 2026.",
+ "without_vote": {
+  "ain": 0.091,
+  "eve": 0.629,
+  "jya": 0.125,
+  "nyb": 0.114,
+  "AVG_existing": 0.118,
+  "AVG_new": 0.449
+ },
+ "with_vote": {
+  "ain": 0.091,
+  "eve": 0.591,
+  "jya": 0.126,
+  "nyb": 0.116,
+  "AVG_existing": 0.118,
+  "AVG_new": 0.441
+ }
+}

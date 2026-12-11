@@ -1,0 +1,31 @@
+\section{Pitfalls in the Permitted Data}
+\label{sec:audit}
+
+We checked every permitted resource against the development and test inputs (counts:
+Appendix~\ref{app:audit}).
+
+\paragraph{P1: held-out rows inside the GlossLM file.}
+The corpus file linked from the task description is one unsplit training file that contains
+every development and test sentence of all seven SIGMORPHON 2023 languages with its gold
+glosses, recognisable only by an identifier prefix. Filtering by prefix is not sufficient,
+because SIGMORPHON itself repeats sentences across splits: 48.4\% of the Nyangbo test inputs
+of this task also occur in the official training split. We drop every GlossLM row whose
+identifier, transcription, gloss or segmentation matches a held-out sentence, keeping
+the official training splits.
+
+\paragraph{P2: two Ainu splits.}
+The Ainu development and test sets are the validation and test splits of the Fieldwork
+collection \citep{he-etal-2024-wav2gloss}, which PolyGloss adopts as its own splits. In the
+stand-alone NINJAL release, 534 of the 588 test identifiers are in the \emph{training}
+split; the organisers have since excluded it, and we no longer use it.
+
+\paragraph{P3: are development data held out from the draft model?}
+The released PolyGloss pre-training code concatenates the corpus's training and development
+splits and re-splits them 90/10. Replaying this on the corpus (gated; obtained for this audit only) places about
+90\% of the \existing{} and Japhug development sentences in the reconstructed training split, and the draft is better
+on them than on the validation tenth (Gitksan 0.224 against 0.388, Nyangbo 0.174 against 0.309, Japhug 0.130 against
+0.173; six languages jointly $p=.006$; Ainu no difference). This is consistent with training exposure, so
+development scores may be optimistic; the checkpoint's own training data remain unconfirmed. A probe on three
+SIGMORPHON languages outside the task agrees. Within each language, no test input occurs in the corpus's training
+data except Ainu formulae of 3--5 words and 21 Nyangbo and Lezgi sentences also in the official training files; five
+grammar examples quote parts of the Japhug test story; we drop the four among our references (Appendix~\ref{app:audit}).

@@ -1,0 +1,3 @@
+ST2027 Even (even1260) test transcriptions n=102 vs Fieldwork Even (even1259, n=2156 unique; all splits enter PolyGloss train per code): exact=0, sim>=0.9: 0, sim>=0.8: 0, max sim=0.519, median max-sim=0.355
+example ST: anton dabdərin mawutlaɟaktu saʃadu
+example FW: ničevo əwədiwə ničevo net

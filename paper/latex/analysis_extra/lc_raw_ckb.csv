@@ -1,0 +1,9 @@
+lang,system,k,seed,id,mer
+ckb,hybrid,0,0,mukri_sent_000,0.800000
+ckb,lexonly,0,0,mukri_sent_000,1.000000
+ckb,hybrid,0,0,mukri_sent_001,0.666667
+ckb,lexonly,0,0,mukri_sent_001,1.000000
+ckb,hybrid,1,0,mukri_sent_000,0.800000
+ckb,lexonly,1,0,mukri_sent_000,1.000000
+ckb,hybrid,1,0,mukri_sent_001,0.666667
+ckb,lexonly,1,0,mukri_sent_001,1.000000

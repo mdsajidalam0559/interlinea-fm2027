@@ -1,0 +1,105 @@
+\section{System}
+\label{sec:system}
+
+Figure~\ref{fig:pipeline} shows the pipeline (definitions:
+Appendix~\ref{app:formal}).
+
+\begin{figure}[t]
+\centering
+\renewcommand{\pipelineLLMstatus}{\LLMstatus}
+\input{figures_pro/pipeline}
+\caption{System overview. Core corrects the draft word by word from the reference sentences: a
+word with a trusted entry in the gated word lexicon~\pipenum{1} takes its gloss; otherwise the
+draft is kept, with known segments' glosses replaced~\pipenum{2} and, where marked, tags mapped~\pipenum{3}.
+Dashed: the LLM branch, which glosses unattested words for the marked languages. Bottom: three
+Amis words; circled numbers: the component behind each change.}
+\label{fig:pipeline}
+\end{figure}
+
+\subsection{Draft}
+\label{sec:draft}
+
+The draft comes from the released PolyGloss interleaved checkpoint, a ByT5-base-sized model of about 580M
+parameters \citep{xue-etal-2022-byt5,ginn-etal-2026-massively} that emits each morpheme's gloss
+followed by its segment in parentheses. We use it off the shelf, with the prompt template of
+its training code and beam search with four beams; Mukri Kurdish, unknown to the model, is prompted as
+Central Kurdish. For word $j$ it gives a gloss word $d_j$.
+
+\subsection{Word Lexicon}
+\label{sec:lexicon}
+
+From every glossed sentence whose transcription and gloss line have equally many words, we
+count how often each word form received each gloss (training rows with weight~1, or 0.2 for the four low-resource languages, whose training rows all
+come from other sources; development references weight~1). Let $G(w)$ be the glosses attested for $w$ and $g^\ast(w)$ the most
+frequent one; $w$ is \emph{trusted} if $g^\ast$ was seen at least $c_{\min}$ times with a share
+of at least $s_{\min}$. The output for word $j$ is
+\begin{equation}
+\label{eq:compose}
+\hat g_j=
+\begin{cases}
+g^\ast(w_j) & \text{if } w_j \text{ is trusted,}\\
+g^\ast(w_j) & \text{if } G(w_j)\neq\emptyset,\ d_j\notin G(w_j),\\
+\tau_\ell(d_j) & \text{otherwise,}
+\end{cases}
+\end{equation}
+where $\tau_\ell$ is the corrected draft of \S\ref{sec:transfer}--\ref{sec:convention}; case two overrides
+draft glosses the lexicon never saw.
+
+\subsection{Morpheme-Level Transfer}
+\label{sec:transfer}
+
+Words left to the draft keep its segmentation, but their morpheme glosses are checked against a
+morpheme lexicon built from the segmented references. If a draft segment is known in the same slot
+(prefix, stem or suffix) with a dominant gloss (share $\geq 0.6$) and the draft's gloss was
+\emph{never} seen for that segment, the lexicon's gloss is substituted (the draft's
+\emph{arrive} where the annotator has \emph{come}). Two token rules mimic corpus practice: a bare
+\code{?} is glossed \code{?} where the training data do so, and unglossed transcriber tokens
+(\code{XX}) are dropped.
+
+\subsection{Tag Mapping}
+\label{sec:convention}
+
+Where no same-source training split exists, the draft's tags follow other sources'
+conventions. We normalise letter case and person--number shorthands
+(\gtag{Gen}~$\rightarrow$~\gtag{GEN}, \gtag{3S}~$\rightarrow$~\gtag{3SG}) and learn
+substitutions by aligning the draft with the gold glosses of the reference sentences, position
+by position in words with equal morpheme counts: $x \rightarrow y$ is kept if $y$ is aligned with $x$ in
+$\geq$60\% of its occurrences and $x$ is no reference tag
+(\gtag{AV}~$\rightarrow$~\gtag{AF}).
+
+\subsection{One Rule for All Languages}
+\label{sec:compose}
+
+The settings depend on a language only through whether it has a same-source training split.
+Without one, tag mapping is switched on and every known word is trusted; transfer is on
+throughout (Appendix~\ref{app:config}). The gate thresholds are
+\begin{equation}
+\label{eq:rule}
+(c_{\min},s_{\min})=
+\begin{cases}
+(1,\ 0.9) & \text{with such a split,}\\
+(0,\ 0) & \text{without,}
+\end{cases}
+\end{equation}
+Ainu (its training split ruled out, P2) keeps the first case without transfer and without the second case of Eq.~\ref{eq:compose}, as selected by a rule fixed in advance (Appendix~\ref{app:tuning}).
+
+\subsection{LLM Branch}
+\label{sec:llm}
+
+For the four low-resource languages, the \newset{} main system keeps
+Core's gloss for every word attested in the reference sentences and takes the others from an open-weight LLM, Qwen3-32B \citep{qwen3} in a 4-bit AWQ quantisation \citep{lin-etal-2024-awq}
+(thinking mode off, greedy decoding), served with vLLM \citep{kwon-etal-2023-vllm} on two
+16\,GB T4 GPUs. One prompt per sentence contains: a card; \emph{all} other reference sentences
+of the language (no retrieval is needed at this size), followed by up to three other-source
+GlossLM sentences selected by TF--IDF similarity over character 2- to 5-grams; the lexicon's
+attested glosses for each word; public dictionary entries and candidate analyses (Appendix~\ref{app:evidence}) for
+unattested words; the translation; and the draft (Appendix~\ref{app:llmprompt}). If either line is not word-aligned with the transcription, the whole LLM line is kept (11 of 510 test sentences).
+
+\paragraph{Cards and what they have seen.}
+The card of the main system has two parts: a \emph{generic} part of grammar-derived statements
+that uses no development sentence, and an \emph{automatic} part extracted mechanically from the
+reference sentences (most frequent function words and lexical items with their glosses, and the
+tag inventory). Because the automatic part is computed from the references, it can be rebuilt inside
+any evaluation fold. Our first, \emph{hand-written} cards saw all development sentences and, for their
+vocabulary lists, the unlabelled test inputs; no submitted run uses them. Both were drafted with a
+closed LLM, as the rules allow (Ethical Considerations).

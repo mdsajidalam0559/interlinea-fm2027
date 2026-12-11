@@ -1,0 +1,66 @@
+{
+ "loo": {
+  "pooled": {
+   "ami": 0.3612,
+   "tsu": 0.3947,
+   "eve": 0.6291,
+   "ckb": 0.7333
+  },
+  "target_only": {
+   "ami": 0.3612,
+   "tsu": 0.3886,
+   "eve": 0.6291,
+   "ckb": 0.7333
+  },
+  "precedence": {
+   "ami": 0.3612,
+   "tsu": 0.3867,
+   "eve": 0.6291,
+   "ckb": 0.7333
+  }
+ },
+ "splithalf": {
+  "pooled": {
+   "ami": {
+    "core_random": 0.4267,
+    "hybrid_random": 0.4231,
+    "core_blocked": 0.4917,
+    "hybrid_blocked": 0.4432
+   },
+   "tsu": {
+    "core_random": 0.4928,
+    "hybrid_random": 0.4403,
+    "core_blocked": 0.5664,
+    "hybrid_blocked": 0.4988
+   }
+  },
+  "target_only": {
+   "ami": {
+    "core_random": 0.4222,
+    "hybrid_random": 0.4231,
+    "core_blocked": 0.4851,
+    "hybrid_blocked": 0.4432
+   },
+   "tsu": {
+    "core_random": 0.4436,
+    "hybrid_random": 0.4018,
+    "core_blocked": 0.4959,
+    "hybrid_blocked": 0.4509
+   }
+  },
+  "precedence": {
+   "ami": {
+    "core_random": 0.4267,
+    "hybrid_random": 0.4231,
+    "core_blocked": 0.4917,
+    "hybrid_blocked": 0.4432
+   },
+   "tsu": {
+    "core_random": 0.4466,
+    "hybrid_random": 0.4018,
+    "core_blocked": 0.5001,
+    "hybrid_blocked": 0.4515
+   }
+  }
+ }
+}

@@ -1,0 +1,17 @@
+{
+  "draft_dev": "preds/pg_zs_dev.jsonl",
+  "draft_test": "preds/pg_zs_test.jsonl",
+  "misalign": "keep",
+  "langs": {
+    "git": {"min_count": 1, "min_share": 0.8},
+    "ain": {"min_count": 1, "min_share": 0.6},
+    "lez": {"min_count": 1, "min_share": 0.8},
+    "ntu": {"min_count": 1, "min_share": 0.8},
+    "nyb": {"min_count": 1, "min_share": 0.6},
+    "ami": {"min_count": 0, "min_share": 0, "misalign": "align"},
+    "eve": {"min_count": 0, "min_share": 0},
+    "jya": {"min_count": 3, "min_share": 0.9},
+    "ckb": {"min_count": 0, "min_share": 0},
+    "tsu": {"min_count": 0, "min_share": 0}
+  }
+}

@@ -1,0 +1,8 @@
+Duplicates inside the original SIGMORPHON 2023 release (track2-uncovered), normalised transcription T / (T, gloss line)
+Arapaho | {'train': 39132, 'dev': 4892, 'test': 4892} | dev: T in train 619/4892 (12.7%), (T,G) in train 592 (12.1%) | test: T in train 606/4892 (12.4%), (T,G) in train 581 (11.9%) | test T in dev 366 (7.5%)
+Tsez | {'train': 3558, 'dev': 445, 'test': 445} | dev: T in train 2/445 (0.4%), (T,G) in train 1 (0.2%) | test: T in train 3/445 (0.7%), (T,G) in train 3 (0.7%) | test T in dev 1 (0.2%)
+Uspanteko | {'train': 9774, 'dev': 232, 'test': 633} | dev: T in train 67/232 (28.9%), (T,G) in train 65 (28.0%) | test: T in train 79/633 (12.5%), (T,G) in train 76 (12.0%) | test T in dev 62 (9.8%)
+Gitksan | {'train': 31, 'dev': 42, 'test': 37} | dev: T in train 0/42 (0.0%), (T,G) in train 0 (0.0%) | test: T in train 0/37 (0.0%), (T,G) in train 0 (0.0%) | test T in dev 0 (0.0%)
+Lezgi | {'train': 701, 'dev': 88, 'test': 87} | dev: T in train 32/88 (36.4%), (T,G) in train 31 (35.2%) | test: T in train 33/87 (37.9%), (T,G) in train 32 (36.8%) | test T in dev 3 (3.4%)
+Natugu | {'train': 791, 'dev': 99, 'test': 99} | dev: T in train 2/99 (2.0%), (T,G) in train 2 (2.0%) | test: T in train 0/99 (0.0%), (T,G) in train 0 (0.0%) | test T in dev 0 (0.0%)
+Nyangbo | {'train': 2100, 'dev': 263, 'test': 263} | dev: T in train 145/263 (55.1%), (T,G) in train 139 (52.9%) | test: T in train 132/263 (50.2%), (T,G) in train 128 (48.7%) | test T in dev 35 (13.3%)

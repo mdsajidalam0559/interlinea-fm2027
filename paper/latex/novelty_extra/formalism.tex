@@ -1,0 +1,118 @@
+% Formal statement of the method.  Requires \usepackage{amsmath,amssymb} (not yet in main.tex).
+% Checked line by line against fm27/morph_compose.py (predict_row, backoff, PRESETS["best"]/"uniform"),
+% fm27/lexicon.py (Lexicon.add/lookup, key), fm27/morph_lexicon.py (slots, MorphLexicon.transfer),
+% fm27/convention.py (Convention.fit_subs/apply) and glossing/eval.py (_error_rate).
+% About 0.55 column in \small; the three blocks (metric / decision rule / protocol) can be used separately.
+
+\paragraph{Notation.}
+A sentence of language $\ell$ is a sequence of transcription words $x=(w_1,\dots,w_n)$; its gloss
+line is $y=(g_1,\dots,g_n)$, one gloss word per transcription word. $\mu(y)$ denotes the sequence
+of morpheme glosses obtained by splitting every $g_j$ at \code{-} and \code{=}
+(punctuation-only tokens are removed first). The draft model returns, for each word, a gloss
+word $d_j=a_{j1}\!\cdots a_{jK}$ and a segmentation $m_{j1}\!\cdots m_{jK}$ with one segment per
+morpheme gloss. $R_\ell$ is the set of glossed sentences $(x,y)$ available for $\ell$, each with a weight
+$\alpha$ ($\alpha{=}1$ unless stated otherwise), and $r_\ell$ the number of those that share
+the test set's source (the \emph{reference sentences} of \S\ref{sec:data}).
+
+\paragraph{Metric.}
+With $\mathrm{Lev}$ the Levenshtein distance over morpheme glosses and $D_\ell$ the evaluated
+sentences of $\ell$,
+\begin{equation}
+\label{eq:mer}
+\begin{aligned}
+e(\hat y,y) &= \min\!\Bigl(1,\ \frac{\mathrm{Lev}\bigl(\mu(\hat y),\mu(y)\bigr)}{|\mu(y)|}\Bigr),\\
+\mathrm{MER}_\ell &= \frac{1}{|D_\ell|}\sum_{(x,y)\in D_\ell}\! e\bigl(\hat y(x),y\bigr),\\
+\mathrm{MER}_T &= \frac{1}{|T|}\sum_{\ell\in T}\mathrm{MER}_\ell ,
+\end{aligned}
+\end{equation}
+for a track $T$ of five languages. The clamp does not apply to an empty prediction, which the
+official scorer charges $|\mu(y)|$ (P4); we never output one.
+
+\paragraph{Word lexicon and gate.}
+Let $\kappa$ lower-case a word and strip discourse-transcription marks, and let
+$n_{x,y}(w,g)=|\{j:\kappa(x_j)=\kappa(w),\ y_j=g\}|$ for a sentence whose two lines have equally
+many words (0 otherwise). The lexicon is the weighted count
+\begin{equation}
+\label{eq:lex}
+N_\ell(w,g)=\sum_{(x,y,\alpha)\in R_\ell}\alpha\; n_{x,y}(w,g),
+\end{equation}
+with $G(w)=\{g: N_\ell(w,g)>0\}$, top gloss $g^\ast(w)=\arg\max_g N_\ell(w,g)$, count
+$c(w)=N_\ell(w,g^\ast)$ and share $s(w)=c(w)/\sum_g N_\ell(w,g)$. A known word is \emph{trusted}
+if $c(w)\ge c_{\min}$ and $s(w)\ge s_{\min}$.\footnote{If the draft has no gloss for some word of
+the sentence, every known word is trusted.} The output for word $j$ is
+\begin{equation}
+\label{eq:compose}
+\hat g_j=
+\begin{cases}
+g^\ast(w_j) & \text{if } w_j \text{ is trusted,}\\
+g^\ast(w_j) & \text{if } G(w_j)\neq\emptyset,\ d_j\notin G(w_j),\\
+\tau_\ell(d_j) & \text{else if the draft has a } d_j,\\
+\text{\code{???}} & \text{otherwise.}
+\end{cases}
+\end{equation}
+The second case covers ambiguous words (and words the draft left unglossed): the draft's gloss
+survives only if the references attest it for that word form.
+
+\paragraph{Morpheme-level transfer $\tau_\ell$.}
+Each morpheme of $d_j$ is assigned a slot $\pi_k\in\{\textsc{p},\textsc{s},\textsc{x}\}$:
+prefix before the first lexical (non-tag) gloss, stem, or suffix after it. Let $M_\ell(\pi,m,a)$
+be the weighted number of reference morphemes with form $m$ in slot $\pi$ glossed $a$,
+$a^\ast=\arg\max_a M_\ell(\pi_k,m_{jk},a)$ and $t$ its share of $\sum_a M_\ell(\pi_k,m_{jk},a)$.
+Then
+\begin{equation}
+\label{eq:transfer}
+\begin{aligned}
+a_{jk}\leftarrow a^\ast \iff{} & M_\ell(\pi_k,m_{jk},a^\ast)\ge 1,\ \ t\ge 0.6,\\
+ & M_\ell(\pi_k,m_{jk},a_{jk})=0 ,
+\end{aligned}
+\end{equation}
+i.e.\ a draft gloss is replaced only if the references know the segment in that slot and have
+\emph{never} seen the draft's gloss for it. Segmentation and separators are left as drafted.
+
+\paragraph{Tag mapping ($r_\ell<100$).}
+Let $I_\ell$ be the tags occurring in the same-source references and $\nu$ the format
+normalisation of \S\ref{sec:convention} (case, person--number shorthands). For reference
+sentences whose normalised draft and gold agree in word count, and words that agree in morpheme
+count, let $C_\ell(u,v)$ count the positions where draft morpheme $u$ faces gold morpheme $v$
+and at least one of them is a tag, and let $v^\ast(u)=\arg\max_v C_\ell(u,v)$. The mapping is
+\begin{equation}
+\label{eq:map}
+\rho_\ell(u)=
+\begin{cases}
+v^\ast(u) & \text{if } u\notin I_\ell,\ v^\ast(u)\neq u \text{ and}\\
+          & C_\ell(u,v^\ast)\ge 0.6\sum_v C_\ell(u,v),\\
+u & \text{otherwise,}
+\end{cases}
+\end{equation}
+and every draft morpheme is rewritten as $\rho_\ell(\nu(a_{jk}))$ before
+Eq.~\ref{eq:compose} is applied.
+
+\paragraph{One rule per track.}
+The settings depend on $\ell$ only through $r_\ell$:
+\begin{equation}
+\label{eq:rule}
+(c_{\min},s_{\min})=
+\begin{cases}
+(1,\ 0.9) & \text{if } r_\ell\ge 100,\\
+(0,\ 0) & \text{if } r_\ell<100 ,
+\end{cases}
+\end{equation}
+so that below 100 reference sentences every known word is trusted; tag mapping and the LLM are
+switched on exactly in that case. There, other-source rows of $\ell$ enter $N_\ell$ and $M_\ell$ with $\alpha=0.2$, and
+the final gloss of word $j$ is the LLM's, $\hat g_j^{\textsc{llm}}$, whenever the LLM returns a
+row for that word, and the draft's otherwise. Ainu is the one exception ($s_{\min}=0.6$,
+no transfer; \S\ref{sec:compose}).
+
+\paragraph{Evaluation protocol.}
+Let $f(x;R,\rho)$ be the system above. For a development sentence $(x_i,y_i)\in D_\ell$ we
+report
+\begin{equation}
+\label{eq:loo}
+\hat y_i=f\bigl(x_i;\ R^{\mathrm{tr}}_\ell\cup(D_\ell\setminus\{(x_i,y_i)\}),\ \rho_\ell^{(-i)}\bigr),
+\end{equation}
+where $R^{\mathrm{tr}}_\ell$ are the training rows of $\ell$ and $\rho_\ell^{(-i)}$ is fitted
+on $D_\ell\setminus\{(x_i,y_i)\}$. Hence $N_\ell$, $M_\ell$, $I_\ell$ and $C_\ell$ never contain
+the sentence being glossed, for \emph{all ten} languages, and the LLM prompt lists
+$D_\ell\setminus\{(x_i,y_i)\}$ only. The protocol does not cover text that was written from all
+of $D_\ell$ (the full language cards), nor the draft model's own training data (P3). The test
+system is $f(x;\,R^{\mathrm{tr}}_\ell\cup D_\ell,\ \rho_\ell)$.

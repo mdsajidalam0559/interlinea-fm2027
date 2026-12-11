@@ -1,0 +1,52 @@
+{
+ "ain": {
+  "train": 22,
+  "dev": 214,
+  "test": 588
+ },
+ "ami": {
+  "train": 18,
+  "dev": 10,
+  "test": 174
+ },
+ "ckb": {
+  "train": 0,
+  "dev": 2,
+  "test": 40
+ },
+ "eve": {
+  "train": 15,
+  "dev": 2,
+  "test": 102
+ },
+ "git": {
+  "train": 112,
+  "dev": 42,
+  "test": 37
+ },
+ "jya": {
+  "train": 3434,
+  "dev": 720,
+  "test": 271
+ },
+ "lez": {
+  "train": 1055,
+  "dev": 51,
+  "test": 53
+ },
+ "ntu": {
+  "train": 1185,
+  "dev": 99,
+  "test": 99
+ },
+ "nyb": {
+  "train": 1493,
+  "dev": 225,
+  "test": 248
+ },
+ "tsu": {
+  "train": 177,
+  "dev": 18,
+  "test": 194
+ }
+}

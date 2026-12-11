@@ -1,0 +1,505 @@
+{
+ "loo": {
+  "git": {
+   "draft": {
+    "MER": 0.2393
+   },
+   "lexicon": {
+    "MER": 0.1337,
+    "vs_draft": {
+     "words": 388,
+     "corrected": 61,
+     "changed_still_wrong": 9,
+     "damaged": 3
+    }
+   },
+   "transfer": {
+    "MER": 0.1221,
+    "vs_lexicon": {
+     "words": 388,
+     "changed_still_wrong": 9,
+     "corrected": 4,
+     "damaged": 4
+    }
+   },
+   "core": {
+    "MER": 0.1221,
+    "vs_transfer": {
+     "words": 388
+    }
+   },
+   "core+morph": {
+    "MER": 0.1284,
+    "vs_core": {
+     "words": 388,
+     "damaged": 13,
+     "changed_still_wrong": 9,
+     "corrected": 8
+    }
+   }
+  },
+  "ain": {
+   "draft": {
+    "MER": 0.0885
+   },
+   "lexicon": {
+    "MER": 0.0749,
+    "vs_draft": {
+     "words": 983,
+     "sentences_skipped": 1,
+     "corrected": 16,
+     "damaged": 3
+    }
+   },
+   "transfer": {
+    "MER": 0.0749,
+    "vs_lexicon": {
+     "words": 983,
+     "sentences_skipped": 1
+    }
+   },
+   "core": {
+    "MER": 0.0749,
+    "vs_transfer": {
+     "words": 983,
+     "sentences_skipped": 1
+    }
+   },
+   "core+morph": {
+    "MER": 0.126,
+    "vs_core": {
+     "words": 983,
+     "damaged": 50,
+     "sentences_skipped": 1,
+     "changed_still_wrong": 2,
+     "corrected": 7
+    }
+   }
+  },
+  "lez": {
+   "draft": {
+    "MER": 0.2724
+   },
+   "lexicon": {
+    "MER": 0.2329,
+    "vs_draft": {
+     "words": 345,
+     "sentences_skipped": 5,
+     "corrected": 25,
+     "damaged": 6,
+     "changed_still_wrong": 11
+    }
+   },
+   "transfer": {
+    "MER": 0.2203,
+    "vs_lexicon": {
+     "words": 345,
+     "sentences_skipped": 5,
+     "corrected": 7,
+     "changed_still_wrong": 5
+    }
+   },
+   "core": {
+    "MER": 0.2203,
+    "vs_transfer": {
+     "words": 345,
+     "sentences_skipped": 5
+    }
+   },
+   "core+morph": {
+    "MER": 0.2907,
+    "vs_core": {
+     "words": 345,
+     "damaged": 23,
+     "sentences_skipped": 5,
+     "corrected": 5,
+     "changed_still_wrong": 18
+    }
+   }
+  },
+  "ntu": {
+   "draft": {
+    "MER": 0.0816
+   },
+   "lexicon": {
+    "MER": 0.0632,
+    "vs_draft": {
+     "words": 1029,
+     "damaged": 4,
+     "corrected": 30,
+     "sentences_skipped": 4,
+     "changed_still_wrong": 5
+    }
+   },
+   "transfer": {
+    "MER": 0.0541,
+    "vs_lexicon": {
+     "words": 1029,
+     "damaged": 3,
+     "sentences_skipped": 4,
+     "corrected": 19,
+     "changed_still_wrong": 12
+    }
+   },
+   "core": {
+    "MER": 0.0541,
+    "vs_transfer": {
+     "words": 1029,
+     "sentences_skipped": 4
+    }
+   },
+   "core+morph": {
+    "MER": 0.0958,
+    "vs_core": {
+     "words": 1029,
+     "damaged": 53,
+     "corrected": 6,
+     "changed_still_wrong": 13,
+     "sentences_skipped": 4
+    }
+   }
+  },
+  "nyb": {
+   "draft": {
+    "MER": 0.1844
+   },
+   "lexicon": {
+    "MER": 0.123,
+    "vs_draft": {
+     "words": 949,
+     "changed_still_wrong": 16,
+     "corrected": 89,
+     "damaged": 15,
+     "sentences_skipped": 1
+    }
+   },
+   "transfer": {
+    "MER": 0.114,
+    "vs_lexicon": {
+     "words": 949,
+     "corrected": 9,
+     "changed_still_wrong": 6,
+     "damaged": 2,
+     "sentences_skipped": 1
+    }
+   },
+   "core": {
+    "MER": 0.114,
+    "vs_transfer": {
+     "words": 949,
+     "sentences_skipped": 1
+    }
+   },
+   "core+morph": {
+    "MER": 0.1942,
+    "vs_core": {
+     "words": 949,
+     "damaged": 103,
+     "changed_still_wrong": 34,
+     "corrected": 10,
+     "sentences_skipped": 1
+    }
+   }
+  },
+  "jya": {
+   "draft": {
+    "MER": 0.1393
+   },
+   "lexicon": {
+    "MER": 0.1256,
+    "vs_draft": {
+     "words": 5707,
+     "corrected": 199,
+     "damaged": 114,
+     "changed_still_wrong": 105,
+     "sentences_skipped": 6
+    }
+   },
+   "transfer": {
+    "MER": 0.1252,
+    "vs_lexicon": {
+     "words": 5707,
+     "corrected": 33,
+     "changed_still_wrong": 93,
+     "damaged": 42,
+     "sentences_skipped": 6
+    }
+   },
+   "core": {
+    "MER": 0.1252,
+    "vs_transfer": {
+     "words": 5707,
+     "sentences_skipped": 6
+    }
+   },
+   "core+morph": {
+    "MER": 0.2042,
+    "vs_core": {
+     "words": 5707,
+     "damaged": 565,
+     "corrected": 47,
+     "changed_still_wrong": 176,
+     "sentences_skipped": 6
+    }
+   }
+  },
+  "ami": {
+   "draft": {
+    "MER": 0.7855
+   },
+   "lexicon": {
+    "MER": 0.4202,
+    "vs_draft": {
+     "words": 69,
+     "changed_still_wrong": 2,
+     "corrected": 34,
+     "sentences_skipped": 1
+    }
+   },
+   "transfer": {
+    "MER": 0.3612,
+    "vs_lexicon": {
+     "words": 81,
+     "corrected": 4,
+     "changed_still_wrong": 1
+    }
+   },
+   "core": {
+    "MER": 0.3612,
+    "vs_transfer": {
+     "words": 81,
+     "changed_still_wrong": 8
+    }
+   },
+   "core+morph": {
+    "MER": 0.3612,
+    "vs_core": {
+     "words": 81
+    }
+   }
+  },
+  "tsu": {
+   "draft": {
+    "MER": 0.9672
+   },
+   "lexicon": {
+    "MER": 0.4111,
+    "vs_draft": {
+     "words": 180,
+     "corrected": 108,
+     "changed_still_wrong": 26,
+     "sentences_skipped": 5,
+     "damaged": 1
+    }
+   },
+   "transfer": {
+    "MER": 0.4035,
+    "vs_lexicon": {
+     "words": 215,
+     "corrected": 1,
+     "changed_still_wrong": 2,
+     "sentences_skipped": 3
+    }
+   },
+   "core": {
+    "MER": 0.3947,
+    "vs_transfer": {
+     "words": 215,
+     "changed_still_wrong": 9,
+     "sentences_skipped": 3
+    }
+   },
+   "core+morph": {
+    "MER": 0.3904,
+    "vs_core": {
+     "words": 215,
+     "changed_still_wrong": 1,
+     "sentences_skipped": 3,
+     "corrected": 1
+    }
+   }
+  },
+  "eve": {
+   "draft": {
+    "MER": 0.6291
+   },
+   "lexicon": {
+    "MER": 0.5907,
+    "vs_draft": {
+     "words": 14,
+     "changed_still_wrong": 2
+    }
+   },
+   "transfer": {
+    "MER": 0.5907,
+    "vs_lexicon": {
+     "words": 14,
+     "changed_still_wrong": 1
+    }
+   },
+   "core": {
+    "MER": 0.6291,
+    "vs_transfer": {
+     "words": 14,
+     "changed_still_wrong": 2
+    }
+   },
+   "core+morph": {
+    "MER": 0.6291,
+    "vs_core": {
+     "words": 14
+    }
+   }
+  },
+  "ckb": {
+   "draft": {
+    "MER": 0.7333
+   },
+   "lexicon": {
+    "MER": 0.7333,
+    "vs_draft": {
+     "words": 10
+    }
+   },
+   "transfer": {
+    "MER": 0.7333,
+    "vs_lexicon": {
+     "words": 10
+    }
+   },
+   "core": {
+    "MER": 0.7333,
+    "vs_transfer": {
+     "words": 10
+    }
+   },
+   "core+morph": {
+    "MER": 0.7333,
+    "vs_core": {
+     "words": 10
+    }
+   }
+  }
+ },
+ "halves": {
+  "ami": {
+   "random_draft": {
+    "MER": 0.7855
+   },
+   "random_lexicon": {
+    "MER": 0.4839,
+    "words": 207,
+    "corrected": 90,
+    "damaged": 3,
+    "sentences_skipped": 3,
+    "changed_still_wrong": 8
+   },
+   "random_transfer": {
+    "MER": 0.4289,
+    "words": 243,
+    "changed_still_wrong": 5,
+    "corrected": 10
+   },
+   "random_core": {
+    "MER": 0.4267,
+    "words": 243,
+    "changed_still_wrong": 18
+   },
+   "random_core+morph": {
+    "MER": 0.4267,
+    "words": 243
+   },
+   "blocked_draft": {
+    "MER": 0.7855
+   },
+   "blocked_lexicon": {
+    "MER": 0.5707,
+    "words": 69,
+    "corrected": 22,
+    "changed_still_wrong": 2,
+    "damaged": 1,
+    "sentences_skipped": 1
+   },
+   "blocked_transfer": {
+    "MER": 0.4917,
+    "words": 81,
+    "changed_still_wrong": 3,
+    "corrected": 4
+   },
+   "blocked_core": {
+    "MER": 0.4917,
+    "words": 81,
+    "corrected": 1,
+    "changed_still_wrong": 9
+   },
+   "blocked_core+morph": {
+    "MER": 0.4917,
+    "words": 81
+   }
+  },
+  "tsu": {
+   "random_draft": {
+    "MER": 0.9672
+   },
+   "random_lexicon": {
+    "MER": 0.5029,
+    "words": 540,
+    "corrected": 287,
+    "changed_still_wrong": 93,
+    "sentences_skipped": 15,
+    "damaged": 4
+   },
+   "random_transfer": {
+    "MER": 0.4967,
+    "words": 645,
+    "sentences_skipped": 9,
+    "corrected": 2,
+    "changed_still_wrong": 6
+   },
+   "random_core": {
+    "MER": 0.4928,
+    "words": 645,
+    "changed_still_wrong": 25,
+    "sentences_skipped": 9
+   },
+   "random_core+morph": {
+    "MER": 0.4894,
+    "words": 645,
+    "sentences_skipped": 9,
+    "corrected": 2,
+    "changed_still_wrong": 4
+   },
+   "blocked_draft": {
+    "MER": 0.9672
+   },
+   "blocked_lexicon": {
+    "MER": 0.5784,
+    "words": 180,
+    "corrected": 86,
+    "changed_still_wrong": 32,
+    "sentences_skipped": 5,
+    "damaged": 1
+   },
+   "blocked_transfer": {
+    "MER": 0.5707,
+    "words": 215,
+    "changed_still_wrong": 2,
+    "sentences_skipped": 3,
+    "corrected": 1
+   },
+   "blocked_core": {
+    "MER": 0.5664,
+    "words": 215,
+    "changed_still_wrong": 5,
+    "sentences_skipped": 3
+   },
+   "blocked_core+morph": {
+    "MER": 0.5579,
+    "words": 215,
+    "changed_still_wrong": 1,
+    "sentences_skipped": 3,
+    "corrected": 1
+   }
+  }
+ }
+}

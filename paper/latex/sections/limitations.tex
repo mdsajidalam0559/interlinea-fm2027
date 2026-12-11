@@ -1,0 +1,45 @@
+\section*{Limitations}
+
+\paragraph{Small and optimistic development sets.}
+The low-resource results rest on 10 (Amis), 18 (Tsou), 2 (Even) and 2 (Mukri Kurdish)
+sentences; the last two are glossed from one reference sentence each and support no
+conclusion, yet each weighs a fifth of the \newset{} average. Leave-one-out within one story
+overstates performance (0.361 against 0.472 in story order for Amis, 0.395 against 0.525 for
+Tsou), and all Amis and Tsou results, including the split-half comparison after which we defined the
+hybrid main system, are observations on 28 sentences of two stories. Most Japhug development sentences occur in
+GlossLM, and most development sentences fall in the draft model's reconstructed pre-training data (P3), so
+development scores of all PolyGloss-based systems may be optimistic; with training-only
+references Core shows no gain on Gitksan and a loss on Ainu. The candidate analyses added to the \newset{} main run
+were adopted on episodes built from ten Amis sentences; one sentence gives most of the gain, two of seven episodes
+worsen, and they are barely exercised on Tsou (4 of 72 prompts on the halves) and unvalidated for Even and Mukri Kurdish
+(Appendix~\ref{app:evidence}).
+
+\paragraph{Settings chosen on development data.}
+The gate thresholds and the grouping rule were chosen on the development data on which we
+report; a two-fold check on the five larger languages (before the Ainu ruling) changed scores by at most 0.003, but
+there is no second held-out set. The rule's grouping (same-source training split or not) is
+confounded with data size, and Gitksan, with 55 same-source training sentences, sits in the
+gated group only by that definition.
+
+\paragraph{Shallow lexical evidence.}
+The word lexicon maps whole word forms to whole glosses and resolves ambiguity by frequency;
+transfer only relabels segments the draft already found. Neither can analyse an unseen word
+that the draft segments wrongly; with small reference sets on known conventions the lexicon is
+harmful (Figure~\ref{fig:lc}), and on Ainu, with development references only, the one rule is worse than the draft (not significantly).
+
+\paragraph{Use of unlabelled test inputs.}
+The hand-written cards have vocabulary lists chosen after we had read the unlabelled test
+transcriptions, and an optional consistency vote (Appendix~\ref{app:tuning}) reads them automatically.
+No submitted run uses either. The surprise-track generic cards were drafted after their unlabelled test inputs had been read; words occurring only in those inputs were removed before use (Appendix~\ref{app:surprise}), which cannot rule out subtler influence.
+
+\paragraph{Segmentation and other metrics.}
+We optimise the gloss line and report MER only. Segmentations are not evaluated here: Core keeps the draft's
+segmentation, the LLM-alone run uses the LLM's, and the hybrid runs keep the draft's segmentation under glosses
+partly taken from the LLM, so for those words segmentation and gloss can disagree.
+
+\paragraph{Compute and reproducibility.}
+All experiments ran on free-tier cloud GPUs (two 16\,GB T4s) and one local GPU, except the surprise track (a rented machine with two 16\,GB A16s); we report single
+runs, and quantised LLM inference is not bit-reproducible. The generic card parts were drafted
+with a closed LLM, a step that cannot be reproduced exactly; the learning curves,
+training-only references and synthetic shift use the per-language settings, which differ from the
+main system in how misaligned draft lines are handled (identical for Amis and Tsou). Code, cards, predictions and every reported number are released with the paper (Appendix~\ref{app:repro}).

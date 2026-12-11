@@ -1,0 +1,82 @@
+\section{Experiments}
+\label{sec:experiments}
+
+\begin{table*}[t]
+\centering
+\caption{Development MER (lower is better), single runs; upper blocks leave-one-sentence-out.
+Tinted: main systems (Core; for the four low-resource languages the hybrid with candidate analyses and format repair, on episodes;
+halves rows: an earlier run without them, paired halves in Table~\ref{tab:halves-hints}). Bold: best value per column in the upper blocks,
+except columns that rest on two sentences (eve, ckb, \newset{}
+average). $^\dagger$Settings chosen per language on the evaluated data (Table~\ref{tab:config}). $^\ddagger$No
+development sentence among the references; per-language settings. $^\ast$Ainu setting of Table~\ref{tab:config}, chosen by a rule fixed in advance (Appendix~\ref{app:tuning}). Halves: lexicons, tag
+mapping and automatic card from one half of the story, scored on the other (random /
+blocked: first half against second). Parentheses: Core value (Japhug is not sent to the LLM).}
+\label{tab:main}\vspace{2pt}
+\small
+\setlength{\tabcolsep}{3.6pt}
+\begin{tabular}{@{}l rrrrr r @{\hspace{1em}} rrrrr r@{}}
+\toprule
+ & \multicolumn{6}{c}{\existing} & \multicolumn{6}{c}{\newset} \\
+\cmidrule(lr){2-7}\cmidrule(l){8-13}
+System & git & ain & lez & ntu & nyb & Avg & ami & eve & jya & ckb & tsu & Avg \\
+\midrule
+Draft (PolyGloss, off the shelf)    & .239 & .088 & .272 & .082 & .184 & .173 & .786 & .629 & .139 & .733 & .967 & .651 \\
+Word lexicon + draft$^\dagger$      & .153 & .091 & .222 & .064 & .125 & .131 & .386 & .629 & .127 & .733 & .407 & .456 \\
+Core, one rule                      & \best{.122} & .104 & .220 & \best{.054} & \best{.114} & .123 & \best{.361} & .629 & \best{.125} & .733 & .395 & .449 \\
+\rowcolor{fmCoreT}\textbf{Core}: one rule, Ainu adjusted$^\ast$ & \best{.122} & \best{.075} & .220 & \best{.054} & \best{.114} & \best{.117} & \best{.361} & .629 & \best{.125} & .733 & .395 & .449 \\
+Core, per-language settings$^\dagger$ & \best{.122} & .091 & \best{.207} & \best{.054} & \best{.114} & .118 & \best{.361} & .629 & \best{.125} & .733 & .395 & .449 \\
+\midrule
+LLM, no card                        & -- & -- & -- & -- & -- & -- & .466 & .665 & (.125) & .642 & \best{.341} & .448 \\
+LLM, generic card                   & -- & -- & -- & -- & -- & -- & .467 & .624 & (.125) & .517 & .358 & .418 \\
+\midrule
+\multicolumn{13}{@{}l}{\emph{Split halves of one story (left: Amis, right: Tsou; random / blocked; not comparable with LOO)}} \\
+Core                                & -- & -- & -- & -- & -- & -- & \multicolumn{2}{l}{.427 / .492} & -- & \multicolumn{2}{r}{.493 / .566} & -- \\
+LLM, generic + automatic card       & -- & -- & -- & -- & -- & -- & \multicolumn{2}{l}{.455 / .475} & -- & \multicolumn{2}{r}{.427 / .446} & -- \\
+Hybrid without candidate analyses (v7) & -- & -- & -- & -- & -- & -- & \multicolumn{2}{l}{.423 / .443} & -- & \multicolumn{2}{r}{.440 / .499} & -- \\
+\midrule
+\multicolumn{13}{@{}l}{\emph{Two-reference episodes (left: Amis, 7 episodes, 56 targets; right: Tsou, 7, 112)}} \\
+Core                                & -- & -- & -- & -- & -- & -- & \multicolumn{2}{l}{.553} & -- & \multicolumn{2}{r}{.800} & -- \\
+Hybrid without candidate analyses (v7) & -- & -- & -- & -- & -- & -- & \multicolumn{2}{l}{.512} & -- & \multicolumn{2}{r}{.669} & -- \\
+\rowcolor{fmLLMT}\textbf{Hybrid} + cand.\ analyses + repair (v9) & -- & -- & -- & -- & -- & -- & \multicolumn{2}{l}{.486} & -- & \multicolumn{2}{r}{.666} & -- \\
+\midrule
+\multicolumn{13}{@{}l}{\emph{Other protocols or leaky cards (not comparable with the rows above)}} \\
+Core, train-only references$^\ddagger$ & .231 & .147 & .207 & .056 & .113 & .151 & -- & -- & .129 & -- & -- & -- \\
+LLM, hand-written card (leaky) & -- & -- & -- & -- & -- & -- & .247 & .478 & (.125) & .592 & .299 & .348 \\
+\bottomrule
+\end{tabular}
+
+\end{table*}
+
+\paragraph{Core.}
+In Table~\ref{tab:main}, Core lowers the draft's MER from 0.173 to 0.117 on \existing{} and from 0.651 to 0.449 on
+\newset{}, significantly ($p<.01$, paired bootstrap; Appendix~\ref{app:significance}) for eight languages; Even and
+Mukri Kurdish are unchanged. Under the one rule Ainu, with development references only, is worse than the draft
+(0.104 against 0.088, $p=.09$); with the two Ainu changes of \S\ref{sec:compose} it scores 0.075 ($p=.002$).
+
+\paragraph{How optimistic is leave-one-out?}
+\emph{(i)}~With no development sentence among the references, the \existing{} average is
+0.151. Lezgi, Natugu and Nyangbo keep significant gains over the draft, but Gitksan (0.231,
+$p=.50$) shows none and Ainu gets worse (0.147): their LOO results come from the other development
+sentences, which will be references at test time. \emph{(ii)}~On Nyangbo, 122 of the 225
+development sentences also occur in the training rows; on the other 103 the gain is only 0.028
+($p=.045$). \emph{(iii)}~Glossing Amis and Tsou in story order is worse than LOO (Limitations).
+
+\paragraph{LLM and hybrid.}
+With hand-written cards the LLM looked far better than Core under LOO (Amis 0.247, Tsou
+0.299), but these cards were written from the sentences being glossed and overstate the gain by
+up to 0.220 MER (Appendix~\ref{app:extra}); with a generic card or none the difference is not
+significant ($p\geq.05$). We therefore build references and automatic card from one half of a story
+and score the other half. A rule fixed in advance for replacing Core by the LLM failed on Amis
+(Appendix~\ref{app:extra}); we then defined the \textbf{hybrid}, Core's gloss for attested words and the LLM's
+for the rest, and kept it after a re-run with a leak-free card because it was again at least as good as Core on both
+blocked splits (Amis 0.443 against 0.492, Tsou 0.499 against 0.566; significant for Tsou only). It ties the LLM alone
+on the mean of the four half-split cells. The main run adds candidate analyses of unattested words (\S\ref{sec:llm}), adopted
+on two-reference episodes by a rule fixed in advance. The Amis gain is fragile (95\% interval up to $+$0.001, 62\%
+from one sentence) but held on the original halves (blocked 0.443 to 0.432); Tsou is barely exercised
+(Appendix~\ref{app:evidence}).
+
+\paragraph{Submissions.}
+\label{sec:submissions}
+Main run \code{v9\_main} (Figure~\ref{fig:pipeline}): \textbf{Core} (Ainu adjusted) for \existing{}; for \newset{}, Core for Japhug and
+the hybrid with candidate analyses and format repair (Appendix~\ref{app:repair}) for the four low-resource languages. At test time the development sets
+join the references. Contrastive runs: the main run without format repair (\code{v8\_main}), Core alone, Core under the one rule, the LLM alone, the hybrid without candidate analyses (\code{v7\_main}), and the hybrid with the LLM in thinking mode. Surprise track: App.~\ref{app:surprise}.

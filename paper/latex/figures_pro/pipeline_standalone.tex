@@ -1,0 +1,13 @@
+% Stand-alone build of the single-column pipeline figure, with the paper's fonts:
+%   cd paper/figures_pro && pdflatex pipeline_standalone.tex
+\documentclass[11pt,border=1pt]{standalone}
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{tikz}
+\newcommand{\figprodir}{}
+\input{fmstyle}
+\begin{document}
+\input{pipeline}
+\end{document}

@@ -1,0 +1,292 @@
+\begin{thebibliography}{33}
+\providecommand{\natexlab}[1]{#1}
+
+\bibitem[{Almendra et~al.(2026)Almendra, Bisazza, Gutierrez, and
+  Hasler}]{almendra-etal-2026-resources}
+Ana{\'i}s Almendra, Arianna Bisazza, Claudio Gutierrez, and Felipe Hasler.
+  2026.
+\newblock \href {https://doi.org/10.18653/v1/2026.americasnlp-6.6} {What
+  resources matter for interlinear glossing? using {LLM}s and {RAG} for the
+  low-resource {M}apudungun language}.
+\newblock In \emph{Proceedings of the Sixth Workshop on {NLP} for Indigenous
+  Languages of the {A}mericas ({A}mericas{NLP})}, pages 64--73, San Diego,
+  California, USA. Association for Computational Linguistics.
+
+\bibitem[{Alper et~al.(2026)Alper, Rice, Shandilya, Palmer, and
+  Levin}]{alper2026cwompmorphemerepresentationlearning}
+Morris Alper, Enora Rice, Bhargav Shandilya, Alexis Palmer, and Lori Levin.
+  2026.
+\newblock \href {https://arxiv.org/abs/2603.18184} {{CWoMP}: Morpheme
+  representation learning for interlinear glossing}.
+\newblock \emph{Preprint}, arXiv:2603.18184.
+
+\bibitem[{Asadpour et~al.(2025)Asadpour, Okabe, and
+  Fraser}]{asadpour-etal-2025-practical}
+Hiwa Asadpour, Shu Okabe, and Alexander Fraser. 2025.
+\newblock \href {https://aclanthology.org/2025.fieldmatters-1.6/} {A practical
+  tool to help automate interlinear glossing: a study on {M}ukr{\={i}}
+  {K}urdish}.
+\newblock In \emph{Proceedings of the Fourth Workshop on {NLP} Applications to
+  Field Linguistics}, pages 65--75, Vienna, Austria. Association for
+  Computational Linguistics.
+
+\bibitem[{Dodge et~al.(2021)Dodge, Sap, Marasovi{\'c}, Agnew, Ilharco,
+  Groeneveld, Mitchell, and Gardner}]{dodge-etal-2021-documenting}
+Jesse Dodge, Maarten Sap, Ana Marasovi{\'c}, William Agnew, Gabriel Ilharco,
+  Dirk Groeneveld, Margaret Mitchell, and Matt Gardner. 2021.
+\newblock \href {https://doi.org/10.18653/v1/2021.emnlp-main.98} {Documenting
+  large webtext corpora: A case study on the colossal clean crawled corpus}.
+\newblock In \emph{Proceedings of the 2021 Conference on Empirical Methods in
+  Natural Language Processing}, pages 1286--1305, Online and Punta Cana,
+  Dominican Republic. Association for Computational Linguistics.
+
+\bibitem[{Edelman and Dodykhudoeva(2009)}]{edelman-dodykhudoeva-2009-shughni}
+D.~I. Edelman and Leila~R. Dodykhudoeva. 2009.
+\newblock Shughni.
+\newblock In Gernot Windfuhr, editor, \emph{The {I}ranian Languages}, pages
+  787--824. Routledge, London.
+
+\bibitem[{Elsner and Liu(2025)}]{elsner-liu-2025-prompt}
+Micha Elsner and David Liu. 2025.
+\newblock \href {https://doi.org/10.18653/v1/2025.sigmorphon-main.1} {Prompt
+  and circumstance: A word-by-word {LLM} prompting approach to interlinear
+  glossing for low-resource languages}.
+\newblock In \emph{Proceedings of the 22nd {SIGMORPHON} workshop on
+  Computational Morphology, Phonology, and Phonetics}, pages 1--14,
+  Albuquerque, New Mexico, USA. Association for Computational Linguistics.
+
+\bibitem[{Fey(1986)}]{fey-1986-amis}
+Virginia Fey. 1986.
+\newblock \emph{Amis Dictionary}.
+\newblock The Bible Society in the Republic of China, Taipei.
+
+\bibitem[{Ginn et~al.(2024{\natexlab{a}})Ginn, Hulden, and
+  Palmer}]{ginn-etal-2024-teach}
+Michael Ginn, Mans Hulden, and Alexis Palmer. 2024{\natexlab{a}}.
+\newblock \href {https://doi.org/10.18653/v1/2024.findings-emnlp.337} {Can we
+  teach language models to gloss endangered languages?}
+\newblock In \emph{Findings of the {A}ssociation for {C}omputational
+  {L}inguistics: {EMNLP} 2024}, pages 5861--5876, Miami, Florida, USA.
+  Association for Computational Linguistics.
+
+\bibitem[{Ginn et~al.(2023)Ginn, Moeller, Palmer, Stacey, Nicolai, Hulden, and
+  Silfverberg}]{ginn-etal-2023-findings}
+Michael Ginn, Sarah Moeller, Alexis Palmer, Anna Stacey, Garrett Nicolai, Mans
+  Hulden, and Miikka Silfverberg. 2023.
+\newblock \href {https://doi.org/10.18653/v1/2023.sigmorphon-1.20} {Findings of
+  the {SIGMORPHON} 2023 shared task on interlinear glossing}.
+\newblock In \emph{Proceedings of the 20th {SIGMORPHON} workshop on
+  Computational Research in Phonetics, Phonology, and Morphology}, pages
+  186--201, Toronto, Canada. Association for Computational Linguistics.
+
+\bibitem[{Ginn et~al.(2024{\natexlab{b}})Ginn, Tjuatja, He, Rice, Neubig,
+  Palmer, and Levin}]{ginn-etal-2024-glosslm}
+Michael Ginn, Lindia Tjuatja, Taiqi He, Enora Rice, Graham Neubig, Alexis
+  Palmer, and Lori Levin. 2024{\natexlab{b}}.
+\newblock \href {https://doi.org/10.18653/v1/2024.emnlp-main.683} {{G}loss{LM}:
+  A massively multilingual corpus and pretrained model for interlinear glossed
+  text}.
+\newblock In \emph{Proceedings of the 2024 Conference on Empirical Methods in
+  Natural Language Processing}, pages 12267--12286, Miami, Florida, USA.
+  Association for Computational Linguistics.
+
+\bibitem[{Ginn et~al.(2026)Ginn, Tjuatja, Rice, Marashian, Valentini, Xu,
+  Neubig, and Palmer}]{ginn-etal-2026-massively}
+Michael Ginn, Lindia Tjuatja, Enora Rice, Ali Marashian, Maria Valentini,
+  Jasmine Xu, Graham Neubig, and Alexis Palmer. 2026.
+\newblock \href {https://doi.org/10.18653/v1/2026.acl-long.1657} {Massively
+  multilingual joint segmentation and glossing}.
+\newblock In \emph{Proceedings of the 64th Annual Meeting of the {A}ssociation
+  for {C}omputational {L}inguistics (Volume 1: Long Papers)}, pages
+  35806--35820, San Diego, California, United States. Association for
+  Computational Linguistics.
+
+\bibitem[{He et~al.(2024)He, Choi, Tjuatja, Robinson, Shi, Watanabe, Neubig,
+  Mortensen, and Levin}]{he-etal-2024-wav2gloss}
+Taiqi He, Kwanghee Choi, Lindia Tjuatja, Nathaniel Robinson, Jiatong Shi,
+  Shinji Watanabe, Graham Neubig, David Mortensen, and Lori Levin. 2024.
+\newblock \href {https://doi.org/10.18653/v1/2024.acl-long.34} {{W}av2{G}loss:
+  Generating interlinear glossed text from speech}.
+\newblock In \emph{Proceedings of the 62nd Annual Meeting of the {A}ssociation
+  for {C}omputational {L}inguistics (Volume 1: Long Papers)}, pages 568--582,
+  Bangkok, Thailand. Association for Computational Linguistics.
+
+\bibitem[{He et~al.(2023)He, Tjuatja, Robinson, Watanabe, Mortensen, Neubig,
+  and Levin}]{he-etal-2023-sigmorefun}
+Taiqi He, Lindia Tjuatja, Nathaniel Robinson, Shinji Watanabe, David~R.
+  Mortensen, Graham Neubig, and Lori Levin. 2023.
+\newblock \href {https://doi.org/10.18653/v1/2023.sigmorphon-1.22}
+  {{S}ig{M}ore{F}un submission to the {SIGMORPHON} shared task on interlinear
+  glossing}.
+\newblock In \emph{Proceedings of the 20th {SIGMORPHON} workshop on
+  Computational Research in Phonetics, Phonology, and Morphology}, pages
+  209--216, Toronto, Canada. Association for Computational Linguistics.
+
+\bibitem[{Hu et~al.(2022)Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, and
+  Chen}]{hu-etal-2022-lora}
+Edward~J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean
+  Wang, Lu~Wang, and Weizhu Chen. 2022.
+\newblock {LoRA}: Low-rank adaptation of large language models.
+\newblock In \emph{International Conference on Learning Representations}.
+
+\bibitem[{Jacques(2021)}]{jacques-2021-grammar}
+Guillaume Jacques. 2021.
+\newblock \emph{A Grammar of {Japhug}}.
+\newblock Number~1 in Comprehensive Grammar Library. Language Science Press,
+  Berlin.
+
+\bibitem[{Kwon et~al.(2023)Kwon, Li, Zhuang, Sheng, Zheng, Yu, Gonzalez, Zhang,
+  and Stoica}]{kwon-etal-2023-vllm}
+Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, Ying Sheng, Lianmin Zheng, Cody~Hao Yu,
+  Joseph~E. Gonzalez, Hao Zhang, and Ion Stoica. 2023.
+\newblock \href {https://doi.org/10.1145/3600006.3613165} {Efficient memory
+  management for large language model serving with {PagedAttention}}.
+\newblock In \emph{Proceedings of the 29th Symposium on Operating Systems
+  Principles}, pages 611--626. ACM.
+
+\bibitem[{Lewis and Xia(2010)}]{lewis-xia-2010-odin}
+William~D. Lewis and Fei Xia. 2010.
+\newblock \href {https://doi.org/10.1093/llc/fqq006} {Developing {ODIN}: A
+  multilingual repository of annotated language data for hundreds of the
+  world's languages}.
+\newblock \emph{Literary and Linguistic Computing}, 25(3):303--319.
+
+\bibitem[{Liang et~al.(2026)Liang, Mawkanuli, and
+  Levow}]{liang-etal-2026-hybrid}
+Siyu Liang, Talant Mawkanuli, and Gina-Anne Levow. 2026.
+\newblock \href {https://doi.org/10.18653/v1/2026.fieldmatters-1.3} {Hybrid
+  neural-{LLM} pipeline for morphological glossing in endangered language
+  documentation: A case study of {J}ungar {T}uvan}.
+\newblock In \emph{Proceedings of the Fifth Workshop on {NLP} Applications to
+  Field Linguistics}, pages 16--30, Rabat, Morocco. Association for
+  Computational Linguistics.
+
+\bibitem[{Lin et~al.(2024)Lin, Tang, Tang, Yang, Chen, Wang, Xiao, Dang, Gan,
+  and Han}]{lin-etal-2024-awq}
+Ji~Lin, Jiaming Tang, Haotian Tang, Shang Yang, Wei-Ming Chen, Wei-Chen Wang,
+  Guangxuan Xiao, Xingyu Dang, Chuang Gan, and Song Han. 2024.
+\newblock \href
+  {https://proceedings.mlsys.org/paper_files/paper/2024/file/42a452cbafa9dd64e9ba4aa95cc1ef21-Paper-Conference.pdf}
+  {{AWQ}: Activation-aware weight quantization for on-device {LLM} compression
+  and acceleration}.
+\newblock In \emph{Proceedings of Machine Learning and Systems}, volume~6,
+  pages 87--100.
+
+\bibitem[{Magar and Schwartz(2022)}]{magar-schwartz-2022-data}
+Inbal Magar and Roy Schwartz. 2022.
+\newblock \href {https://doi.org/10.18653/v1/2022.acl-short.18} {Data
+  contamination: From memorization to exploitation}.
+\newblock In \emph{Proceedings of the 60th Annual Meeting of the {A}ssociation
+  for {C}omputational {L}inguistics (Volume 2: Short Papers)}, pages 157--165,
+  Dublin, Ireland. Association for Computational Linguistics.
+
+\bibitem[{Malchukov(1995)}]{malchukov-1995-even}
+Andrej~L. Malchukov. 1995.
+\newblock \emph{Even}.
+\newblock Number~12 in Languages of the World/Materials. Lincom Europa,
+  M{\"u}nchen.
+
+\bibitem[{Nakagawa et~al.(2016)Nakagawa, Bugaeva, Kobayashi, and
+  Yoshikawa}]{nakagawa-etal-2016-ainu}
+Hiroshi Nakagawa, Anna Bugaeva, Miki Kobayashi, and Yoshimi Yoshikawa. 2016.
+\newblock \href {https://ainu.ninjal.ac.jp/folklore/} {A glossed audio corpus
+  of {A}inu folklore}.
+\newblock National Institute for Japanese Language and Linguistics (NINJAL);
+  online corpus, updated since.
+
+\bibitem[{Nordhoff and Kr{\"a}mer(2022)}]{nordhoff-kramer-2022-imtvault}
+Sebastian Nordhoff and Thomas Kr{\"a}mer. 2022.
+\newblock \href {https://aclanthology.org/2022.ldl-1.3/} {{IMTV}ault:
+  Extracting and enriching low-resource language interlinear glossed text from
+  grammatical descriptions and typological survey articles}.
+\newblock In \emph{Proceedings of the 8th Workshop on Linked Data in
+  Linguistics within the 13th Language Resources and Evaluation Conference},
+  pages 17--25, Marseille, France. European Language Resources Association.
+
+\bibitem[{{\"O}pengin(2016)}]{opengin-2016-mukri}
+Ergin {\"O}pengin. 2016.
+\newblock \emph{The {M}ukri Variety of {C}entral {K}urdish: Grammar, Texts, and
+  Lexicon}.
+\newblock Number~40 in Beitr{\"a}ge zur {I}ranistik. Reichert, Wiesbaden.
+
+\bibitem[{Pakendorf and Aralova(2020)}]{pakendorf-aralova-2020-even}
+Brigitte Pakendorf and Natalia Aralova. 2020.
+\newblock \href {https://doi.org/10.1093/oso/9780198804628.003.0019} {Even and
+  the {N}orthern {T}ungusic languages}.
+\newblock In Martine Robbeets and Alexander Savelyev, editors, \emph{The
+  {O}xford Guide to the {T}ranseurasian Languages}, pages 288--304. Oxford
+  University Press.
+
+\bibitem[{Rice et~al.(2025)Rice, von~der Wense, and
+  Palmer}]{rice-etal-2025-interdisciplinary}
+Enora Rice, Katharina von~der Wense, and Alexis Palmer. 2025.
+\newblock \href {https://doi.org/10.18653/v1/2025.emnlp-main.568}
+  {Interdisciplinary research in conversation: A case study in computational
+  morphology for language documentation}.
+\newblock In \emph{Proceedings of the 2025 Conference on Empirical Methods in
+  Natural Language Processing}, pages 11273--11285, Suzhou, China. Association
+  for Computational Linguistics.
+
+\bibitem[{Sainz et~al.(2023)Sainz, Campos, Garc{\'i}a-Ferrero, Etxaniz,
+  de~Lacalle, and Agirre}]{sainz-etal-2023-nlp}
+Oscar Sainz, Jon Campos, Iker Garc{\'i}a-Ferrero, Julen Etxaniz, Oier~Lopez
+  de~Lacalle, and Eneko Agirre. 2023.
+\newblock \href {https://doi.org/10.18653/v1/2023.findings-emnlp.722} {{NLP}
+  evaluation in trouble: On the need to measure {LLM} data contamination for
+  each benchmark}.
+\newblock In \emph{Findings of the {A}ssociation for {C}omputational
+  {L}inguistics: {EMNLP} 2023}, pages 10776--10787, Singapore. Association for
+  Computational Linguistics.
+
+\bibitem[{Shandilya and Palmer(2025)}]{shandilya-palmer-2025-boosting}
+Bhargav Shandilya and Alexis Palmer. 2025.
+\newblock \href {https://aclanthology.org/2025.coling-main.499/} {Boosting the
+  capabilities of compact models in low-data contexts with large language
+  models and retrieval-augmented generation}.
+\newblock In \emph{Proceedings of the 31st International Conference on
+  Computational Linguistics}, pages 7470--7483, Abu Dhabi, UAE. Association for
+  Computational Linguistics.
+
+\bibitem[{Stachowski and Menz(1998)}]{stachowski-menz-1998-yakut}
+Marek Stachowski and Astrid Menz. 1998.
+\newblock Yakut.
+\newblock In Lars Johanson and {\'E}va~{\'A}gnes Csat{\'o}, editors, \emph{The
+  {T}urkic Languages}, pages 417--433. Routledge, London.
+
+\bibitem[{Thackston(2006)}]{thackston-2006-sorani}
+Wheeler~M. Thackston. 2006.
+\newblock Sorani {K}urdish: A reference grammar with selected readings.
+\newblock Harvard University, online edition.
+
+\bibitem[{Xue et~al.(2022)Xue, Barua, Constant, Al-Rfou, Narang, Kale, Roberts,
+  and Raffel}]{xue-etal-2022-byt5}
+Linting Xue, Aditya Barua, Noah Constant, Rami Al-Rfou, Sharan Narang, Mihir
+  Kale, Adam Roberts, and Colin Raffel. 2022.
+\newblock \href {https://doi.org/10.1162/tacl_a_00461} {{B}y{T}5: Towards a
+  token-free future with pre-trained byte-to-byte models}.
+\newblock \emph{Transactions of the Association for Computational Linguistics},
+  10:291--306.
+
+\bibitem[{Yang et~al.(2025)Yang, Li, Yang, Zhang, Hui, Zheng, Yu, Gao, Huang,
+  Lv, Zheng, Liu, Zhou, Huang, Hu, Ge, Wei, Lin, Tang, Yang, Tu, Zhang, Yang,
+  Yang, Zhou, Zhou, Lin, Dang, Bao, Yang, Yu, Deng, Li, Xue, Li, Zhang, Wang,
+  Zhu, Men, Gao, Liu, Luo, Li, Tang, Yin, Ren, Wang, Zhang, Ren, Fan, Su,
+  Zhang, Zhang, Wan, Liu, Wang, Cui, Zhang, Zhou, and Qiu}]{qwen3}
+An~Yang, Anfeng Li, Baosong Yang, Beichen Zhang, Binyuan Hui, Bo~Zheng, Bowen
+  Yu, Chang Gao, Chengen Huang, Chenxu Lv, Chujie Zheng, Dayiheng Liu, Fan
+  Zhou, Fei Huang, Feng Hu, Hao Ge, Haoran Wei, Huan Lin, Jialong Tang, and 41
+  others. 2025.
+\newblock \href {https://arxiv.org/abs/2505.09388} {Qwen3 technical report}.
+\newblock \emph{Preprint}, arXiv:2505.09388.
+
+\bibitem[{Yang et~al.(2024)Yang, Nicolai, and
+  Silfverberg}]{yang-etal-2024-multiple}
+Changbing Yang, Garrett Nicolai, and Miikka Silfverberg. 2024.
+\newblock \href {https://doi.org/10.18653/v1/2024.emnlp-main.261} {Multiple
+  sources are better than one: Incorporating external knowledge in low-resource
+  glossing}.
+\newblock In \emph{Proceedings of the 2024 Conference on Empirical Methods in
+  Natural Language Processing}, pages 4537--4552, Miami, Florida, USA.
+  Association for Computational Linguistics.
+
+\end{thebibliography}

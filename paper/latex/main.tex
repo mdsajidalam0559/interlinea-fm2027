@@ -1,0 +1,99 @@
+\documentclass[11pt]{article}
+
+% Shared-task system descriptions are NOT anonymised -> "final" option.
+\usepackage[final]{acl}
+
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{xcolor}
+\usepackage{tipa}
+\usepackage{amsmath,amssymb}
+\usepackage{array}
+\usepackage{colortbl}
+\usepackage{float}
+\usepackage{dblfloatfix}
+\usepackage{balance}
+\usepackage{tikz}
+\input{figures_pro/fmstyle}
+
+% ---- macros ---------------------------------------------------------------
+% Every pending number / fact is wrapped in \tbd so it shows up in red and can be grepped.
+\newcommand{\tbd}[1][TBD]{\textcolor{red}{\textbf{#1}}}
+% Official test scores: keep \testscoresfalse until the organisers' final per-language scores are inserted
+% (abstract, Conclusion, Appendix I); then set \testscorestrue and replace the \tbd values.
+\newif\iftestscores \testscoresfalse
+\newcommand{\gl}[1]{\textsc{\MakeLowercase{#1}}}  % gloss abbreviation in small caps (Leipzig style), for examples
+% Status of the LLM branch in Figure 1.
+\newcommand{\LLMstatus}{for unattested words}
+\newcommand{\gtag}[1]{\texttt{#1}}             % gloss tag verbatim, as it appears in the data
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\existing}{\texttt{existing\_set}}
+\newcommand{\newset}{\texttt{new\_set}}
+\newcommand{\best}[1]{\textbf{#1}}
+
+\title{Interlinea at the Field Matters 2027 Shared Task:\\
+Training-Free Annotator Adaptation of a Pretrained Multilingual Glosser}
+
+\author{Md Sajid Alam \\
+  Independent Researcher \\
+  {\small\texttt{mdsajidalam0559@gmail.com}} \And
+  Tamim Ahmad \\
+  Mechanical Engineering \\
+  IIT Kharagpur \\
+  {\small\texttt{\tbd[email]}} \And
+  Nematullah Warsi \\
+  Agricultural \& Food Engineering \\
+  IIT Kharagpur \\
+  {\small\texttt{\tbd[email]}}}
+
+\AtBeginDocument{\hypersetup{pdftitle={Interlinea at the Field Matters 2027 Shared Task: Training-Free Annotator Adaptation of a Pretrained Multilingual Glosser},
+  pdfauthor={Md Sajid Alam, Tamim Ahmad, Nematullah Warsi}}}
+\raggedbottom  % avoids stretched inter-paragraph space in columns that end before a heading or float
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A glossing system must learn the annotator's label strings as well as the language. In our Field Matters 2027
+Shared Task submissions (both tracks and the optional surprise track), we study when a few of the annotator's sentences help a released glosser, PolyGloss, when they harm it, and
+why. A training-free layer, \emph{Core}, corrects the model's draft from reference
+sentences with a gated word lexicon, morpheme-level gloss transfer and a learned tag mapping; it lowers
+leave-one-out development morpheme error rate (MER) from 0.173 to 0.117 (\existing{}) and from 0.651 to 0.449
+(\newset{}). On Tsou, 17 sentences from the test story's source lower MER from 0.858 to 0.389, while 177 sentences
+from other sources raise it to 0.915. Same-source sentences repair tag naming, but segmentation only for recurring word forms;
+lexicon support flags words to check. For the four languages with
+almost no annotated data, a hybrid takes Core's gloss for words attested in the references and an
+open-weight LLM's for the rest; it beats Core on held-out halves of an Amis and a Tsou story (0.443 against 0.492,
+0.499 against 0.566). Our main run adds candidate analyses of unattested words to the LLM prompt, a small, unstable gain
+on Amis (0.512 to 0.486). We also document data pitfalls.\iftestscores{} Test MER: \tbd[0.XXX] (\existing{}) and \tbd[0.XXX] (\newset{}).\fi
+\end{abstract}
+
+\input{sections/intro}
+\input{sections/related}
+\input{sections/task_data}
+\input{sections/audit}
+\input{sections/system}
+\input{sections/experiments}
+\input{sections/analysis}
+\input{sections/conclusion}
+
+% ---- not counted towards the 6-page limit ---------------------------------
+\input{sections/limitations}
+\input{sections/ethics}
+
+\bibliography{refs}
+
+\appendix
+\raggedbottom
+\renewcommand{\dbltopfraction}{0.92}\setcounter{dbltopnumber}{3}
+\renewcommand{\dblfloatpagefraction}{0.92}\renewcommand{\textfraction}{0.05}
+\renewcommand{\topfraction}{0.9}
+
+\input{sections/appendix}
+
+\end{document}

@@ -1,0 +1,83 @@
+\section{Task and Data}
+\label{sec:task}
+
+\subsection{Task, Tracks and Metric}
+
+We participate in \textbf{both tracks}: \existing{}, with Gitksan, Lezgi, Natugu and Nyangbo from the
+SIGMORPHON 2023 shared task \citep{ginn-etal-2023-findings} and Hokkaido Ainu from the NINJAL
+folklore corpus \citep{nakagawa-etal-2016-ainu}, and \newset{}, with Amis, Even, Japhug, Mukri
+Kurdish and Tsou. Every \newset{} test sentence has a translation; of the \existing{} languages, Nyangbo has none.
+
+A sentence is a sequence of transcription words $x=(w_1,\dots,w_n)$ and its gloss line
+$y=(g_1,\dots,g_n)$ has one gloss word per transcription word. Let $\mu(y)$ be the sequence of
+morpheme glosses obtained by splitting every $g_j$ at \code{-} and \code{=}, after removing
+punctuation-only tokens. Systems are ranked by morpheme error rate,
+\begin{equation}
+\label{eq:mer}
+\mathrm{MER}_\ell = \frac{1}{|D_\ell|}\!\sum_{(x,y)\in D_\ell}\!\!
+\min\!\Bigl(1,\frac{\mathrm{Lev}(\mu(\hat y),\mu(y))}{|\mu(y)|}\Bigr),
+\end{equation}
+where $D_\ell$ is the evaluation set of language $\ell$ and Lev the Levenshtein distance,
+averaged with equal weight over the five languages of a track, so that 37 Gitksan sentences
+count as much as 588 Ainu ones. The clamp does not apply to an empty prediction, which the
+official scorer charges $|\mu(y)|$ (Appendix~\ref{app:audit}); we never emit one.
+
+\subsection{Data}
+\label{sec:data}
+
+The rules restrict glossed training data to the shared-task release and the GlossLM
+\citep{ginn-etal-2024-glosslm} and PolyGloss \citep{ginn-etal-2026-massively} corpora.
+We use
+(i)~the SIGMORPHON 2023 training files of Gitksan, Lezgi, Natugu and Nyangbo;
+(ii)~no Ainu training split (the stand-alone NINJAL release is not permitted);
+(iii)~the Japhug training file of the shared task; and
+(iv)~the GlossLM rows of the ten languages. The access-gated PolyGloss corpus served only the audit (P3).
+All sources pass the filters of \S\ref{sec:audit} (sizes: Table~\ref{tab:data};
+licences: Appendix~\ref{app:licences}).
+
+\begin{table}[t]
+\centering
+\caption{Glossed rows per language after filtering. \emph{Same-src.}: training rows from the
+same source as the development and test sets (the rest are ODIN or IMTVault rows from GlossLM;
+572 Japhug training transcriptions occur, after normalisation, in both sources).}
+\label{tab:data}\vspace{2pt}
+\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+ & Language & Train & Same-src. & Dev & Test \\
+\midrule
+\multirow{5}{*}{\rotatebox{90}{\texttt{existing}}}
+ & Gitksan (git) & 112 & 55 & 42 & 37 \\
+ & Hokkaido Ainu (ain) & 22 & 0 & 214 & 588 \\
+ & Lezgi (lez) & 1,055 & 1,050 & 51 & 53 \\
+ & Natugu (ntu) & 1,185 & 1,185 & 99 & 99 \\
+ & Nyangbo (nyb) & 1,493 & 1,493 & 225 & 248 \\
+\midrule
+\multirow{5}{*}{\rotatebox{90}{\texttt{new}}}
+ & Amis (ami) & 18 & 0 & 10 & 174 \\
+ & Even (eve) & 15 & 0 & 2 & 102 \\
+ & Japhug (jya) & 3,434 & 2,859 & 720 & 271 \\
+ & Mukri Kurdish (ckb) & 0 & 0 & 2 & 40 \\
+ & Tsou (tsu) & 177 & 0 & 18 & 194 \\
+\bottomrule
+\end{tabular}
+
+\end{table}
+
+\paragraph{Reference sentences.}
+We call the glossed sentences that share the test set's source the \emph{reference sentences}
+of a language. Five languages (Gitksan, Lezgi, Natugu, Nyangbo, Japhug) have a same-source training split. For Ainu and for Amis, Even, Mukri Kurdish
+and Tsou (the four \emph{low-resource} languages) the development sentences are the only reference
+sentences: one short story each for Amis and Tsou, two sentences each for Even and
+Mukri Kurdish. We also use non-glossed material: public dictionaries and language cards for the
+LLM (\S\ref{sec:llm}). At inference, our submitted systems use no test input beyond the sentence being glossed; test inputs were read only to filter training data and to remove test-only words from the generic cards.
+
+\paragraph{Evaluation protocol.}
+Unless stated otherwise, development scores of our systems, for all ten languages, are
+\textbf{leave-one-sentence-out} (LOO): to gloss development sentence $i$, the lexicons hold the
+training rows and the \emph{other} development sentences, the tag mapping is fitted on the
+other development sentences, and LLM prompts list only those. This mirrors the test system, in
+which the whole development set joins the references, but it is optimistic; in
+\S\ref{sec:experiments} we therefore also report scores with training-only references, in
+story order, and on held-out story halves.

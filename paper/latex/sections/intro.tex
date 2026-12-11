@@ -1,0 +1,32 @@
+\section{Introduction}
+\label{sec:intro}
+
+Interlinear glossed text (IGT) is the working format of language documentation: each sentence
+is segmented into morphemes and every morpheme receives a lexical or grammatical label (an
+example is in Appendix~\ref{app:examples}). The Field Matters 2027 Shared
+Task\footnote{\url{https://github.com/field-matters/ST2027}} asks for the gloss line given the
+\emph{unsegmented} transcription, usually with a translation. Five of the ten
+languages are new, and for four of them participants receive between two sentences and one
+short story of annotated material.
+
+A gloss counts as correct only if it matches the annotator's label string. A pretrained glosser
+that knows a language but not the annotator's conventions is therefore of little use: on Tsou,
+the released PolyGloss model \citep{ginn-etal-2026-massively} needs as many edits as typing the
+glosses from scratch. We ask when a few of a new annotator's sentences help such a model, when they harm it, and why,
+using our submission, a training-free correction layer called \emph{Core}, as the instrument. We
+contribute:
+
+\begin{itemize}
+\setlength{\itemsep}{0pt}
+\item \textbf{Whose sentences matter} (\S\ref{sec:analysis}): in our data, annotated sentences from the
+test data's source help from the first one, while many more sentences of the same language from
+the other sources we evaluated make it worse; when the model already knows the conventions, a small lexicon
+hurts. A synthetic convention shift shows that the early gain is tag naming, and that
+segmentation is repaired only for recurring word forms; lexicon support flags the words to check.
+\item \textbf{Core} (\S\ref{sec:system}): a gated word lexicon, morpheme-level gloss transfer and
+a learned tag mapping under one rule for all languages.
+\item \textbf{A leak-controlled LLM result} (\S\ref{sec:experiments}): hand-written language
+cards looked far better than they were; we submit an automatically built one, combined word by
+word with Core.
+\item \textbf{Pitfalls in the permitted data} (\S\ref{sec:audit}).
+\end{itemize}

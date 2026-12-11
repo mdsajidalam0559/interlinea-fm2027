@@ -1,0 +1,10 @@
+{
+ "fewshot_lora_2fold": {
+  "ami": 0.5127,
+  "tsu": 0.5206,
+  "eve": 0.7418,
+  "ckb": 0.6917
+ },
+ "config": "LoRA r=16 on PolyGloss ByT5 (bf16 weights, 4GB GPU), 3 epochs, lr 5e-4, target-language dev sentences x6 + 25 anchor rows per other language; 2 folds (seed 0)",
+ "compare": "Core split-half random halves (results/splithalf.json): ami .443 tsu .511; blocked .492/.566; draft .786/.967"
+}

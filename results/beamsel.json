@@ -1,0 +1,85 @@
+{
+ "per_language": {
+  "git": {
+   "n": 42,
+   "v7": 0.1221,
+   "selector": 0.125,
+   "oracle": 0.1115,
+   "changed_share": 0.0476,
+   "beam_changed": 2,
+   "gloss_changed": 2,
+   "mer_lower": 0,
+   "mer_higher": 1
+  },
+  "ain": {
+   "n": 214,
+   "v7": 0.0749,
+   "selector": 0.0829,
+   "oracle": 0.031,
+   "changed_share": 0.1075,
+   "beam_changed": 23,
+   "gloss_changed": 22,
+   "mer_lower": 6,
+   "mer_higher": 9
+  },
+  "lez": {
+   "n": 51,
+   "v7": 0.2203,
+   "selector": 0.2175,
+   "oracle": 0.1926,
+   "changed_share": 0.1373,
+   "beam_changed": 7,
+   "gloss_changed": 4,
+   "mer_lower": 1,
+   "mer_higher": 2
+  },
+  "ntu": {
+   "n": 99,
+   "v7": 0.0541,
+   "selector": 0.0558,
+   "oracle": 0.0387,
+   "changed_share": 0.0505,
+   "beam_changed": 5,
+   "gloss_changed": 5,
+   "mer_lower": 1,
+   "mer_higher": 3
+  },
+  "nyb": {
+   "n": 225,
+   "v7": 0.114,
+   "selector": 0.1216,
+   "oracle": 0.0786,
+   "changed_share": 0.1689,
+   "beam_changed": 38,
+   "gloss_changed": 24,
+   "mer_lower": 7,
+   "mer_higher": 12
+  }
+ },
+ "macro": {
+  "v7": 0.1171,
+  "selector": 0.1206,
+  "oracle": 0.0905
+ },
+ "macro_without_ain": {
+  "v7": 0.1276,
+  "selector": 0.13
+ },
+ "condition_a_macro": false,
+ "condition_b_no_language_worse": false,
+ "condition_c_without_ain": false,
+ "adopt_dev": false,
+ "coefficients_all_languages": {
+  "intercept": 0.0476,
+  "rank2": -0.0,
+  "rank3": 0.0011,
+  "rank4": -0.0011,
+  "score": -0.0432,
+  "extent": -0.0169,
+  "support": -0.0074,
+  "conflict": -0.0002,
+  "keep_line": 0.0199,
+  "mcount_dev": -0.0173,
+  "consensus": -0.0088
+ }
+}

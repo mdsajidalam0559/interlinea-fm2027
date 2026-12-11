@@ -1,0 +1,9 @@
+wrote paper/linguist_extra/exp1_raw.csv
+ntu done
+wrote paper/linguist_extra/exp1_raw.csv
+nyb done
+wrote paper/linguist_extra/exp1_raw.csv
+ain done
+wrote paper/linguist_extra/exp1_raw.csv
+jya done
+check loo_train vs preds/uniform_dev.jsonl: 1383/1383 identical

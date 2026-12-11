@@ -1,0 +1,89 @@
+{
+ "ain": {
+  "train_rows": 22,
+  "same_source_rows": 0,
+  "by_source": {
+   "glosslm:odin": 22
+  },
+  "distinct_transcriptions": 21
+ },
+ "ami": {
+  "train_rows": 18,
+  "same_source_rows": 0,
+  "by_source": {
+   "glosslm:imtvault": 3,
+   "glosslm:odin": 15
+  },
+  "distinct_transcriptions": 18
+ },
+ "ckb": {
+  "train_rows": 0,
+  "same_source_rows": 0,
+  "by_source": {},
+  "distinct_transcriptions": 0
+ },
+ "eve": {
+  "train_rows": 15,
+  "same_source_rows": 0,
+  "by_source": {
+   "glosslm:imtvault": 13,
+   "glosslm:odin": 2
+  },
+  "distinct_transcriptions": 15
+ },
+ "git": {
+  "train_rows": 112,
+  "same_source_rows": 55,
+  "by_source": {
+   "sigmorphon_st": 31,
+   "glosslm:imtvault": 57,
+   "glosslm:sigmorphon_st": 24
+  },
+  "distinct_transcriptions": 112
+ },
+ "jya": {
+  "train_rows": 3434,
+  "same_source_rows": 2859,
+  "by_source": {
+   "japhug_grammar_data": 2859,
+   "glosslm:imtvault": 575
+  },
+  "distinct_transcriptions": 3365
+ },
+ "lez": {
+  "train_rows": 1055,
+  "same_source_rows": 1050,
+  "by_source": {
+   "sigmorphon_st": 594,
+   "glosslm:imtvault": 5,
+   "glosslm:sigmorphon_st": 456
+  },
+  "distinct_transcriptions": 1050
+ },
+ "ntu": {
+  "train_rows": 1185,
+  "same_source_rows": 1185,
+  "by_source": {
+   "sigmorphon_st": 788,
+   "glosslm:sigmorphon_st": 397
+  },
+  "distinct_transcriptions": 1183
+ },
+ "nyb": {
+  "train_rows": 1493,
+  "same_source_rows": 1493,
+  "by_source": {
+   "sigmorphon_st": 1410,
+   "glosslm:sigmorphon_st": 83
+  },
+  "distinct_transcriptions": 1472
+ },
+ "tsu": {
+  "train_rows": 177,
+  "same_source_rows": 0,
+  "by_source": {
+   "glosslm:odin": 177
+  },
+  "distinct_transcriptions": 177
+ }
+}

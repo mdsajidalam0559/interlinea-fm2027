@@ -1,0 +1,53 @@
+% fmstyle.tex -- shared colours, TikZ styles and macros for the paper's diagrams.
+% Same hex codes as fm27/figures/acl_style.py (see README.md, "Style guide").
+% Needs: \usepackage{tikz} (xcolor comes with it).  Safe to \input more than once.
+% Best loaded once in the preamble (\input{figures_pro/fmstyle}); pipeline*.tex load it themselves if it is missing.
+\def\fmstyleloaded{}%
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,shapes.symbols,calc,fit,backgrounds}
+
+\providecolor{fmInk}{HTML}{222222}
+\providecolor{fmDraft}{HTML}{74C6B4}   % draft (PolyGloss off the shelf): fill
+\providecolor{fmDraftD}{HTML}{1E8573}  %   outline / lines
+\providecolor{fmDraftT}{HTML}{DDF1EC}  %   box tint
+\providecolor{fmCore}{HTML}{1B4F8F}    % Core (training-free correction layer)
+\providecolor{fmCoreL}{HTML}{9DBFE6}
+\providecolor{fmCoreT}{HTML}{DCE8F6}
+\providecolor{fmLLM}{HTML}{D9622B}     % LLM branch
+\providecolor{fmLLML}{HTML}{F3B796}
+\providecolor{fmLLMT}{HTML}{FBE6DA}
+\providecolor{fmGreyD}{HTML}{6B6B6B}   % data stores: outline
+\providecolor{fmGrey}{HTML}{B5B5B5}
+\providecolor{fmGreyT}{HTML}{EFEFEF}   % data stores: fill
+
+% ---- text that is likely to change: redefine BEFORE \input{figures_pro/pipeline} -------------------------------
+% Status of the LLM branch (main system or contrastive run); shown in italics inside the LLM box.
+\providecommand{\pipelineLLMstatus}{contrastive / main (see \S X)}
+\providecommand{\fmtitlefont}{\footnotesize\bfseries}
+% Marker for "only for languages without a same-source training split".
+\providecommand{\pipestar}{$^{\ast}$}
+% Circled component number, matching (1)-(3) in the text, for running text and captions (\pipenum{1}).
+% Do not use it inside a TikZ node (nested pictures); place a node with style fmbadge instead.
+\ifdefined\pipenum\else
+  \DeclareRobustCommand{\pipenum}[1]{\tikz[baseline=(n.base)]{\node[fmbadge, inner sep=0.5pt, minimum size=8.5pt] (n) {#1};}}%
+\fi
+
+\tikzset{
+  fmbase/.style={font=\scriptsize, text=fmInk, align=center, inner sep=3pt, line width=0.6pt},
+  fmio/.style={fmbase, draw=fmInk, fill=white, rounded corners=2.5pt},
+  fmdraft/.style={fmbase, draw=fmDraftD, fill=fmDraftT, rounded corners=2.5pt},
+  fmcore/.style={draw=fmCore, fill=fmCoreT, rounded corners=3pt, line width=0.9pt, inner sep=0pt},
+  fmstep/.style={fmbase, draw=fmCore, fill=white, rounded corners=2pt, align=left, inner xsep=6pt},
+  fmllm/.style={fmbase, draw=fmLLM, fill=fmLLMT, rounded corners=2.5pt, dash pattern=on 3pt off 1.6pt},
+  fmdoc/.style={fmbase, draw=fmGreyD, fill=fmGreyT, tape, tape bend top=none,
+                tape bend height=3.5pt, inner ysep=3.5pt},
+  fmdb/.style={fmbase, draw=fmGreyD, fill=fmGreyT, cylinder, shape border rotate=90,
+               aspect=0.22, inner ysep=2pt},
+  fmbadge/.style={circle, fill=fmCore, text=white, font=\scriptsize\bfseries, inner sep=0.7pt,
+                  minimum size=9.5pt, line width=0pt},
+  fmarr/.style={-{Latex[length=4.6pt,width=3.8pt]}, line width=0.65pt, draw=fmInk, rounded corners=2pt},
+  fmarrdata/.style={fmarr, draw=fmGreyD},
+  fmarrllm/.style={fmarr, draw=fmLLM, dash pattern=on 3pt off 1.6pt},
+  fmtitle/.style={font=\footnotesize\bfseries},
+  fmex/.style={font=\scriptsize, text=fmInk, inner sep=0pt, anchor=base west},
+  fmnote/.style={font=\scriptsize, text=fmInk, align=left, inner sep=1pt},
+}

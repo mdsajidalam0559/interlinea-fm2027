@@ -1,0 +1,90 @@
+{
+ "Gitksan": {
+  "order": [
+   "train",
+   "dev",
+   "test"
+  ],
+  "sim_sizes": {
+   "train": 31,
+   "dev": 42,
+   "test": 37
+  },
+  "st2027_sizes": {
+   "dev": 42,
+   "test": 37
+  },
+  "transcription_multisets_identical_to_ST2027": false,
+  "heldout_rows_moved_to_train_misaligned": 0,
+  "dev_T_in_sim_train_norm": 0,
+  "test_T_in_sim_train_norm": 0,
+  "dev_T_in_sim_train_exact": 0,
+  "test_T_in_sim_train_exact": 0
+ },
+ "Lezgi": {
+  "order": [
+   "train",
+   "test",
+   "dev"
+  ],
+  "sim_sizes": {
+   "train": 594,
+   "dev": 51,
+   "test": 53
+  },
+  "st2027_sizes": {
+   "dev": 51,
+   "test": 53
+  },
+  "transcription_multisets_identical_to_ST2027": true,
+  "heldout_rows_moved_to_train_misaligned": 0,
+  "dev_T_in_sim_train_norm": 1,
+  "test_T_in_sim_train_norm": 1,
+  "dev_T_in_sim_train_exact": 0,
+  "test_T_in_sim_train_exact": 1
+ },
+ "Natugu": {
+  "order": [
+   "dev",
+   "train",
+   "test"
+  ],
+  "sim_sizes": {
+   "train": 786,
+   "dev": 99,
+   "test": 99
+  },
+  "st2027_sizes": {
+   "dev": 99,
+   "test": 99
+  },
+  "transcription_multisets_identical_to_ST2027": true,
+  "heldout_rows_moved_to_train_misaligned": 0,
+  "dev_T_in_sim_train_norm": 0,
+  "test_T_in_sim_train_norm": 0,
+  "dev_T_in_sim_train_exact": 0,
+  "test_T_in_sim_train_exact": 0
+ },
+ "Nyangbo": {
+  "order": [
+   "test",
+   "dev",
+   "train"
+  ],
+  "sim_sizes": {
+   "train": 1218,
+   "dev": 225,
+   "test": 248
+  },
+  "st2027_sizes": {
+   "dev": 225,
+   "test": 248
+  },
+  "transcription_multisets_identical_to_ST2027": false,
+  "heldout_rows_moved_to_train_misaligned": 0,
+  "dev_T_in_sim_train_norm": 11,
+  "test_T_in_sim_train_norm": 12,
+  "dev_T_in_sim_train_exact": 2,
+  "test_T_in_sim_train_exact": 4
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "mer": {
+  "ami": {
+   "core": 0.5529,
+   "llm_C0": 0.5493,
+   "hybrid_C0": 0.5118,
+   "llm_C1": 0.5189,
+   "hybrid_C1": 0.486,
+   "llm_C2": 0.606,
+   "hybrid_C2": 0.5662,
+   "n": 56
+  },
+  "tsu": {
+   "core": 0.7999,
+   "llm_C0": 0.5861,
+   "hybrid_C0": 0.6688,
+   "llm_C1": 0.5861,
+   "hybrid_C1": 0.6688,
+   "llm_C2": 0.6019,
+   "hybrid_C2": 0.6876,
+   "n": 112
+  },
+  "eve": {
+   "core": 0.6291,
+   "llm_C0": 0.6593,
+   "hybrid_C0": 0.6236,
+   "llm_C1": 0.6593,
+   "hybrid_C1": 0.6236,
+   "llm_C2": 0.5879,
+   "hybrid_C2": 0.5879,
+   "n": 2
+  },
+  "ckb": {
+   "core": 0.7333,
+   "llm_C0": 0.6583,
+   "hybrid_C0": 0.6583,
+   "llm_C1": 0.6583,
+   "hybrid_C1": 0.6583,
+   "llm_C2": 0.825,
+   "hybrid_C2": 0.825,
+   "n": 2
+  }
+ },
+ "condition1_hybrid_better_amis": true,
+ "condition2_llm_better_amis": true,
+ "adopt_C1": true
+}

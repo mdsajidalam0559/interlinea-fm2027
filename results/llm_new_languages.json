@@ -1,0 +1,27 @@
+{
+ "v1cards_full": {
+  "ami": 0.247,
+  "tsu": 0.299,
+  "eve": 0.478,
+  "ckb": 0.592
+ },
+ "v2cards_full_dict": {
+  "ami": 0.199,
+  "tsu": 0.193,
+  "eve": 0.225,
+  "ckb": 0.1
+ },
+ "generic_cards": {
+  "ami": 0.467,
+  "tsu": 0.358,
+  "eve": 0.624,
+  "ckb": 0.517
+ },
+ "no_cards": {
+  "ami": 0.466,
+  "tsu": 0.341,
+  "eve": 0.665,
+  "ckb": 0.642
+ },
+ "caveat": "full cards were written from all dev sentences (v2 cards contain eve/ckb dev analyses verbatim) -> optimistic; generic/no-card are leak-free"
+}

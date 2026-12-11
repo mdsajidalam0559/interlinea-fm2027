@@ -1,0 +1,309 @@
+{
+ "lang": "ain",
+ "n": 214,
+ "splits": 42,
+ "uniform": "s0.9_keep_tall_draft_if_cand",
+ "v7_setting": "s0.9_keep_toff_draft",
+ "isolated_gain": -0.0206,
+ "blocked_gain": -0.0388,
+ "share_splits_gain_below_0": 0.976,
+ "times_v7_setting_chosen": 10,
+ "times_uniform_chosen": 0,
+ "decision": "keep v7 Ainu setting",
+ "per_split": [
+  {
+   "kind": "random",
+   "chosen": "draft_only",
+   "mer_chosen_B": 0.0889,
+   "mer_uniform_B": 0.1258,
+   "gain": -0.037
+  },
+  {
+   "kind": "random",
+   "chosen": "draft_only",
+   "mer_chosen_B": 0.0881,
+   "mer_uniform_B": 0.1054,
+   "gain": -0.0173
+  },
+  {
+   "kind": "random",
+   "chosen": "draft_only",
+   "mer_chosen_B": 0.1127,
+   "mer_uniform_B": 0.131,
+   "gain": -0.0184
+  },
+  {
+   "kind": "random",
+   "chosen": "s0.9_keep_toff_draft_if_cand",
+   "mer_chosen_B": 0.0726,
+   "mer_uniform_B": 0.0883,
+   "gain": -0.0157
+  },
+  {
+   "kind": "random",
+   "chosen": "s0.9_keep_toff_draft",
+   "mer_chosen_B": 0.0784,
+   "mer_uniform_B": 0.0917,
+   "gain": -0.0132
+  },
+  {
+   "kind": "random",
+   "chosen": "draft_only",
+   "mer_chosen_B": 0.1087,
+   "mer_uniform_B": 0.1473,
+   "gain": -0.0386
+  },
+  {
+   "kind": "random",
+   "chosen": "s0.9_keep_toff_draft",
+   "mer_chosen_B": 0.0826,
+   "mer_uniform_B": 0.1035,
+   "gain": -0.0208
+  },
+  {
+   "kind": "random",
+   "chosen": "draft_only",
+   "mer_chosen_B": 0.101,
+   "mer_uniform_B": 0.1113,
+   "gain": -0.0104
+  },
+  {
+   "kind": "random",
+   "chosen": "draft_only",
+   "mer_chosen_B": 0.0784,
+   "mer_uniform_B": 0.0931,
+   "gain": -0.0147
+  },
+  {
+   "kind": "random",
+   "chosen": "draft_only",
+   "mer_chosen_B": 0.0986,
+   "mer_uniform_B": 0.1185,
+   "gain": -0.0199
+  },
+  {
+   "kind": "random",
+   "chosen": "s0.8_keep_toff_draft_if_cand",
+   "mer_chosen_B": 0.0961,
+   "mer_uniform_B": 0.1017,
+   "gain": -0.0056
+  },
+  {
+   "kind": "random",
+   "chosen": "draft_only",
+   "mer_chosen_B": 0.1,
+   "mer_uniform_B": 0.1133,
+   "gain": -0.0132
+  },
+  {
+   "kind": "random",
+   "chosen": "s0.9_keep_toff_draft",
+   "mer_chosen_B": 0.0996,
+   "mer_uniform_B": 0.1153,
+   "gain": -0.0157
+  },
+  {
+   "kind": "random",
+   "chosen": "draft_only",
+   "mer_chosen_B": 0.0927,
+   "mer_uniform_B": 0.106,
+   "gain": -0.0133
+  },
+  {
+   "kind": "random",
+   "chosen": "s0.9_keep_toff_draft_if_cand",
+   "mer_chosen_B": 0.086,
+   "mer_uniform_B": 0.1005,
+   "gain": -0.0145
+  },
+  {
+   "kind": "random",
+   "chosen": "draft_only",
+   "mer_chosen_B": 0.1002,
+   "mer_uniform_B": 0.1321,
+   "gain": -0.0319
+  },
+  {
+   "kind": "random",
+   "chosen": "s0.9_keep_toff_draft",
+   "mer_chosen_B": 0.1016,
+   "mer_uniform_B": 0.1221,
+   "gain": -0.0205
+  },
+  {
+   "kind": "random",
+   "chosen": "s0.9_keep_toff_draft",
+   "mer_chosen_B": 0.0766,
+   "mer_uniform_B": 0.1104,
+   "gain": -0.0338
+  },
+  {
+   "kind": "random",
+   "chosen": "draft_only",
+   "mer_chosen_B": 0.0822,
+   "mer_uniform_B": 0.0975,
+   "gain": -0.0153
+  },
+  {
+   "kind": "random",
+   "chosen": "draft_only",
+   "mer_chosen_B": 0.0947,
+   "mer_uniform_B": 0.0945,
+   "gain": 0.0002
+  },
+  {
+   "kind": "random",
+   "chosen": "s0.9_keep_toff_draft",
+   "mer_chosen_B": 0.0795,
+   "mer_uniform_B": 0.1133,
+   "gain": -0.0338
+  },
+  {
+   "kind": "random",
+   "chosen": "draft_only",
+   "mer_chosen_B": 0.095,
+   "mer_uniform_B": 0.1078,
+   "gain": -0.0127
+  },
+  {
+   "kind": "random",
+   "chosen": "draft_only",
+   "mer_chosen_B": 0.0841,
+   "mer_uniform_B": 0.1125,
+   "gain": -0.0284
+  },
+  {
+   "kind": "random",
+   "chosen": "draft_only",
+   "mer_chosen_B": 0.0929,
+   "mer_uniform_B": 0.1132,
+   "gain": -0.0203
+  },
+  {
+   "kind": "random",
+   "chosen": "draft_only",
+   "mer_chosen_B": 0.0929,
+   "mer_uniform_B": 0.1079,
+   "gain": -0.015
+  },
+  {
+   "kind": "random",
+   "chosen": "draft_only",
+   "mer_chosen_B": 0.0841,
+   "mer_uniform_B": 0.0952,
+   "gain": -0.0111
+  },
+  {
+   "kind": "random",
+   "chosen": "draft_only",
+   "mer_chosen_B": 0.0696,
+   "mer_uniform_B": 0.1111,
+   "gain": -0.0416
+  },
+  {
+   "kind": "random",
+   "chosen": "draft_only",
+   "mer_chosen_B": 0.1074,
+   "mer_uniform_B": 0.1302,
+   "gain": -0.0228
+  },
+  {
+   "kind": "random",
+   "chosen": "draft_only",
+   "mer_chosen_B": 0.0941,
+   "mer_uniform_B": 0.1309,
+   "gain": -0.0368
+  },
+  {
+   "kind": "random",
+   "chosen": "s0.9_keep_toff_draft",
+   "mer_chosen_B": 0.0919,
+   "mer_uniform_B": 0.1148,
+   "gain": -0.0229
+  },
+  {
+   "kind": "random",
+   "chosen": "draft_only",
+   "mer_chosen_B": 0.0937,
+   "mer_uniform_B": 0.0976,
+   "gain": -0.0039
+  },
+  {
+   "kind": "random",
+   "chosen": "draft_only",
+   "mer_chosen_B": 0.0833,
+   "mer_uniform_B": 0.1122,
+   "gain": -0.0289
+  },
+  {
+   "kind": "random",
+   "chosen": "draft_only",
+   "mer_chosen_B": 0.0816,
+   "mer_uniform_B": 0.1028,
+   "gain": -0.0212
+  },
+  {
+   "kind": "random",
+   "chosen": "draft_only",
+   "mer_chosen_B": 0.0954,
+   "mer_uniform_B": 0.1125,
+   "gain": -0.0171
+  },
+  {
+   "kind": "random",
+   "chosen": "draft_only",
+   "mer_chosen_B": 0.0923,
+   "mer_uniform_B": 0.1001,
+   "gain": -0.0078
+  },
+  {
+   "kind": "random",
+   "chosen": "draft_only",
+   "mer_chosen_B": 0.0847,
+   "mer_uniform_B": 0.1057,
+   "gain": -0.021
+  },
+  {
+   "kind": "random",
+   "chosen": "draft_only",
+   "mer_chosen_B": 0.0769,
+   "mer_uniform_B": 0.0875,
+   "gain": -0.0106
+  },
+  {
+   "kind": "random",
+   "chosen": "s0.9_keep_toff_draft_if_cand",
+   "mer_chosen_B": 0.107,
+   "mer_uniform_B": 0.1214,
+   "gain": -0.0144
+  },
+  {
+   "kind": "random",
+   "chosen": "draft_only",
+   "mer_chosen_B": 0.0809,
+   "mer_uniform_B": 0.0958,
+   "gain": -0.0149
+  },
+  {
+   "kind": "random",
+   "chosen": "s0.9_keep_toff_draft",
+   "mer_chosen_B": 0.0999,
+   "mer_uniform_B": 0.1332,
+   "gain": -0.0332
+  },
+  {
+   "kind": "blocked",
+   "chosen": "s0.9_keep_toff_draft",
+   "mer_chosen_B": 0.1194,
+   "mer_uniform_B": 0.1525,
+   "gain": -0.0331
+  },
+  {
+   "kind": "blocked",
+   "chosen": "s0.9_keep_toff_draft",
+   "mer_chosen_B": 0.0971,
+   "mer_uniform_B": 0.1417,
+   "gain": -0.0446
+  }
+ ]
+}

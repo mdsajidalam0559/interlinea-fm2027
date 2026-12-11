@@ -1,0 +1,57 @@
+loo rule known {'acc': 0.85, 'auroc': 0.856, 'aurc': 0.041, 'prec@50': 0.984, 'prec@70': 0.938, 'prec@90': 0.883, 'caught@30': 0.756, 'caught@50': 0.953} AUROC CI [0.841 0.871]
+loo rule unseen {'acc': 0.673, 'auroc': 0.629, 'aurc': 0.217, 'prec@50': 0.697, 'prec@70': 0.741, 'prec@90': 0.671, 'caught@30': 0.44, 'caught@50': 0.531} AUROC CI [0.566 0.691]
+loo lex known {'acc': 0.85, 'auroc': 0.841, 'aurc': 0.044, 'prec@50': 0.973, 'prec@70': 0.94, 'prec@90': 0.886, 'caught@30': 0.743, 'caught@50': 0.901} AUROC CI [0.823 0.859]
+loo lex unseen {'acc': 0.673, 'auroc': 0.899, 'aurc': 0.105, 'prec@50': 0.945, 'prec@70': 0.878, 'prec@90': 0.725, 'caught@30': 0.74, 'caught@50': 0.92} AUROC CI [0.863 0.935]
+loo agree known {'acc': 0.85, 'auroc': 0.621, 'aurc': 0.122, 'prec@50': 0.88, 'prec@70': 0.88, 'prec@90': 0.874, 'caught@30': 0.466, 'caught@50': 0.619} AUROC CI [0.601 0.644]
+loo agree unseen {'acc': 0.673, 'auroc': 0.389, 'aurc': 0.387, 'prec@50': 0.594, 'prec@70': 0.623, 'prec@90': 0.66, 'caught@30': 0.183, 'caught@50': 0.369} AUROC CI [0.341 0.436]
+loo nbest known {'acc': 0.85, 'auroc': 0.703, 'aurc': 0.095, 'prec@50': 0.915, 'prec@70': 0.91, 'prec@90': 0.871, 'caught@30': 0.608, 'caught@50': 0.737} AUROC CI [0.681 0.725]
+loo nbest unseen {'acc': 0.673, 'auroc': 0.552, 'aurc': 0.3, 'prec@50': 0.706, 'prec@70': 0.709, 'prec@90': 0.679, 'caught@30': 0.376, 'caught@50': 0.549} AUROC CI [0.475 0.623]
+loo pscore known {'acc': 0.85, 'auroc': 0.63, 'aurc': 0.098, 'prec@50': 0.894, 'prec@70': 0.877, 'prec@90': 0.858, 'caught@30': 0.435, 'caught@50': 0.662} AUROC CI [0.603 0.655]
+loo pscore unseen {'acc': 0.673, 'auroc': 0.559, 'aurc': 0.297, 'prec@50': 0.734, 'prec@70': 0.686, 'prec@90': 0.671, 'caught@30': 0.328, 'caught@50': 0.606} AUROC CI [0.478 0.632]
+loo logit_cv known {'acc': 0.85, 'auroc': 0.884, 'aurc': 0.037, 'prec@50': 0.981, 'prec@70': 0.956, 'prec@90': 0.896, 'caught@30': 0.824, 'caught@50': 0.942} AUROC CI [0.87  0.899]
+loo logit_cv unseen {'acc': 0.673, 'auroc': 0.875, 'aurc': 0.122, 'prec@50': 0.947, 'prec@70': 0.852, 'prec@90': 0.719, 'caught@30': 0.684, 'caught@50': 0.919} AUROC CI [0.837 0.923]
+loo logit_transfer known {'acc': 0.85, 'auroc': 0.872, 'aurc': 0.039, 'prec@50': 0.987, 'prec@70': 0.953, 'prec@90': 0.892, 'caught@30': 0.812, 'caught@50': 0.957} AUROC CI [0.857 0.886]
+loo logit_transfer unseen {'acc': 0.673, 'auroc': 0.675, 'aurc': 0.19, 'prec@50': 0.796, 'prec@70': 0.688, 'prec@90': 0.677, 'caught@30': 0.345, 'caught@50': 0.704} AUROC CI [0.618 0.717]
+seq rule known {'acc': 0.838, 'auroc': 0.861, 'aurc': 0.044, 'prec@50': 0.983, 'prec@70': 0.933, 'prec@90': 0.874, 'caught@30': 0.758, 'caught@50': 0.951} AUROC CI [0.846 0.875]
+seq rule unseen {'acc': 0.516, 'auroc': 0.626, 'aurc': 0.349, 'prec@50': 0.577, 'prec@70': 0.584, 'prec@90': 0.525, 'caught@30': 0.396, 'caught@50': 0.557} AUROC CI [0.56 0.69]
+seq lex known {'acc': 0.838, 'auroc': 0.829, 'aurc': 0.051, 'prec@50': 0.968, 'prec@70': 0.928, 'prec@90': 0.871, 'caught@30': 0.716, 'caught@50': 0.892} AUROC CI [0.811 0.846]
+seq lex unseen {'acc': 0.516, 'auroc': 0.866, 'aurc': 0.212, 'prec@50': 0.826, 'prec@70': 0.651, 'prec@90': 0.551, 'caught@30': 0.493, 'caught@50': 0.823} AUROC CI [0.797 0.916]
+seq agree known {'acc': 0.838, 'auroc': 0.63, 'aurc': 0.129, 'prec@50': 0.873, 'prec@70': 0.873, 'prec@90': 0.865, 'caught@30': 0.476, 'caught@50': 0.626} AUROC CI [0.608 0.653]
+seq agree unseen {'acc': 0.516, 'auroc': 0.449, 'aurc': 0.515, 'prec@50': 0.475, 'prec@70': 0.489, 'prec@90': 0.509, 'caught@30': 0.254, 'caught@50': 0.451} AUROC CI [0.379 0.513]
+seq nbest known {'acc': 0.838, 'auroc': 0.71, 'aurc': 0.102, 'prec@50': 0.909, 'prec@70': 0.904, 'prec@90': 0.86, 'caught@30': 0.616, 'caught@50': 0.743} AUROC CI [0.69  0.733]
+seq nbest unseen {'acc': 0.516, 'auroc': 0.524, 'aurc': 0.469, 'prec@50': 0.536, 'prec@70': 0.533, 'prec@90': 0.518, 'caught@30': 0.319, 'caught@50': 0.517} AUROC CI [0.458 0.591]
+seq pscore known {'acc': 0.838, 'auroc': 0.63, 'aurc': 0.109, 'prec@50': 0.884, 'prec@70': 0.868, 'prec@90': 0.848, 'caught@30': 0.436, 'caught@50': 0.659} AUROC CI [0.605 0.655]
+seq pscore unseen {'acc': 0.516, 'auroc': 0.509, 'aurc': 0.451, 'prec@50': 0.546, 'prec@70': 0.496, 'prec@90': 0.502, 'caught@30': 0.268, 'caught@50': 0.534} AUROC CI [0.412 0.631]
+seq logit_cv known {'acc': 0.838, 'auroc': 0.884, 'aurc': 0.041, 'prec@50': 0.977, 'prec@70': 0.95, 'prec@90': 0.888, 'caught@30': 0.815, 'caught@50': 0.933} AUROC CI [0.868 0.898]
+seq logit_cv unseen {'acc': 0.516, 'auroc': 0.832, 'aurc': 0.227, 'prec@50': 0.764, 'prec@70': 0.657, 'prec@90': 0.551, 'caught@30': 0.503, 'caught@50': 0.759} AUROC CI [0.765 0.893]
+seq logit_transfer known {'acc': 0.838, 'auroc': 0.874, 'aurc': 0.043, 'prec@50': 0.986, 'prec@70': 0.946, 'prec@90': 0.881, 'caught@30': 0.8, 'caught@50': 0.955} AUROC CI [0.861 0.887]
+seq logit_transfer unseen {'acc': 0.516, 'auroc': 0.662, 'aurc': 0.316, 'prec@50': 0.605, 'prec@70': 0.55, 'prec@90': 0.53, 'caught@30': 0.35, 'caught@50': 0.595} AUROC CI [0.602 0.713]
+% Generated by fm27/linguist/exp3_confidence.py analyse.  booktabs.  Word-level; macro average over languages.
+% acc = share of correct words when everything is accepted; P@c = share correct among the c% most confident words.
+\begin{tabular}{@{}llccccc@{}}
+\toprule
+Convention & confidence & acc. & P@50 & P@70 & P@90 & AUROC \\
+\midrule
+known (6 lang.) & rule (4 signals) & 85 & 98 & 94 & 88 & .856 \\
+ & logistic, in-language CV &  & 98 & 96 & 90 & .884 \\
+ & logistic, other languages &  & 99 & 95 & 89 & .872 \\
+ & lexicon only &  & 97 & 94 & 89 & .841 \\
+ & Core = draft only &  & 88 & 88 & 87 & .621 \\
+ & beam agreement only &  & 92 & 91 & 87 & .703 \\
+ & draft score only &  & 89 & 88 & 86 & .630 \\
+\midrule
+unseen (Amis, Tsou) & rule (4 signals) & 52 & 58 & 58 & 52 & .626 \\
+ & logistic, in-language CV &  & 76 & 66 & 55 & .832 \\
+ & logistic, other languages &  & 60 & 55 & 53 & .662 \\
+ & lexicon only &  & 83 & 65 & 55 & .866 \\
+ & Core = draft only &  & 47 & 49 & 51 & .449 \\
+ & beam agreement only &  & 54 & 53 & 52 & .524 \\
+ & draft score only &  & 55 & 50 & 50 & .509 \\
+\bottomrule
+\end{tabular}
+
+real	7m16.253s
+user	7m21.898s
+sys	0m2.369s
+
+[exited with code 0]

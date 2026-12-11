@@ -1,0 +1,1383 @@
+{"id": "sigmorphon_st_gitx1241_0", "lang": "git", "glosses": "??? IPFV-CN LVB-1SG.II , ??? LVB-1SG.II ???-T-TR=PN COMP-CN COMP INS-on-rest-CN ??? ???-1PL.II PREP-OBL-CN , ???-CN ??? ."}
+{"id": "sigmorphon_st_gitx1241_1", "lang": "git", "glosses": "??? IPFV-CN ??? ???-CN in ??? ??? REAS ???-1PL.II ."}
+{"id": "sigmorphon_st_gitx1241_2", "lang": "git", "glosses": "CCNJ COMP ??? PCNJ-CN ??? , ??? , COMP ??? ??? ??? ."}
+{"id": "sigmorphon_st_gitx1241_3", "lang": "git", "glosses": "CCNJ want-3 FUT=3 ???-T-CN ??? ??? COMP IPFV-CN ??? ."}
+{"id": "sigmorphon_st_gitx1241_4", "lang": "git", "glosses": "CCNJ INCEP PROG PROSP ??? go-3 ,"}
+{"id": "sigmorphon_st_gitx1241_5", "lang": "git", "glosses": "NEG-FOC-DM take.PL-CN ??? 3.III-CN ??? PROSP ??? , PROSP ??? ??? ??? ."}
+{"id": "sigmorphon_st_gitx1241_6", "lang": "git", "glosses": "CCNJ want-3 FUT=3 ??? ??? ??? ??? ."}
+{"id": "sigmorphon_st_gitx1241_7", "lang": "git", "glosses": "NEG-FOC-DM ???-1PL.II , ??? ???-PASS-1PL.II , 1SG PCNJ-CN LVB-1SG.II ."}
+{"id": "sigmorphon_st_gitx1241_8", "lang": "git", "glosses": "CCNJ on COMP ??? , PROSP ???-1SG.II DM-DEM.PROX LOC-PN-DEM.PROX"}
+{"id": "sigmorphon_st_gitx1241_9", "lang": "git", "glosses": "IPFV-CN go-1SG.II PROSP NMLZ-like-CAUS2-ANTIP-1SG.II , CCNJ SPT-EPIS-CN ???-1SG.II , ??? SPT-EPIS-CN ??? ??? 3.III ."}
+{"id": "sigmorphon_st_gitx1241_10", "lang": "git", "glosses": "CCNJ 1.I see-CN ???"}
+{"id": "sigmorphon_st_gitx1241_11", "lang": "git", "glosses": "IPFV-CN ???-TR-1SG.II PROSP ??? PCNJ-CN ???"}
+{"id": "sigmorphon_st_gitx1241_12", "lang": "git", "glosses": "CCNJ ??? ??? ??? ,"}
+{"id": "sigmorphon_st_gitx1241_13", "lang": "git", "glosses": "PROSP CCNJ ???-CN ???-1SG.II PROSP CCNJ 3.III-CN PART-SPT ???"}
+{"id": "sigmorphon_st_gitx1241_14", "lang": "git", "glosses": "CCNJ on COMP NEG-FOC ??? ??? ."}
+{"id": "sigmorphon_st_gitx1241_15", "lang": "git", "glosses": "??? ??? 3.III , ??? ???-PASS-1PL.II , ??? ??? ???-1PL.II , ??? ??? LVB-1SG.II ."}
+{"id": "sigmorphon_st_gitx1241_16", "lang": "git", "glosses": "CCNJ-1.I ??? ??? ??? ??? ."}
+{"id": "sigmorphon_st_gitx1241_17", "lang": "git", "glosses": "??? ??? LOC-PN-DEM.PROX ???-1SG.II IRR DWID ???"}
+{"id": "sigmorphon_st_gitx1241_18", "lang": "git", "glosses": "CCNJ on COMP ??? ,"}
+{"id": "sigmorphon_st_gitx1241_19", "lang": "git", "glosses": "CCNJ ??? ??? 1.I ??? ???"}
+{"id": "sigmorphon_st_gitx1241_20", "lang": "git", "glosses": "??? 1.I ??? ???-1SG.II , PROSP CCNJ ??? ???-CN 1SG PROSP ???"}
+{"id": "sigmorphon_st_gitx1241_21", "lang": "git", "glosses": "CCNJ ??? NMLZ-like-CAUS2-ANTIP-1SG.II ??? PROSP ??? ??? ???-CN ???"}
+{"id": "sigmorphon_st_gitx1241_22", "lang": "git", "glosses": "PROSP CCNJ-1.I ??? PROSP COMP ??? ???-CN , ??? COMP NMLZ-like-CAUS2-ANTIP-1SG.II ???-CN ???"}
+{"id": "sigmorphon_st_gitx1241_23", "lang": "git", "glosses": "PROSP CCNJ-1.I ??? PROSP ??? ??? , PROSP CCNJ ???-CN ??? ??? ???"}
+{"id": "sigmorphon_st_gitx1241_24", "lang": "git", "glosses": "CCNJ on COMP ??? ??? ??? CCNJ ???-CN ??? ."}
+{"id": "sigmorphon_st_gitx1241_25", "lang": "git", "glosses": "CCNJ INCEP ??? ??? ??? ??? ??? ???-T-TR=PN COMP-CN 1.I ??? ??? ."}
+{"id": "sigmorphon_st_gitx1241_26", "lang": "git", "glosses": "CCNJ COMP ???-TR-1SG.II ??? , CCNJ on COMP ???-1SG.II ???"}
+{"id": "sigmorphon_st_gitx1241_27", "lang": "git", "glosses": "??? ??? ??? ???-T-CN ??? COMP-CN ??? ???"}
+{"id": "sigmorphon_st_gitx1241_28", "lang": "git", "glosses": "CCNJ on COMP ??? , PROSP COMP ??? 1SG ???-CN ??? ??? , PROSP CCNJ-1.I ??? LOC-PN-DEM.PROX"}
+{"id": "sigmorphon_st_gitx1241_29", "lang": "git", "glosses": "CCNJ ??? go.home-1SG.II CCNJ 1.I NMLZ-like-CAUS2-ANTIP-1SG.II OBL-3.II , NEG-FOC-DM ???-T-CN ??? COMP-CN ???-1SG.II ."}
+{"id": "sigmorphon_st_gitx1241_30", "lang": "git", "glosses": "CCNJ ???-CN ??? , CCNJ on COMP ??? ,"}
+{"id": "sigmorphon_st_gitx1241_31", "lang": "git", "glosses": "IPFV-CN NMLZ-like-CAUS2-ANTIP-1SG.II CCNJ ??? PREP-OBL-CN ???"}
+{"id": "sigmorphon_st_gitx1241_32", "lang": "git", "glosses": "CCNJ ??? PROSP REAS ??? ??? ??? , CCNJ ??? SPT-EPIS-CN ???"}
+{"id": "sigmorphon_st_gitx1241_33", "lang": "git", "glosses": "CCNJ ??? NMLZ-like-CAUS2-ANTIP-1SG.II PROSP CCNJ ??? ???"}
+{"id": "sigmorphon_st_gitx1241_34", "lang": "git", "glosses": "CCNJ on COMP say=PN ??? , ??? ??? ??? ??? ??? , PROSP ??? ???-CN ???-1SG.II ."}
+{"id": "sigmorphon_st_gitx1241_35", "lang": "git", "glosses": "??? on COMP ??? ??? , ??? on COMP NMLZ-like-CAUS2-ANTIP-1SG.II , ???-CN LOC-PN-DEM.PROX"}
+{"id": "sigmorphon_st_gitx1241_36", "lang": "git", "glosses": "CCNJ ???-CN NEG-FOC-DM ???-CN ???-1SG.II , CCNJ on COMP NEG-FOC-DM ??? ??? ??? ??? ??? ??? ???"}
+{"id": "sigmorphon_st_gitx1241_37", "lang": "git", "glosses": "CCNJ NEG-FOC ???-TR-1SG.II PROSP ??? NMLZ-like-CAUS2-ANTIP-1SG.II PROSP ??? 3.III-CN PART-SPT , NMLZ-like-CAUS2-ANTIP-1SG.II , COMP ??? SPT-EPIS-CN ???"}
+{"id": "sigmorphon_st_gitx1241_38", "lang": "git", "glosses": "COMP-1.I ??? ??? ??? , ??? ??? , CCNJ 1.I ??? ??? , ??? ??? ??? ???-T-CN ??? COMP-CN ??? ??? ???"}
+{"id": "sigmorphon_st_gitx1241_39", "lang": "git", "glosses": "CCNJ on COMP ??? ???-TR-1.SG.= ??? ??? ???"}
+{"id": "sigmorphon_st_gitx1241_40", "lang": "git", "glosses": "on REAS COMP-CN ???-1SG.II ??? ??? ??? ???"}
+{"id": "sigmorphon_st_gitx1241_41", "lang": "git", "glosses": "??? ???-1SG.II ."}
+{"id": "K7807152KY.004", "lang": "ain", "glosses": "RTM evening for.example"}
+{"id": "K7807152KY.005", "lang": "ain", "glosses": "RFN1 RFN RTM day.time for.example"}
+{"id": "K7807152KY.006", "lang": "ain", "glosses": "RFN1 RFN NI.needle-with.APPL-APASS-do only"}
+{"id": "K7807152KY.007", "lang": "ain", "glosses": "RFN1 1PL.EXC.A=*** do PL do SGST ."}
+{"id": "K7807152KY.008", "lang": "ain", "glosses": "RFN1 1PL.EXC.A=*** ??? exist.PL"}
+{"id": "K7807152KY.009", "lang": "ain", "glosses": "RFN1 1PL.EXC.A=*** ??? before"}
+{"id": "K7807152KY.010", "lang": "ain", "glosses": "RFN1 two lightning person"}
+{"id": "K7807152KY.011", "lang": "ain", "glosses": "three lightning person"}
+{"id": "K7807152KY.012", "lang": "ain", "glosses": "at.APPL-cross SGST"}
+{"id": "K7807152KY.013", "lang": "ain", "glosses": "RFN1 this-exist.SG NMLZ only"}
+{"id": "K7807152KY.014", "lang": "ain", "glosses": "??? work COP 1PL.EXC.A=*** do"}
+{"id": "K7807152KY.015", "lang": "ain", "glosses": "RFN1 like.this do and"}
+{"id": "K7807152KY.017", "lang": "ain", "glosses": "RFN1 RTM oneday"}
+{"id": "K7807152KY.018", "lang": "ain", "glosses": "RFN1 ???-teach.to god"}
+{"id": "K7807152KY.019", "lang": "ain", "glosses": "RFN1 COP if truely"}
+{"id": "K7807152KY.020", "lang": "ain", "glosses": "??? ??? EMPH"}
+{"id": "K7807152KY.021", "lang": "ain", "glosses": "RFN1 god come.PL NONVIS.EV"}
+{"id": "K7807152KY.022", "lang": "ain", "glosses": "RTM gently"}
+{"id": "K7807152KY.023", "lang": "ain", "glosses": "RFN1 RTM come.PL finally"}
+{"id": "K7807152KY.024", "lang": "ain", "glosses": "door-mouth to/till"}
+{"id": "K7807152KY.025", "lang": "ain", "glosses": "RTM fall-INTR do SGST"}
+{"id": "K7807152KY.026", "lang": "ain", "glosses": "RFN1 RFN like.this speak thing/place/time"}
+{"id": "K7807152KY.027", "lang": "ain", "glosses": "RFN1 ???-bottom.POSS.PF-stick"}
+{"id": "K7807152KY.028", "lang": "ain", "glosses": "behind-place at"}
+{"id": "K7807152KY.029", "lang": "ain", "glosses": "RFN1 RTM be.heavy god"}
+{"id": "K7807152KY.030", "lang": "ain", "glosses": "??? APASS-hunt ???"}
+{"id": "K7807152KY.031", "lang": "ain", "glosses": "RFN1 ??? NI.a.sitting.place-make ???"}
+{"id": "K7807152KY.032", "lang": "ain", "glosses": "RFN1 demon god"}
+{"id": "K7807152KY.034", "lang": "ain", "glosses": "RFN1 REC-attack do and"}
+{"id": "K7807152KY.035", "lang": "ain", "glosses": "NEG ??? APASS-top-to.APPL-run ???"}
+{"id": "K7807152KY.036", "lang": "ain", "glosses": "RFN1 ??? be.married.to god"}
+{"id": "K7807152KY.037", "lang": "ain", "glosses": "RFN1 4.A ??? look.as"}
+{"id": "K7807152KY.038", "lang": "ain", "glosses": "??? RTM appearance-do do and"}
+{"id": "K7807152KY.039", "lang": "ain", "glosses": "RFN1 RES-needle-with.APPL-make-thing"}
+{"id": "K7807152KY.040", "lang": "ain", "glosses": "RFN1 mugwort REC-change NMLZ"}
+{"id": "K7807152KY.041", "lang": "ain", "glosses": "RFN1 4.A COP INFR.EV COP"}
+{"id": "K7807152KY.042", "lang": "ain", "glosses": "RFN1 4.A ??? ???-rumor-hold.SG because"}
+{"id": "K7807152KY.043", "lang": "ain", "glosses": "???-bottom.POSS.PF-stick behind-place and"}
+{"id": "K7807152KY.044", "lang": "ain", "glosses": "RFN1 RTM come.SG 4.S INFR.EV"}
+{"id": "K7807152KY.045", "lang": "ain", "glosses": "like.this do SGST"}
+{"id": "K7807152KY.046", "lang": "ain", "glosses": "RFN1 ??? APASS-top-to.APPL-run NMLZ COP SGST ."}
+{"id": "K7807152KY.047", "lang": "ain", "glosses": "RFN1 QUOT speak and"}
+{"id": "K7807152KY.048", "lang": "ain", "glosses": "RFN1 left.(from.the.east.window)-seat.near.fireplace because and"}
+{"id": "K7807152KY.049", "lang": "ain", "glosses": "RFN1 alter place to/till"}
+{"id": "K7807152KY.050", "lang": "ain", "glosses": "RTM go.SG do SGST"}
+{"id": "K7807152KY.051", "lang": "ain", "glosses": "RFN1 4.A make and exist.PL NMLZ"}
+{"id": "K7807152KY.052", "lang": "ain", "glosses": "RFN1 back 4.A to.APPL-move-TR.PL"}
+{"id": "K7807152KY.053", "lang": "ain", "glosses": "RFN1 fire 4.A ???"}
+{"id": "K7807152KY.055", "lang": "ain", "glosses": "day.time three.days"}
+{"id": "K7807152KY.056", "lang": "ain", "glosses": "4.A ???"}
+{"id": "K7807152KY.057", "lang": "ain", "glosses": "4.A attach.to PL do SGST"}
+{"id": "K7807152KY.058", "lang": "ain", "glosses": "??? ??? ??? god"}
+{"id": "K7807152KY.060", "lang": "ain", "glosses": "like.this QUOT"}
+{"id": "K7807152KY.061", "lang": "ain", "glosses": "RTM REFL-hear 4.S NMLZ COP because"}
+{"id": "K7807152KY.065", "lang": "ain", "glosses": "RFN1 ???-bottom.POSS.PF-stick"}
+{"id": "K7807152KY.068", "lang": "ain", "glosses": "RFN1 RTM truly only"}
+{"id": "K7807152KY.069", "lang": "ain", "glosses": "EXCL"}
+{"id": "K7807152KY.070", "lang": "ain", "glosses": "RFN1 PL-POSS be.numerous NMLZ"}
+{"id": "K7807152KY.071", "lang": "ain", "glosses": "RFN1 ???-POSS be.numerous NMLZ"}
+{"id": "K7807152KY.073", "lang": "ain", "glosses": "RFN1 RTM COP INFR.EV COP Q even"}
+{"id": "K7807152KY.074", "lang": "ain", "glosses": "4.A not.know"}
+{"id": "K7807152KY.075", "lang": "ain", "glosses": "RFN1 4.A be.married.to god"}
+{"id": "K7807152KY.076", "lang": "ain", "glosses": "??? ???-about.APPL-REFL-bad-see"}
+{"id": "K7807152KY.077", "lang": "ain", "glosses": "??? do and"}
+{"id": "K7807152KY.078", "lang": "ain", "glosses": "RTM exist.SG INFR.EV COP"}
+{"id": "K7807152KY.080", "lang": "ain", "glosses": "RTM be.good do"}
+{"id": "K7807152KY.081", "lang": "ain", "glosses": "RTM REFL-hear 4.S thing/place/time because"}
+{"id": "K7807152KY.082", "lang": "ain", "glosses": "RFN1 COP and exist.PL PL NMLZ"}
+{"id": "K7807152KY.083", "lang": "ain", "glosses": "around"}
+{"id": "K7807152KY.084", "lang": "ain", "glosses": "fire 4.A enter-CAUS"}
+{"id": "K7807152KY.085", "lang": "ain", "glosses": "RFN1 4.A be.married.to rich.man"}
+{"id": "K7807152KY.086", "lang": "ain", "glosses": "RFN1 3SG TOP"}
+{"id": "K7807152KY.087", "lang": "ain", "glosses": "different.place to go.SG"}
+{"id": "K7807152KY.089", "lang": "ain", "glosses": "RTM and REFL-next"}
+{"id": "K7807152KY.090", "lang": "ain", "glosses": "to house for.example"}
+{"id": "K7807152KY.091", "lang": "ain", "glosses": "RFN1 place all"}
+{"id": "K7807152KY.093", "lang": "ain", "glosses": "RFN1 for.a.short.time COP and"}
+{"id": "K7807152KY.094", "lang": "ain", "glosses": "RFN1 end/behind-place exist.SG SGST ."}
+{"id": "K7807152KY.095", "lang": "ain", "glosses": "RFN1 4.A ??? rich.man"}
+{"id": "K7807152KY.096", "lang": "ain", "glosses": "4.A be.married.to rich.man"}
+{"id": "K7807152KY.097", "lang": "ain", "glosses": "like.this speak thing/place/time"}
+{"id": "K7807152KY.098", "lang": "ain", "glosses": "??? and wife"}
+{"id": "K7807152KY.099", "lang": "ain", "glosses": "RFN1 2SG COP if truely"}
+{"id": "K7807152KY.101", "lang": "ain", "glosses": "RFN1 like.this do and"}
+{"id": "K7807152KY.103", "lang": "ain", "glosses": "mugwort 4.A make PL and"}
+{"id": "K7807152KY.104", "lang": "ain", "glosses": "???-NI.mouth-have while"}
+{"id": "K7807152KY.105", "lang": "ain", "glosses": "RFN1 ??? come.SG ???-fish"}
+{"id": "K7807152KY.106", "lang": "ain", "glosses": "RFN1 be.alive 4.S SGST ."}
+{"id": "K7807152KY.107", "lang": "ain", "glosses": "RFN1 then-ADV"}
+{"id": "K7807152KY.108", "lang": "ain", "glosses": "RFN1 4.A NI.a.sitting.place-make ???"}
+{"id": "K7807152KY.109", "lang": "ain", "glosses": "??? together.with-ADV"}
+{"id": "K7807152KY.110", "lang": "ain", "glosses": "4.A APASS-hunt ???"}
+{"id": "K7807152KY.111", "lang": "ain", "glosses": "together.with-ADV EMPH"}
+{"id": "K7807152KY.112", "lang": "ain", "glosses": "RFN1 RTM gently"}
+{"id": "K7807152KY.113", "lang": "ain", "glosses": "REC-about.APPL-talk 4.S and"}
+{"id": "K7807152KY.115", "lang": "ain", "glosses": "4.A to house at"}
+{"id": "K7807152KY.117", "lang": "ain", "glosses": "then-ADV"}
+{"id": "K7807152KY.120", "lang": "ain", "glosses": "??? at till-ADV COP and"}
+{"id": "K7807152KY.122", "lang": "ain", "glosses": "already TOP 4SG even NI.battle-have even 4.A ??? ,"}
+{"id": "K7807152KY.123", "lang": "ain", "glosses": "4.A be.married.to rich.man even do because ,"}
+{"id": "K7807152KY.124", "lang": "ain", "glosses": "QUOT ???-TR.SG god wife voice-POSS-exist.SG QUOT ."}
+{"id": "K7807152KY.125", "lang": "ain", "glosses": "land-INTR.PL 4.S thing/place/time then truely mugwort REC-change NMLZ 4.A ???-CAUS ???-PL-POSS do ."}
+{"id": "OI980824KY.001", "lang": "ain", "glosses": "RFN human village RFN 1PL.EXC.A=*** see DESID RFN"}
+{"id": "OI980824KY.002", "lang": "ain", "glosses": "???-thing because RFN , vine ??? RFN 4.A ??? RFN"}
+{"id": "OI980824KY.003", "lang": "ain", "glosses": "4.A ??? RFN"}
+{"id": "OI980824KY.004", "lang": "ain", "glosses": "run 4.S and , RFN"}
+{"id": "OI980824KY.005", "lang": "ain", "glosses": "go.SG 4.S while , RFN"}
+{"id": "OI980824KY.006", "lang": "ain", "glosses": "village and person REC-move-P.RED-INTR at go.SG 4.S SGST ,"}
+{"id": "OI980824KY.008", "lang": "ain", "glosses": "window place and head.PF-incline-TR.PL 4.S SGST , RFN"}
+{"id": "OI980824KY.009", "lang": "ain", "glosses": "village and person ??? and exist.SG RFN"}
+{"id": "OI980824KY.010", "lang": "ain", "glosses": "??? , 4SG TOP human village 4.A see DESID because , go.SG 4.S NMLZ COP"}
+{"id": "OI980824KY.011", "lang": "ain", "glosses": "QUOT REFL-hear 4.S and because , run 4.S and , RFN"}
+{"id": "OI980824KY.012", "lang": "ain", "glosses": "human village at go.SG 4.S while , RFN"}
+{"id": "OI980824KY.013", "lang": "ain", "glosses": "what-like.this-DIM ???-TR.SG RFN"}
+{"id": "OI980824KY.014", "lang": "ain", "glosses": "be.good house RFN be.big-EP-ADV exist.SG and , RFN"}
+{"id": "OI980824KY.015", "lang": "ain", "glosses": "stand.SG track/path RTM RFN ???-bright-continually.INTR RFN"}
+{"id": "OI980824KY.016", "lang": "ain", "glosses": "4.A ???-INTR.PL and , RFN return 4.S SGST , RFN again ,"}
+{"id": "OI980824KY.017", "lang": "ain", "glosses": "village and person REC-move-P.RED-INTR at come.SG 4.S INFR.EV COP RFN"}
+{"id": "OI980824KY.018", "lang": "ain", "glosses": "look 4.S while , RFN two woman exist.SG and , RFN"}
+{"id": "OI980824KY.019", "lang": "ain", "glosses": "one woman RFN ??? and exist.SG RFN"}
+{"id": "OI980824KY.020", "lang": "ain", "glosses": "one woman RFN NI.needle-with.APPL-APASS-do and exist.SG RFN"}
+{"id": "OI980824KY.021", "lang": "ain", "glosses": "do then village and person RFN like.this voice-POSS-exist.SG thing/place/time , RFN"}
+{"id": "OI980824KY.022", "lang": "ain", "glosses": "???-PL , RFN god go.PL-exist.PL look.as sound/feeling-stand.SG SGST ,"}
+{"id": "OI980824KY.023", "lang": "ain", "glosses": "be.humble do ??? RFN"}
+{"id": "OI980824KY.024", "lang": "ain", "glosses": "QUOT , village and person voice-POSS-exist.SG while ,"}
+{"id": "OI980824KY.025", "lang": "ain", "glosses": "before-POSS at ???-POSS take.SG and , RFN"}
+{"id": "OI980824KY.026", "lang": "ain", "glosses": "make NMLZ ??? , RFN be.humble do and exist.PL INFR.EV 4.A see SGST"}
+{"id": "OI980824KY.027", "lang": "ain", "glosses": "RFN ???-like.this-DIM ??? ??? QUOT REFL-hear 4.S and ,"}
+{"id": "OI980824KY.028", "lang": "ain", "glosses": "4.A ???-INTR.PL and return 4.S INFR.EV COP SGST RFN"}
+{"id": "OI980824KY.029", "lang": "ain", "glosses": "QUOT , upper god tell.stories INFR.EV COP"}
+{"id": "OI981027KY.001", "lang": "ain", "glosses": "RFN one ??? ??? RFN 1PL.EXC.A=*** peck-peck , RFN"}
+{"id": "OI981027KY.002", "lang": "ain", "glosses": "???-POSS 1PL.EXC.A=*** make RFN"}
+{"id": "OI981027KY.003", "lang": "ain", "glosses": "god all RFN ??? ??? SGST , RFN"}
+{"id": "OI981027KY.004", "lang": "ain", "glosses": "???-POSS man even RFN ??? ??? SGST , RFN"}
+{"id": "OI981027KY.005", "lang": "ain", "glosses": "???-shade man even RFN ??? ??? SGST , RFN"}
+{"id": "OI981027KY.006", "lang": "ain", "glosses": "two.days three.days COP and , RFN"}
+{"id": "OI981027KY.008", "lang": "ain", "glosses": "APASS-drink 4.S do SGST , RFN"}
+{"id": "OI981027KY.009", "lang": "ain", "glosses": "god all RFN ???-REFL-rejoice.about RFN"}
+{"id": "OI981027KY.011", "lang": "ain", "glosses": "APASS-drink end exist.SG and , RFN"}
+{"id": "OI981027KY.012", "lang": "ain", "glosses": "???-POSS man RFN"}
+{"id": "OI981027KY.013", "lang": "ain", "glosses": "??? RFN head.POSS.PF-outside-COP outside-COP RFN"}
+{"id": "OI981027KY.014", "lang": "ain", "glosses": "for.a.short.time exist.SG and , RFN"}
+{"id": "OI981027KY.015", "lang": "ain", "glosses": "one-person.CLF COP return and come.SG SGST , RFN"}
+{"id": "OI981027KY.016", "lang": "ain", "glosses": "one ??? ??? RFN ???-about.APPL-envy somewhat"}
+{"id": "OI981027KY.017", "lang": "ain", "glosses": "RFN return and come.SG SGST , RFN"}
+{"id": "OI981027KY.018", "lang": "ain", "glosses": "god all RFN ???-TR.SG-CAUS RFN"}
+{"id": "OI981027KY.019", "lang": "ain", "glosses": "do then , RFN ???-shade man RFN ??? , RFN"}
+{"id": "OI981027KY.020", "lang": "ain", "glosses": "???-be.reserved RFN"}
+{"id": "OI981027KY.021", "lang": "ain", "glosses": "immediately return and come.SG SGST , RFN"}
+{"id": "OI981027KY.022", "lang": "ain", "glosses": "look 4.S while , RFN"}
+{"id": "OI981027KY.023", "lang": "ain", "glosses": "be.big/old true ??? RFN ???-about.APPL-envy somewhat , RFN"}
+{"id": "OI981027KY.025", "lang": "ain", "glosses": "god all RFN APASS-be.angry.with.sth do and , RFN"}
+{"id": "OI981027KY.026", "lang": "ain", "glosses": "???-shade man RFN 4.A ???-NI.head-to.APPL-hit-hit SGST , RFN"}
+{"id": "OI981027KY.027", "lang": "ain", "glosses": "4.A die-CAUS and not.exist , RFN"}
+{"id": "OI981027KY.028", "lang": "ain", "glosses": "head.POSS.PF-outside-COP 4.A throw.away-TR.SG and exist.SG SGST , RFN"}
+{"id": "OI981027KY.029", "lang": "ain", "glosses": "god all APASS-be.angry.with.sth and , now from-ADV TOP"}
+{"id": "OI981027KY.030", "lang": "ain", "glosses": "like.this exist.SG ??? ???-hold-TR.PL TOP NEG exist.SG ???-have SGST"}
+{"id": "OI981027KY.032", "lang": "ain", "glosses": "return-PL INFR.EV COP SGST RFN"}
+{"id": "OI981225UP.001", "lang": "ain", "glosses": "??? 4.A COP and exist.SG 4.S NMLZ COP one.of"}
+{"id": "OI981225UP.003", "lang": "ain", "glosses": "be.big/old house place at one-person.CLF COP exist.SG NMLZ exist.SG 4.S INFR.EV"}
+{"id": "OI981225UP.004", "lang": "ain", "glosses": "???"}
+{"id": "OI981225UP.006", "lang": "ain", "glosses": "and outside-COP 4.S and look 4.S then"}
+{"id": "OI981225UP.008", "lang": "ain", "glosses": "stand.SG and exist.PL"}
+{"id": "OI981225UP.009", "lang": "ain", "glosses": "half-POSS house even to go.SG-exist.SG and exist.SG thing/place/time 4.A ??? and"}
+{"id": "OI981225UP.010", "lang": "ain", "glosses": "4.A about.APPL-NI.heart-cut because"}
+{"id": "OI981225UP.011", "lang": "ain", "glosses": "run 4.S and ??? to go.SG 4.S"}
+{"id": "OI981225UP.012", "lang": "ain", "glosses": "4.A about.APPL-rumor-hold.SG because go.SG 4.S"}
+{"id": "OI981225UP.013", "lang": "ain", "glosses": "run 4.S and go.SG 4.S and"}
+{"id": "OI981225UP.015", "lang": "ain", "glosses": "this-as this-as ,"}
+{"id": "OI981225UP.016", "lang": "ain", "glosses": "night.raid(er) should/going/surely.COMP NMLZ kin/people be.big-EP-ADV come.PL"}
+{"id": "OI981225UP.017", "lang": "ain", "glosses": "and exist.PL INFR.EV COP"}
+{"id": "OI981225UP.019", "lang": "ain", "glosses": "???-REC-top-be.cramped and stand.SG momentary PERF.SG but"}
+{"id": "OI981225UP.020", "lang": "ain", "glosses": "PERF.SG and then"}
+{"id": "OI981225UP.022", "lang": "ain", "glosses": "village all.over about.APPL-rumor-hold.SG and"}
+{"id": "OI981225UP.023", "lang": "ain", "glosses": "village and kin/people be.big-EP-ADV"}
+{"id": "OI981225UP.024", "lang": "ain", "glosses": "rich.man kin/people REC-EP-face-TR.PL and"}
+{"id": "OI981225UP.025", "lang": "ain", "glosses": "then-ADV ???-REFL-rejoice.about-PL"}
+{"id": "OI981225UP.026", "lang": "ain", "glosses": "???-REFL-rejoice.about-PL finally"}
+{"id": "OI981225UP.027", "lang": "ain", "glosses": "village PL and be.big/old blood bring bottom.PF-lift-TR.SG and"}
+{"id": "OI981225UP.028", "lang": "ain", "glosses": "village end and ??? SGST"}
+{"id": "OI981225UP.029", "lang": "ain", "glosses": "be.bad INFR.EV COP FIN QUOT COP , again"}
+{"id": "OI981225UP.030", "lang": "ain", "glosses": "??? and exist.PL then"}
+{"id": "OI981225UP.031", "lang": "ain", "glosses": "village end and be.big/old blood bring bottom.PF-lift-TR.SG and"}
+{"id": "OI981225UP.032", "lang": "ain", "glosses": "village PL to ??? SGST"}
+{"id": "OI981225UP.033", "lang": "ain", "glosses": "be.bad INFR.EV COP QUOT voice-POSS-exist.PL and"}
+{"id": "OI981225UP.034", "lang": "ain", "glosses": "??? PERF.SG ??? PERF.SG finally ,"}
+{"id": "OI981225UP.035", "lang": "ain", "glosses": "village middle and be.big/old blood bring bottom.PF-lift-TR.SG and village above at ??? and"}
+{"id": "OI981225UP.036", "lang": "ain", "glosses": "village PL to one NMLZ ??? ,"}
+{"id": "OI981225UP.037", "lang": "ain", "glosses": "one NMLZ village end to ???"}
+{"id": "OI981225UP.038", "lang": "ain", "glosses": "then already be.good appearance-POSS COP QUOT COP ,"}
+{"id": "OI981225UP.039", "lang": "ain", "glosses": "then-ADV , ???-peck do and"}
+{"id": "OI981225UP.040", "lang": "ain", "glosses": "rich.man kin/people ???-peck and exist.PL , and"}
+{"id": "OI981225UP.041", "lang": "ain", "glosses": "???-peck and then"}
+{"id": "OI981225UP.042", "lang": "ain", "glosses": "evening wait and exist.PL then NI.appearance-black then"}
+{"id": "OI981225UP.043", "lang": "ain", "glosses": "truly only night.raid(er) should/going/surely.COMP NMLZ kin/people be.big-EP-ADV ???"}
+{"id": "OI981225UP.044", "lang": "ain", "glosses": "all 4.A cut-TR.SG and 4.A die-CAUS and not.exist ,"}
+{"id": "OI981225UP.045", "lang": "ain", "glosses": "one-thing.CLF even not.exist and"}
+{"id": "OI981225UP.046", "lang": "ain", "glosses": "all 4.A die-CAUS and not.exist , then rich.man kin/people"}
+{"id": "OI981225UP.048", "lang": "ain", "glosses": "???-make 4.S and"}
+{"id": "OI981225UP.049", "lang": "ain", "glosses": "??? god 4.A worship because COP QUOT voice-POSS-exist.PL and"}
+{"id": "OI981225UP.050", "lang": "ain", "glosses": "???-make person ???-make ,"}
+{"id": "OI981225UP.051", "lang": "ain", "glosses": "??? person ???"}
+{"id": "OI981225UP.052", "lang": "ain", "glosses": "various dumpling make , for.example"}
+{"id": "OI981225UP.053", "lang": "ain", "glosses": "various 4.A ??? be.good 4.A ??? be.big-EP-ADV 4.A make and"}
+{"id": "OI981225UP.054", "lang": "ain", "glosses": "liquor even two.days three.days COP and be.good QUOT COP and"}
+{"id": "OI981225UP.055", "lang": "ain", "glosses": "then , ??? god 4.A ??? QUOT"}
+{"id": "OI981225UP.056", "lang": "ain", "glosses": "4.A ??? worship and"}
+{"id": "OI981225UP.057", "lang": "ain", "glosses": "various 4.A ??? for.example , inaw for.example , liquor for.example be.big-EP-ADV 4.A ??? have-CAUS but"}
+{"id": "OI981225UP.058", "lang": "ain", "glosses": "by.oneself 4.A and and return even 4.A about.APPL-be.unable NMLZ COP"}
+{"id": "OI981225UP.059", "lang": "ain", "glosses": "because 4.A ??? ???-the.inside-carry and"}
+{"id": "OI981225UP.060", "lang": "ain", "glosses": "4.A ??? at"}
+{"id": "OI981225UP.061", "lang": "ain", "glosses": "various 4.A ??? , various inaw , liquor for.example , what COP although be.big-EP-ADV 4.A home at 4.A ??? ???-the.inside-carry and"}
+{"id": "OI981225UP.062", "lang": "ain", "glosses": "4.A by.APPL-REFL-NI.god-COP-CAUS and exist.SG ,"}
+{"id": "OI981225UP.063", "lang": "ain", "glosses": "??? 4.A COP INFR.EV COP"}
+{"id": "sigmorphon_st_lezg1247_1", "lang": "lez", "glosses": "decision-PL one was ."}
+{"id": "sigmorphon_st_lezg1247_3", "lang": "lez", "glosses": "??? what was , ashuq boy ?"}
+{"id": "sigmorphon_st_lezg1247_4", "lang": "lez", "glosses": "what-ERG-DAT , where happened-AOR ?"}
+{"id": "sigmorphon_st_lezg1247_5", "lang": "lez", "glosses": "good ??? say-AOR , ???-PL happened-AOR , 1pl.abs ???-ERG-SPSS-INELAT agree ???-AOR ."}
+{"id": "sigmorphon_st_lezg1247_6", "lang": "lez", "glosses": "well ??? ??? place was , ??? place was ."}
+{"id": "sigmorphon_st_lezg1247_7", "lang": "lez", "glosses": "( ??? )."}
+{"id": "sigmorphon_st_lezg1247_11", "lang": "lez", "glosses": "more-FOC go-AOR himself yard.in-INESS-SPSS ."}
+{"id": "sigmorphon_st_lezg1247_13", "lang": "lez", "glosses": "??? ??? ???-ERG-SBSS-EL ??? nation is-PTP 1pl.abs , ???-PL-FOC very was , ??? nation is-PTP ."}
+{"id": "sigmorphon_st_lezg1247_15", "lang": "lez", "glosses": "this great ??? ???-DAT say-AOR : dear sister , say-AOR , 2sg.gen horse never , say-AOR ."}
+{"id": "sigmorphon_st_lezg1247_16", "lang": "lez", "glosses": "???-PL ???-ENT-PTP ???-INESS-SPSS , ???-PL-FOC , all village-ERG-GEN child-PL ???-FUT-PST ."}
+{"id": "sigmorphon_st_lezg1247_17", "lang": "lez", "glosses": "???-ENT 1pl.abs this ???-POESS , ???-MSD not.make.PRF.PTP-AOP 1pl.gen-DAT ."}
+{"id": "sigmorphon_st_lezg1247_18", "lang": "lez", "glosses": "our ???-FOC one was , ???-FOC one was ."}
+{"id": "sigmorphon_st_lezg1247_19", "lang": "lez", "glosses": "AT.THAT.TIME-INESS », say-ENT , « it ???-ENT ???-DIR », say-ENT , « 2sg.abs king choose.IMP-ENT » say-ENT ."}
+{"id": "sigmorphon_st_lezg1247_20", "lang": "lez", "glosses": "1sg.abs go-PERF-PTP ???-OBL-DAT"}
+{"id": "sigmorphon_st_lezg1247_22", "lang": "lez", "glosses": "come come.out water-SPSS , Bezkhanum"}
+{"id": "sigmorphon_st_lezg1247_25", "lang": "lez", "glosses": "??? seen-TEMP say-AOR that 1sg.ERG , « ??? brother , ???-PL-FOC be-AOR say-IMPF , ??? 1sg.gen dog ."}
+{"id": "sigmorphon_st_lezg1247_26", "lang": "lez", "glosses": "then ??? ???-OBL-AD one ??? put.IMPV-PERF that,.the.same man , another side.on-FOC – ??? , justice , ???-ENT-AOP-PURP , ???-ERG-PURP , ???-ERG-PURP ."}
+{"id": "sigmorphon_st_lezg1247_28", "lang": "lez", "glosses": "???-AOR 1pl.erg one-ERG ??? , apperance-AOR here-SPSS , kazakh was"}
+{"id": "sigmorphon_st_lezg1247_30", "lang": "lez", "glosses": "unfaithful , untrusted ."}
+{"id": "sigmorphon_st_lezg1247_32", "lang": "lez", "glosses": "???-ENT SECOND boy-ERG say-AOR : « dear father », say-AOR , « now 1sg.ERG will.bring-ENT », say-AOR ."}
+{"id": "sigmorphon_st_lezg1247_33", "lang": "lez", "glosses": "but , say-AOR , ???-INESS-AOP ???-ENT , say-AOR , come , say-AOR , mother-DIR-DAT one statement give.HORT you.know 1pl.erg ."}
+{"id": "sigmorphon_st_lezg1247_34", "lang": "lez", "glosses": "???-OBL-GEN ??? ??? you.know , ???"}
+{"id": "sigmorphon_st_lezg1247_35", "lang": "lez", "glosses": "2sg.gen heart-OBL-SPSS ???-FOC ?)"}
+{"id": "sigmorphon_st_lezg1247_36", "lang": "lez", "glosses": "well , ???-DIR-GEN this ???-PL ???-AOP-TEMP , ???-DIR-GEN ??? , they you.know — Uhm , Uhm , time 1sg.ERG-AD-EL say-DAT can-NEG , ??? ??? can-NEG 1sg.ERG-AD-EL 2pl.dat ."}
+{"id": "sigmorphon_st_lezg1247_37", "lang": "lez", "glosses": "1sg.abs that ???-PL-ERG-GEN ???-DIR-DAT ???-DIR-DAT ???-AOR , 1sg.ERG-DAT vacation give-AOR ??? ??? , ??? happened-AOR ."}
+{"id": "sigmorphon_st_lezg1247_38", "lang": "lez", "glosses": "but , say-AOR , one down ???-INESS-SPSS go-MSD 1pl.abs ."}
+{"id": "sigmorphon_st_lezg1247_39", "lang": "lez", "glosses": "that-OBL-SPSS 1pl.erg , 1sg.abs , 1sg.abs ???-INESS ??? ..."}
+{"id": "sigmorphon_st_lezg1247_41", "lang": "lez", "glosses": "« \"Samur\" » newspaper-OBL-GEN fireplace.in ???-Q fire cop-IMPF ."}
+{"id": "sigmorphon_st_lezg1247_44", "lang": "lez", "glosses": "??? still.be,.remain !"}
+{"id": "sigmorphon_st_lezg1247_45", "lang": "lez", "glosses": "call.IMPV-ENT this ???-ERG-DAT say-ENT that , « dear brother , 1pl.abs » say-ENT « sea-OBL-GEN other bank-ERG-DAT get.out-AOC want-FUT 2sg.erg »."}
+{"id": "sigmorphon_st_lezg1247_48", "lang": "lez", "glosses": "??? for took ?"}
+{"id": "sigmorphon_st_lezg1247_52", "lang": "lez", "glosses": "my mother ??? was , my ???-ERG ???-PL was ."}
+{"id": "sigmorphon_st_lezg1247_53", "lang": "lez", "glosses": "then return-AOR ??? , ???-ERG-GEN , ???-DIR-DAT"}
+{"id": "sigmorphon_st_lezg1247_54", "lang": "lez", "glosses": "one escape-IMPF ."}
+{"id": "sigmorphon_st_lezg1247_55", "lang": "lez", "glosses": "???-SPSS-PL-ERG-SPSS-EL 1sg.abs separated cop.NEG , say-IMPF ."}
+{"id": "sigmorphon_st_lezg1247_56", "lang": "lez", "glosses": "???-SPSS-AOP after 1sg.ERG-DAT ??? ??? ??? give-AOR ."}
+{"id": "sigmorphon_st_lezg1247_57", "lang": "lez", "glosses": "like.that happened-AOP-TEMP ???-POESS-DIR what say-IMPF ?"}
+{"id": "sigmorphon_st_lezg1247_58", "lang": "lez", "glosses": "go-ENT 1sg.abs ???-ERG-GEN yard.in-INESS-SPSS ."}
+{"id": "sigmorphon_st_lezg1247_61", "lang": "lez", "glosses": "there-PST after go-MSD 1pl.abs ???-OBL-DAT ."}
+{"id": "sigmorphon_st_lezg1247_62", "lang": "lez", "glosses": "he-AOP ???-SBST-SPSS-AOP Allah agree let.it.be ."}
+{"id": "sigmorphon_st_lezg1247_63", "lang": "lez", "glosses": "??? 1sg.ERG-SUB-EL , 1sg.abs 2sg-SBSS-EL ??? was ???-PL-Q happened-AOR ."}
+{"id": "sigmorphon_st_lezg1247_65", "lang": "lez", "glosses": "that ??? commonly disaster was ."}
+{"id": "sigmorphon_st_lezg1247_66", "lang": "lez", "glosses": "this ??? so.much , 1pl.erg ??? ??? so.much ???-SPSS ."}
+{"id": "sigmorphon_st_lezg1247_68", "lang": "lez", "glosses": "that,.the.same like.this , one boy see-AOR 1sg.ERG-DAT ???-PL-OBL-DAT ???-PL was ???-PST one A.LITTLE ."}
+{"id": "sigmorphon_st_lezg1247_73", "lang": "lez", "glosses": "04 : ???"}
+{"id": "sigmorphon_st_lezg1247_75", "lang": "lez", "glosses": "???-ERG-GEN ??? was 1sg.abs"}
+{"id": "sigmorphon_st_lezg1247_76", "lang": "lez", "glosses": "???-DIR-DAT ??? happened-AOR , ???-DIR-DAT 1pl.abs married happened-AOR ."}
+{"id": "sigmorphon_st_lezg1247_78", "lang": "lez", "glosses": "???-PL-DAT his new chapter-EL ???-PL ???-AOR ???-FUT-IMMANT :"}
+{"id": "sigmorphon_st_lezg1247_79", "lang": "lez", "glosses": "???-PL-OBL-POESS with ??? happened-AOR , good happened-AOR ."}
+{"id": "sigmorphon_st_lezg1247_82", "lang": "lez", "glosses": "but , say-IMPF , Bezkhanum , say-IMPF , ???-INESS all one side ??? , ashuq-ERG-DAT 2sg.erg word give-AOR want-FUT ."}
+{"id": "sigmorphon_st_lezg1247_86", "lang": "lez", "glosses": "1pl.abs return-AOR this one there village-ERG-DAT"}
+{"id": "sigmorphon_st_natu1246_0", "lang": "ntu", "glosses": "but MID-say-PDIR.YON doctor.med SUBR , “ body-1AUGII RL-hurry-COS-1AUGI towel PCLF.HAND-1AUGII .”"}
+{"id": "sigmorphon_st_natu1246_1", "lang": "ntu", "glosses": "so.then PFV RL-go-COS-1AUGI letter.note those five IRR-be-COS vowel GEN1A Natqgu time DEM2.PROΧ , RPRN2-DEM1.DIST-3MINII ???-PCLF.B&G-3MINII-PL : ??? ."}
+{"id": "sigmorphon_st_natu1246_2", "lang": "ntu", "glosses": "foreigner DEM2.DIST IRR-be SUBR-be.big GEN1A school RL.3AUG-be-3AUGIS ᴄᴏᴍ.ᴘʟ name-3MINII priest Tomson , TPNYM ??? ."}
+{"id": "sigmorphon_st_natu1246_3", "lang": "ntu", "glosses": "and Daniel ???-GDIR.UP-APPL-3MINII also book GEN1A word DEM2.DIST RL.PAS-MID-say-PDIR.YON PREP English SUBR dictionary , book dictionary GEN1A Natqgu ."}
+{"id": "sigmorphon_st_natu1246_4", "lang": "ntu", "glosses": "chapter DEM2.DIST nine"}
+{"id": "sigmorphon_st_natu1246_5", "lang": "ntu", "glosses": "IRR-ask-TR-only-1AUGI place.DEM2.DIST PREP camp week four , and word bishop Baddeley DEM2.DIST RL-go-COS-PDIR.YON-3MINIS SUBR IRR-travel-PDIR.YON-1AUGI DAT.3MINII place.DEM2.DIST Malaita ."}
+{"id": "sigmorphon_st_natu1246_6", "lang": "ntu", "glosses": "???-PDIR.YON-1AUGI and NMLZ1-save-NMLZ.POSS corner.3D DEM2.DIST , ???-PDIR.HITHER-1AUGII and be.1AUGII DEM2.DIST RL-be.good-COS-3MINIS PREP a mountain SUBR-be.small and be.1AUGII DEM2.DIST RL-bad-COS ."}
+{"id": "sigmorphon_st_natu1246_7", "lang": "ntu", "glosses": "??? . PREP NMLZ1-sleep-COS-NMLZ.POSS-1MINII and image ???"}
+{"id": "sigmorphon_st_natu1246_8", "lang": "ntu", "glosses": "if IRR-allow-APPL-mq(PDIR.HITHER).q(2MINI) NMLZ1-go-NMLZ.POSS-PDIR.YON-1AUGI PREP ship PCLF.HAND-2MINII and ???-PDIR.YON-3MINIA boat PCLF.HAND-1AUGII ?”"}
+{"id": "sigmorphon_st_natu1246_9", "lang": "ntu", "glosses": "SUBR ???-bz(PDIR.YON).o(1MINI) DEM2.DIST PREP ship , PFV RL-two-COS captain SUBR 3AUG-put-GDIR.IN-PDIR.YON-3AUGIA be.1MINII ."}
+{"id": "sigmorphon_st_natu1246_10", "lang": "ntu", "glosses": "PFV RL-be.good-COS-3MINIS Metalo NMLZ1-work-NMLZ.POSS-3MINII , and 3AUG-put-PDIR.YON needlefish that.one be.small PAS-see-COS-also-PDIR.YON ."}
+{"id": "sigmorphon_st_natu1246_11", "lang": "ntu", "glosses": "??? ??? SUBR CAUS-return-PDIR.HITHER-3MINIA DEM2.DIST PREP school PFV RL-go-GDIR.IN-COS-1AUGI COM.DU ."}
+{"id": "sigmorphon_st_natu1246_12", "lang": "ntu", "glosses": "vowel these PREP time PCLF.B&G Rik Biukan , head vowel these RL.PAS-broken.stick.like.obj-TR-GDIR.DOWN ."}
+{"id": "sigmorphon_st_natu1246_13", "lang": "ntu", "glosses": "and ??? IRR-plant IRR-exchange-3MINIA ??? Sunday PREP NMLZ1-become-NMLZ.POSS-3MINII typist PCLF.RSBL-1AUGII ."}
+{"id": "sigmorphon_st_natu1246_14", "lang": "ntu", "glosses": "SUBR reach-bz(PDIR.YON).o(1MINI) DEM2.DIST year SUBR-be.one , PFV RL-take-COS SUBR-be.big GEN1A school be.1MINII PREP NMLZ1-work-NMLZ.POSS-1MINII PREP insides house PCLF.B&G-3MINII PREP year ??? ."}
+{"id": "sigmorphon_st_natu1246_15", "lang": "ntu", "glosses": "RL-say-COS-APPL-bz(PDIR.YON).o(1MINI)-3MINIIP DAT.3MINII time-3MINII three , but NEG-allow-APPL-PDIR.HITHER-3MINIA-NEG all ."}
+{"id": "sigmorphon_st_natu1246_16", "lang": "ntu", "glosses": "house ??? ."}
+{"id": "sigmorphon_st_natu1246_17", "lang": "ntu", "glosses": "SUBR none DEM2.DIST child SUBR see-1MINI and SUBR CAUS-return-PDIR.HITHER-3MINIA word-1MINII , PFV ???-TR-COS mind-1MINII SUBR image ??? this RL.3AUG-speak-PDIR.HITHER DAT.1MINII ."}
+{"id": "sigmorphon_st_natu1246_18", "lang": "ntu", "glosses": "but MID-say-PDIR.YON captain SUBR , “ ??? here NMLZ1-sleep-COS-NMLZ.POSS-1MINII be.2MINII PREP NMLZ1-work-NMLZ.POSS-2MINII but NMLZ1-return-NMLZ.POSS-PDIR.HITHER-1MIN.CMB NMLZ1-work-NMLZ.POSS doctor.med .”"}
+{"id": "sigmorphon_st_natu1246_19", "lang": "ntu", "glosses": "and PFV RL-MID-say-COS-PDIR.HITHER-3MINIA NMLZ1-boil-NMLZ.POSS-3MINII place.DEM2.DIST ???-GDIR.OUT-CMPL neck-1AUGII ."}
+{"id": "sigmorphon_st_natu1246_20", "lang": "ntu", "glosses": "be.3MINII only SUBR NMLZ1-work-NMLZ thing all these AT.ΦNT.PL.PL PREP place : tree , grass , rope , ??? , bird , tree , thing SUBR-3AUG-be.small SUBR 3AUG-ask-INTS-3AUGIS and SUBR 3AUG-ask-INTS-3AUGIS ."}
+{"id": "sigmorphon_st_natu1246_21", "lang": "ntu", "glosses": "so.then a day , SUBR-be.big GEN1A monk MID-say-PDIR.YON-3MINIA PREP Mwekati ??? GEN1A village Ncnqmz.vil , SUBR , “ say-PDIR.YON just PREP Mzdealwx , if want mind-3MINII NMLZ1-go-NMLZ.POSS-PDIR.YON-1AUGI a thing SUBR ??? DAT.1AUGII or no ?”"}
+{"id": "sigmorphon_st_natu1246_22", "lang": "ntu", "glosses": "RPRN2-DEM1.DIST-3MINII-PL class ??? and ??? ."}
+{"id": "sigmorphon_st_natu1246_23", "lang": "ntu", "glosses": "doctor.med Foks SUBR turn-path-PDIR.HITHER-3MINIA DEM2.DIST behind , because ???-PDIR.HITHER-3MINIA umbrella SUBR IRR-cover.from.rain-APPL-bz(PDIR.YON).o(1MINI) basket PCLF.HAND-3MINII DEM2.DIST RL-wear.around.neck-1MINI , side head-3MINII SUBR-left.side PFV RL-bang-GDIR.IN-COS place ??? GEN1A a tree coconut SUBR SUBR-bent-GDIR.OUT-PDIR.HITHER PREP road ."}
+{"id": "sigmorphon_st_natu1246_24", "lang": "ntu", "glosses": "and crew PCLF.RSBL-3AUGII-PL RL.3AUG-MID-take-also-3AUGIS , because RL-go-DSTR-always-1AUGI ᴄᴏᴍ.ᴘʟ PREP NMLZ1-work-NMLZ PREP garden , NMLZ1-work-NMLZ house , ??? dog , ??? chicken , ???-3MINIS sea and ???-1AUGI ᴄᴏᴍ.ᴘʟ PREP dance.ring ."}
+{"id": "sigmorphon_st_natu1246_25", "lang": "ntu", "glosses": "be.1AUGII SUBR ???-just ??? DAT.3MINII two ."}
+{"id": "sigmorphon_st_natu1246_26", "lang": "ntu", "glosses": "so.then ??? PREP morning , wash-INTS-GDIR.OUT-1MINI eye-1MINII , ???-INTS-1MINII cloth GEN1A Sunday and PFV RL-go-COS-bz(PDIR.YON).o(1MINI) house PCLF.B&G-3MINII ."}
+{"id": "sigmorphon_st_natu1246_27", "lang": "ntu", "glosses": "mankind RL.3AUG-be-INTS-just SUBR 3AUG-go-GDIR.DOWN-also-3AUGIS PREP camp PCLF.B&G-1AUGII ."}
+{"id": "sigmorphon_st_natu1246_28", "lang": "ntu", "glosses": "PFV RL-MID-say-COS-PDIR.HITHER-3MINIA SUBR , \" RL-exclaimed-about-2MINI NMLZ1-work-NMLZ here ?\""}
+{"id": "sigmorphon_st_natu1246_29", "lang": "ntu", "glosses": "priest Lesile be.3ᴀᴜɢII ᴄᴏᴍ.ᴘʟ child those four NEG-3AUG-see-COS-3AUGIA-NEG PCLF.RSBL-3AUGII those 3AUG-start-3AUGIS PREP water PREP NMLZ1-drink-NMLZ.POSS-3AUGII ."}
+{"id": "sigmorphon_st_natu1246_30", "lang": "ntu", "glosses": "Be.god be.3MINII mankind SUBR ??? , ??? , ??? ??? , ??? and none SUBR ??? image-3MINII ."}
+{"id": "sigmorphon_st_natu1246_31", "lang": "ntu", "glosses": "book those be.3ᴀᴜɢII they.here , book GEN1A holy.writings DEM2.DIST afterward-3MINIS , book GEN1A NMLZ1-MID-spotted-GDIR.DOWN-APPL , and book GEN1A ??? ."}
+{"id": "sigmorphon_st_natu1246_32", "lang": "ntu", "glosses": "chapter DEM2.DIST six"}
+{"id": "sigmorphon_st_natu1246_33", "lang": "ntu", "glosses": "stay-GDIR.UP-also-PDIR.YON-3MINIS bird GEN1A sea and bush , and stay-GDIR.UP-also-PDIR.YON-3MINIS tree GEN1A sea and ??? GEN1A bush ."}
+{"id": "sigmorphon_st_natu1246_34", "lang": "ntu", "glosses": "but reach-PDIR.HITHER-3MINIA time DEM2.PROΧ PFV RL.3AUG-go-still-3AUGIS ."}
+{"id": "sigmorphon_st_natu1246_35", "lang": "ntu", "glosses": "???-1MINII-3MINIIP time those NMLZ1-work-NMLZ.POSS church.building and companions CAUS-eat-SUBR-holy-INTS ."}
+{"id": "sigmorphon_st_natu1246_36", "lang": "ntu", "glosses": "begin-GDIR.IN-1MINI NMLZ1-work-NMLZ PREP January 1949 ."}
+{"id": "sigmorphon_st_natu1246_37", "lang": "ntu", "glosses": "IRR-ask-TR-only-1AUGI ??? week three and be.1AUGII ᴄᴏᴍ.ᴘʟ bishop DEM2.DIST RL-go-GDIR.DOWN-COS-1AUGI sea RL-see-COS-1AUGI PREP a village name-3MINII Fiu.vil ."}
+{"id": "sigmorphon_st_natu1246_38", "lang": "ntu", "glosses": "but RL-say-PDIR.YON-1AUGI DAT.3MINII MID-say-PDIR.YON-3MINIA be.1AUGII , PFV RL-allow-COS-PDIR.YON-3MINIA be.1AUGII PREP midst people those ."}
+{"id": "sigmorphon_st_natu1246_39", "lang": "ntu", "glosses": "group DEM2.DIST PREP priest Lesile 3AUG-go-3AUGIS and PFV RL.3AUG-travel-COS-3AUGIS place ??? ."}
+{"id": "sigmorphon_st_natu1246_40", "lang": "ntu", "glosses": "3AUG-enter.in-3AUGIS IRR-declare-REFL-3AUGIS PREP base Cross DEM2.DIST ."}
+{"id": "sigmorphon_st_natu1246_41", "lang": "ntu", "glosses": "PREP back.part-3MINII , SUBR-be.big GEN1A monk those ???-path-GDIR.OUT-3MINIA-3MINIIP AT.ΦNT.PL be.1AUGII those ???-TR-PL , go-PDIR.YON-1AUGI PFV RL-go-COS-PDIR.YON-1AUGI ᴄᴏᴍ.ᴘʟ PREP ???-APPL-PDIR.YON PREP Mzdealwx ."}
+{"id": "sigmorphon_st_natu1246_42", "lang": "ntu", "glosses": "MID-say-PDIR.HITHER SUBR-be.big GEN1A-1AUGII priest Wili SUBR , \" who 3AUG-want neck-3AUGII NMLZ1-go-APPL , IRR-go-3AUGIS , but be.1MINII ???-be.happy-INTS-bz(PDIR.YON).o(1MINI) here .\""}
+{"id": "sigmorphon_st_natu1246_43", "lang": "ntu", "glosses": "NMLZ1-work-NMLZ.POSS-1AUGII PREP school , ???-GEN1A mankind SUBR SUBR-3AUG-do.sorcery-3AUGIS money ."}
+{"id": "sigmorphon_st_natu1246_44", "lang": "ntu", "glosses": "PFV RL-two-COS priest DAT.1AUGII SUBR , \" be.2AUGII Anglican and be.1AUGII Catholic , time DEM2.DIST IRR-travel-COS-APPL-1AUGII PREP church.building PREP morning and evening , IRR-believe-also-2AUGI house DEM2.PROΧ RL-cook-APPL-2AUGI ."}
+{"id": "sigmorphon_st_natu1246_45", "lang": "ntu", "glosses": "and eye-1MINII ??? ."}
+{"id": "sigmorphon_st_natu1246_46", "lang": "ntu", "glosses": "so.then PFV RL.3AUG-travel-COS-3AUGIS also Reef.Is ."}
+{"id": "sigmorphon_st_natu1246_47", "lang": "ntu", "glosses": "and PFV RL.3AUG-laugh-about-COS-3AUGIA Aijz RL-two-GDIR.IN-COS-PDIR.YON NEG-3AUG-see-COS-3AUGIA-NEG ."}
+{"id": "sigmorphon_st_natu1246_48", "lang": "ntu", "glosses": "and ??? sea ."}
+{"id": "sigmorphon_st_natu1246_49", "lang": "ntu", "glosses": "field manioc DEM2.DIST IRR-plant also those therein pineapple ."}
+{"id": "sigmorphon_st_natu1246_50", "lang": "ntu", "glosses": "??? . Mzdealwx ???-very-GDIR.OUT-3MINIA NMLZ1-MID-break-TR-NMLZ.POSS-3MINII god"}
+{"id": "sigmorphon_st_natu1246_51", "lang": "ntu", "glosses": "???-APPL-PDIR.YON-1AUGI PREP god , and be.1AUGII DEM2.DIST RL-hurry-COS-1AUGI and RL-eat-COS-1AUGI ."}
+{"id": "sigmorphon_st_natu1246_52", "lang": "ntu", "glosses": "want neck-1AUGII book these four NMLZ1-steal-TR-NMLZ.POSS-PDIR.YON-3AUGIA time SUBR-be.one ."}
+{"id": "sigmorphon_st_natu1246_53", "lang": "ntu", "glosses": "house there ??? PREP side GEN1A water ."}
+{"id": "sigmorphon_st_natu1246_54", "lang": "ntu", "glosses": "NMLZ1-help-NMLZ.POSS NMLZ1-be.schooled-NMLZ PREP moon IRR-MID-take-GDIR.DOWN-PDIR.YON 1943 ."}
+{"id": "sigmorphon_st_natu1246_55", "lang": "ntu", "glosses": "SUBR think-TR mind-1MINII NMLZ1-call-NMLZ.POSS-1MINII DEM2.DIST , PFV RL-go-GDIR.IN-COS-bz(PDIR.YON).o(1MINI) PREP ??? GEN1A Society , ??? ??? , NMLZ1-enter.in-NMLZ.POSS-1MINII ."}
+{"id": "sigmorphon_st_natu1246_56", "lang": "ntu", "glosses": "so.then be.1MINII DEM2.DIST IRR-take-COS-1MINI PREP ship ."}
+{"id": "sigmorphon_st_natu1246_57", "lang": "ntu", "glosses": "NMLZ1-work-NMLZ.POSS-1MINII PREP NMLZ1-MID-exchange-NMLZ holy.writings PREP Natqgu SUBR IRR-bad-much-3MINIA DEM2.DIST , PFV RL-MID-say-COS-bz(PDIR.YON).o(1MINI) PREP ??? NMLZ1-enter.in-NMLZ.POSS-1MINII PREP NMLZ1-become-NMLZ.POSS-1MINII SUBR-CAUS-go-peace ."}
+{"id": "sigmorphon_st_natu1246_58", "lang": "ntu", "glosses": "PCLF.RSBL-3AUGII MID-two-APPL-3AUGII child 3AUG-four-3AUGIS ."}
+{"id": "sigmorphon_st_natu1246_59", "lang": "ntu", "glosses": "rope TPNYM ??? PCLF.HAND-3MINII PFV ??? there wq PREP back.part house , and be Be.god GEN1A ??? PCLF.HAND-3MINII needlefish .\""}
+{"id": "sigmorphon_st_natu1246_60", "lang": "ntu", "glosses": "???-SUBR-holy-PL therein and neck-3AUGII be.one-TR SUBR RL.3AUG-laugh-about-COS-3AUGIA village PCLF.B&G-3AUGII ."}
+{"id": "sigmorphon_st_natu1246_61", "lang": "ntu", "glosses": "school DEM1.DIST ???-just child ??? , but ??? therein , and child IRR-go-3AUGIS , child mankind and child female ."}
+{"id": "sigmorphon_st_natu1246_62", "lang": "ntu", "glosses": "IRR-travel-PDIR.YON-1AUGI Veranaaso friend-1AUGII those Fiu.vil , Tzngarare and Tzlede PFV 3AUG-be-COS-3AUGIS therein , but ??? ."}
+{"id": "sigmorphon_st_natu1246_63", "lang": "ntu", "glosses": "SUBR ??? NMLZ1-CAUS-go-NMLZ.POSS-PDIR.HITHER-3MINIA ??? tree DEM2.DIST , be.1MINII DEM2.DIST MID-pick-COS-1MINI and RL-MID-say-COS-bz(PDIR.YON).o(1MINI) DAT.3MINII SUBR , “ father , IRR-jump-GDIR.IN-1AUGI PREP doorway DEM2.DIST because ??? DAT.1AUGII SUBR doorway DEM2.DIST PAS-restrict-APPL NMLZ1-MID-smoke.tobacco-near-GDIR.IN-NMLZ.POSS-1AUGII therein .”"}
+{"id": "sigmorphon_st_natu1246_64", "lang": "ntu", "glosses": "PREP back.part-3MINII , SUBR IRR-bandage-TR SUBR-3AUG-be.big GEN1A-1AUGII-PL image demon DEM2.DIST PCLF.DRINK-3MINII RL-say-PDIR.YON-1AUGI and ??? RL.3AUG-MID-peel-3AUGIS 3AUG-die-PLCT-together-3AUGIS , and NMLZ1-food.parcel-GEN1A hog.plum.fruit those two ???-INTS-GDIR.IN-true-1AUGI , PFV 3AUG-see-GDIR.IN-COS-PDIR.HITHER-3AUGIA DAT.1AUGII ."}
+{"id": "sigmorphon_st_natu1246_65", "lang": "ntu", "glosses": "PFV RL-MID-say-COS-PDIR.YON priest Lesile SUBR ??? INDF.SG be.3ᴀᴜɢII , but none because 3AUG-die-PLCT-together-3AUGIS ."}
+{"id": "sigmorphon_st_natu1246_66", "lang": "ntu", "glosses": "time DEM1.DIST NMLZ1-strong-NMLZ.POSS PREP vowel DEM2.DIST ???-GDIR.OUT-CMPL RL.PAS-broken.stick.like.obj-TR-GDIR.DOWN head-3MINII ."}
+{"id": "sigmorphon_st_natu1246_67", "lang": "ntu", "glosses": "place many SUBR RL-wait-TR-APPL-1AUGII group people SUBR RL.3AUG-work-3AUGIS PREP road ."}
+{"id": "sigmorphon_st_natu1246_68", "lang": "ntu", "glosses": "and time there-just 3AUG-be.happy-INTS-much-APPL rain , wind , ??? and ??? , hear-PDIR.YON-1AUGI whistle RL-cry-COS-3MINIS also ."}
+{"id": "sigmorphon_st_natu1246_69", "lang": "ntu", "glosses": "want mind-1MINII RL-take-PDIR.HITHER-3MINIA thing-DEM2.DIST see-1MINI DAT.12AUGII and ??? DAT.3MINII .”"}
+{"id": "sigmorphon_st_natu1246_70", "lang": "ntu", "glosses": "but mankind ???-COS people SUBR RL.3AUG-see-only ."}
+{"id": "sigmorphon_st_natu1246_71", "lang": "ntu", "glosses": "??? torchlight DEM2.DIST PREP a ??? SUBR-be.small-INTS PREP insides sand ."}
+{"id": "sigmorphon_st_natu1246_72", "lang": "ntu", "glosses": "village PCLF.B&G-1AUGII Narnztilolx.vil , village DEM2.DIST extremely.good and eye-3MINII clear ."}
+{"id": "sigmorphon_st_natu1246_73", "lang": "ntu", "glosses": "RL-travel-APPL there PREP war-hidden NEG-IRR-be-COS-NEG reach-PDIR.HITHER-3MINIA time DEM2.PROΧ and PFV ??? ."}
+{"id": "sigmorphon_st_natu1246_74", "lang": "ntu", "glosses": "PREP time-3MINII ORD-two SUBR PAS-restrict-APPL again monk , CAUS-trust-GDIR.IN-bz(PDIR.YON).o(1MINI) ᴄᴏᴍ.ᴘʟ PREP NMLZ1-go-NMLZ.POSS-3AUGII ."}
+{"id": "sigmorphon_st_natu1246_75", "lang": "ntu", "glosses": "???-1AUGI doctor.med and captain Nea.vil , 3AUG-be.happy-about-3AUGIA because SUBR-3AUG-be.big GEN1A-1AUGII-PL 3AUG-go-PDIR.YON-3AUGIS ᴄᴏᴍ.ᴘʟ PREP NMLZ1-tell.a.story-NMLZ.POSS-3AUGII ᴄᴏᴍ.ᴘʟ ."}
+{"id": "sigmorphon_st_natu1246_76", "lang": "ntu", "glosses": "??? . letter.note ORD-two SUBR PAS-write-PDIR.YON PREP mountain Tzlede and NMLZ1-go-APPL Tzngarare"}
+{"id": "sigmorphon_st_natu1246_77", "lang": "ntu", "glosses": "said-again-PDIR.YON John SUBR , “ son-2MINII DEM1.PROΧ-PL be.big ??? DAT.1MINII ???-1AUGI be.3ᴀᴜɢII , ???-1AUGI ᴄᴏᴍ.ᴘʟ and ???-1AUGI ᴄᴏᴍ.ᴘʟ ."}
+{"id": "sigmorphon_st_natu1246_78", "lang": "ntu", "glosses": "krlc RL-say-COS-APPL-bz(PDIR.YON).o(1MINI)-3MINIIP , SUBR name SUBR RL.3AUG-be-INTS-just be.3MINII DEM1.DIST only.one PREP thing bad SUBR ??? ."}
+{"id": "sigmorphon_st_natu1246_79", "lang": "ntu", "glosses": "PFV RL-MID-say-COS-bz(PDIR.YON).o(1MINI) DAT.3MINII SUBR ???-GDIR.UP-bz(PDIR.YON).o(1MINI) bush ."}
+{"id": "sigmorphon_st_natu1246_80", "lang": "ntu", "glosses": "but NEG-allow-APPL-PDIR.HITHER-3MINIA-NEG ."}
+{"id": "sigmorphon_st_natu1246_81", "lang": "ntu", "glosses": "???-TR-1MINI year eight PREP NMLZ1-become-NMLZ.POSS-1MINII SUBR-CAUS-go-peace ."}
+{"id": "sigmorphon_st_natu1246_82", "lang": "ntu", "glosses": "SUBR none DEM2.DIST TPNYM Japan SUBR 3AUG-see-3AUGII PREP school , PFV RL.3AUG-crawl-thruout-TR-COS-3AUGIA road DEM2.DIST MID-say-3MINIA village ??? ."}
+{"id": "sigmorphon_st_natu1246_83", "lang": "ntu", "glosses": "???-INTS-GDIR.IN-1AUGI outside PREP house PCLF.B&G monk ."}
+{"id": "sigmorphon_st_natu1246_84", "lang": "ntu", "glosses": "SUBR-be.big GEN1A school DEM2.DIST , priest ??? , ???-TR-GDIR.IN-3MINIA be.1AUGII PREP a house GEN1A NMLZ1-sleep-NMLZ SUBR be.empty-3MINIS ."}
+{"id": "sigmorphon_st_natu1246_85", "lang": "ntu", "glosses": "so.then PFV IRR-MID-believe-afterward-COS-1MINI DEM2.DIST thing SUBR SUBR-NEG-be.good-NEG SUBR RL-hang-GDIR.OUT-APPL-1MINII ."}
+{"id": "sigmorphon_st_natu1246_86", "lang": "ntu", "glosses": "and be.1AUGII IRR-travel-COS-APPL-1AUGII ??? ."}
+{"id": "sigmorphon_st_natu1246_87", "lang": "ntu", "glosses": "but ???-much-1AUGI because SUBR-be.big DEM2.DIST ???-also-PDIR.HITHER-3MINIA neck-1AUGII ."}
+{"id": "sigmorphon_st_natu1246_88", "lang": "ntu", "glosses": "house sing-3MINII-PL ???-PL sea all ."}
+{"id": "sigmorphon_st_natu1246_89", "lang": "ntu", "glosses": "so.then ??? again DEM2.DIST be.one , and SUBR six PFV RL-sleep-INTS-COS-3MINIS because ???-much-1AUGI TPNYM Japan ."}
+{"id": "sigmorphon_st_natu1246_90", "lang": "ntu", "glosses": "hear-bz(PDIR.YON).o(1MINI) Mcnika RL-MID-say-COS-PDIR.HITHER-3MINIA DAT.1MINII SUBR , \" ??? , where Jesus DEM2.DIST ??? ??? time DEM2.DIST RL-hang-GDIR.OUT-APPL-1MINII ?\""}
+{"id": "sigmorphon_st_natu1246_91", "lang": "ntu", "glosses": "3AUG-go PREP Sunday those 3AUG-awaken-wrong-GDIR.UP-APPL-PDIR.HITHER doctor.med Fox here PREP NMLZ1-CAUS-eat-SUBR-holy-NMLZ.POSS-3MINII , 3AUG-enter.in-again-PDIR.HITHER child SUBR-be.one ."}
+{"id": "sigmorphon_st_natu1246_92", "lang": "ntu", "glosses": "PREP NMLZ1-travel-NMLZ.POSS-1AUGII DEM2.DIST water , SUBR-be.big GEN1A-1AUGII ???-GDIR.DOWN-PDIR.YON-3MINIA Japan three ."}
+{"id": "sigmorphon_st_natu1246_93", "lang": "ntu", "glosses": "chapter DEM2.DIST three"}
+{"id": "sigmorphon_st_natu1246_94", "lang": "ntu", "glosses": "Joseph SUBR ???-again-PDIR.HITHER-3MINIA DEM2.DIST PREP hospital PFV RL-MID-say-COS-PDIR.HITHER captain DAT.1MINII IRR-tell-also-1MINI NMLZ1-work-NMLZ.POSS Joseph ."}
+{"id": "sigmorphon_st_natu1246_95", "lang": "ntu", "glosses": "be.good PFV RL.3AUG-return-COS-again-PDIR.YON-3AUGIS ."}
+{"id": "sigmorphon_st_natu1246_96", "lang": "ntu", "glosses": "but NMLZ1-strong-NMLZ.POSS all IRR-travel-COS-APPL-1AUGII ."}
+{"id": "sigmorphon_st_natu1246_97", "lang": "ntu", "glosses": "PAS-do-TR-PDIR.YON monk DEM2.DIST ??? ???-3MINII two IRR-roasted.greens.on.stone-APPL ."}
+{"id": "sigmorphon_st_natu1246_98", "lang": "ntu", "glosses": "???-together-1AUGI house PCLF.B&G-1AUGII ᴄᴏᴍ.ᴘʟ ."}
+{"id": "sigmorphon_st_nyan1302_0", "lang": "nyb", "glosses": "CM-then DEF CM-top ."}
+{"id": "sigmorphon_st_nyan1302_2", "lang": "nyb", "glosses": "just 2SG-see that then CM-person DEF all DEF"}
+{"id": "sigmorphon_st_nyan1302_3", "lang": "nyb", "glosses": "CM-second ??? ADDRESSIVE_PARTICLE"}
+{"id": "sigmorphon_st_nyan1302_4", "lang": "nyb", "glosses": "3SG-be_at as CM-necklace DEF REL CM-woman"}
+{"id": "sigmorphon_st_nyan1302_5", "lang": "nyb", "glosses": "1PL-say tell 2PL"}
+{"id": "sigmorphon_st_nyan1302_6", "lang": "nyb", "glosses": "AM-this just is_this"}
+{"id": "sigmorphon_st_nyan1302_7", "lang": "nyb", "glosses": "SCONN-that 3PL-go_to ??? just 3PL-go_to ??? ,"}
+{"id": "sigmorphon_st_nyan1302_8", "lang": "nyb", "glosses": "therefore 1PL all DEF 1PL-PROG-put_in CM-hand"}
+{"id": "sigmorphon_st_nyan1302_10", "lang": "nyb", "glosses": "1PL-VENTIVE-gather COMP ??? ,"}
+{"id": "sigmorphon_st_nyan1302_11", "lang": "nyb", "glosses": "2SG-NEG:PST-see CM-path 2SG-go_to CM-chief-DEF"}
+{"id": "sigmorphon_st_nyan1302_12", "lang": "nyb", "glosses": "2SG-own also thus ?"}
+{"id": "sigmorphon_st_nyan1302_13", "lang": "nyb", "glosses": "uhm CM-thing-every-thing CM-everythingAM-NEG:PRES-PROG-show at CM-forest DEF inside ,"}
+{"id": "sigmorphon_st_nyan1302_14", "lang": "nyb", "glosses": "thus CM-word-DEF that ,"}
+{"id": "sigmorphon_st_nyan1302_16", "lang": "nyb", "glosses": "therefore CM-word AM-this with uhm CM-custom REL"}
+{"id": "sigmorphon_st_nyan1302_17", "lang": "nyb", "glosses": "CM-time AM-two ,"}
+{"id": "sigmorphon_st_nyan1302_19", "lang": "nyb", "glosses": "then now ???"}
+{"id": "sigmorphon_st_nyan1302_20", "lang": "nyb", "glosses": "uhm 3PL-FUT-cut CM-state at here 3SG-NEG:be"}
+{"id": "sigmorphon_st_nyan1302_21", "lang": "nyb", "glosses": "CM-Okume"}
+{"id": "sigmorphon_st_nyan1302_22", "lang": "nyb", "glosses": "COMP 3PL give church 1SG-go ,"}
+{"id": "sigmorphon_st_nyan1302_23", "lang": "nyb", "glosses": "as_for remain Nyagbo_Sroe at CM-then ."}
+{"id": "sigmorphon_st_nyan1302_24", "lang": "nyb", "glosses": "CM-medicine REL 3SG this that COMP CM-show ,"}
+{"id": "sigmorphon_st_nyan1302_25", "lang": "nyb", "glosses": "1PL-FUT-put CM-underneath that 3SG-want"}
+{"id": "sigmorphon_st_nyan1302_26", "lang": "nyb", "glosses": "CM-then CM:PL-tree for_a_long_time 3PL-VENITIVE-reach"}
+{"id": "sigmorphon_st_nyan1302_27", "lang": "nyb", "glosses": "3PL-FUT-cook CM:PL-thing ,"}
+{"id": "sigmorphon_st_nyan1302_28", "lang": "nyb", "glosses": "that's_right ,"}
+{"id": "sigmorphon_st_nyan1302_29", "lang": "nyb", "glosses": "then 3SG-ITIVE-roam CM-state inside 3SG:Poss ,"}
+{"id": "sigmorphon_st_nyan1302_31", "lang": "nyb", "glosses": "3PL-see ,"}
+{"id": "sigmorphon_st_nyan1302_32", "lang": "nyb", "glosses": "??? AM-this CM-top ,"}
+{"id": "sigmorphon_st_nyan1302_33", "lang": "nyb", "glosses": "then CM-beverage-DEF 3PL-walk ,"}
+{"id": "sigmorphon_st_nyan1302_34", "lang": "nyb", "glosses": "REL if 2SG-eat CM-dawadawa_tree 3SG ??? CM:PL-thing boil_swells ???-thing boil_swells remain ,"}
+{"id": "sigmorphon_st_nyan1302_35", "lang": "nyb", "glosses": "but 2SG-see CM-water-DEF all AM-already-comeREL 2SG-blow ,"}
+{"id": "sigmorphon_st_nyan1302_36", "lang": "nyb", "glosses": "therefore 2SG-own also thus exactly AM-be_located"}
+{"id": "sigmorphon_st_nyan1302_37", "lang": "nyb", "glosses": "REL 1PL-do ,"}
+{"id": "sigmorphon_st_nyan1302_38", "lang": "nyb", "glosses": "2SG-come_with NEG:be_at inside then CM:PL-state-owner AM-see 2SG ,"}
+{"id": "sigmorphon_st_nyan1302_39", "lang": "nyb", "glosses": "as 3SG-drink CM-little as uhm ,"}
+{"id": "sigmorphon_st_nyan1302_40", "lang": "nyb", "glosses": "CM:PL-Tutrugbu_person DEF CM-stick ,"}
+{"id": "sigmorphon_st_nyan1302_41", "lang": "nyb", "glosses": "3SG-be happiness CM-word 3SG-be happiness CM-word ,"}
+{"id": "sigmorphon_st_nyan1302_42", "lang": "nyb", "glosses": "CM-1PL all now"}
+{"id": "sigmorphon_st_nyan1302_43", "lang": "nyb", "glosses": "just then 3PL-look_at ??? face ,"}
+{"id": "sigmorphon_st_nyan1302_44", "lang": "nyb", "glosses": "REL 3SG-be CM:PL-Tutrugbu_person-state REL CM-3SG CM-today ."}
+{"id": "sigmorphon_st_nyan1302_45", "lang": "nyb", "glosses": "3SG-be ??? REL 2SG-cook just ,"}
+{"id": "sigmorphon_st_nyan1302_46", "lang": "nyb", "glosses": "CM-woman-DEF 3SG AM-take-3SG ,"}
+{"id": "sigmorphon_st_nyan1302_47", "lang": "nyb", "glosses": "CM-old_persoN ."}
+{"id": "sigmorphon_st_nyan1302_48", "lang": "nyb", "glosses": "therefore uhm 1PL take CM-tree CM-3SG 1PL take cook CM-medicine DEF give CM-child ."}
+{"id": "sigmorphon_st_nyan1302_49", "lang": "nyb", "glosses": "1PL-PROG-give at CM:PL-skin be_cold inside ,"}
+{"id": "sigmorphon_st_nyan1302_51", "lang": "nyb", "glosses": "thus CM-learn 3SG-be_contained PL ,"}
+{"id": "sigmorphon_st_nyan1302_52", "lang": "nyb", "glosses": "then as_for 2SG-ask CM-word this very ,"}
+{"id": "sigmorphon_st_nyan1302_54", "lang": "nyb", "glosses": "CM-man as_for DEF AM-come CM-table DEF skin"}
+{"id": "sigmorphon_st_nyan1302_55", "lang": "nyb", "glosses": "then CM-dog AM-one 3SG-VENTIVE-pierce 3SG-head"}
+{"id": "sigmorphon_st_nyan1302_57", "lang": "nyb", "glosses": "SCONN-that 1PL-say CM-custom REL AM-this 1PL"}
+{"id": "sigmorphon_st_nyan1302_58", "lang": "nyb", "glosses": "therefore 1SG-FUT-put_in CM-underneath"}
+{"id": "sigmorphon_st_nyan1302_59", "lang": "nyb", "glosses": "that's_right CM:PL-man also"}
+{"id": "sigmorphon_st_nyan1302_60", "lang": "nyb", "glosses": "1PL-do CM-3SG CM:PL-Ewe_people-DEF ,"}
+{"id": "sigmorphon_st_nyan1302_61", "lang": "nyb", "glosses": "CM-water-DEF be_high(river) ,"}
+{"id": "sigmorphon_st_nyan1302_62", "lang": "nyb", "glosses": "1PL that's_right ,"}
+{"id": "sigmorphon_st_nyan1302_64", "lang": "nyb", "glosses": "REL 3SG-VENTIVE-leave 3SG-go Accra DEF ,"}
+{"id": "sigmorphon_st_nyan1302_65", "lang": "nyb", "glosses": "just-TP ,"}
+{"id": "sigmorphon_st_nyan1302_66", "lang": "nyb", "glosses": "AM-PROG-ask CM-sister ??? give inside"}
+{"id": "sigmorphon_st_nyan1302_68", "lang": "nyb", "glosses": "just-TP CM-bird widower-widower certain 3PL-say"}
+{"id": "sigmorphon_st_nyan1302_70", "lang": "nyb", "glosses": "CM:PL-beverage CM-friend ??? ,"}
+{"id": "sigmorphon_st_nyan1302_71", "lang": "nyb", "glosses": "that COMP 1PL-do ,"}
+{"id": "sigmorphon_st_nyan1302_72", "lang": "nyb", "glosses": "??? ,"}
+{"id": "sigmorphon_st_nyan1302_73", "lang": "nyb", "glosses": "DEF ,"}
+{"id": "sigmorphon_st_nyan1302_74", "lang": "nyb", "glosses": "then 3PL-do complete give CM-person DEF"}
+{"id": "sigmorphon_st_nyan1302_76", "lang": "nyb", "glosses": "then ???-COMITATIVE then 1PL-FUT-roast FUT-come ,"}
+{"id": "sigmorphon_st_nyan1302_77", "lang": "nyb", "glosses": "3PL-REP SCONN-VENTIVE-cook CM:PL-thing CM-a_little little"}
+{"id": "sigmorphon_st_nyan1302_78", "lang": "nyb", "glosses": "at Nyagbo_Sroe"}
+{"id": "sigmorphon_st_nyan1302_79", "lang": "nyb", "glosses": "now 1PL-FUT-go 2SG-blow small ."}
+{"id": "sigmorphon_st_nyan1302_80", "lang": "nyb", "glosses": "???"}
+{"id": "sigmorphon_st_nyan1302_81", "lang": "nyb", "glosses": "that CM-road AM-this REL 2SG-FUT-follow then"}
+{"id": "sigmorphon_st_nyan1302_82", "lang": "nyb", "glosses": "trouble also at CM-person skin"}
+{"id": "sigmorphon_st_nyan1302_83", "lang": "nyb", "glosses": "therefore 3PL-take thing AM-this take put_on ,"}
+{"id": "sigmorphon_st_nyan1302_84", "lang": "nyb", "glosses": "3PL-untie CM-cloth"}
+{"id": "sigmorphon_st_nyan1302_85", "lang": "nyb", "glosses": "3PL-NEG:PRES-not_yet-PROG-do ."}
+{"id": "sigmorphon_st_nyan1302_86", "lang": "nyb", "glosses": "but PL CM-type AM-two ,"}
+{"id": "sigmorphon_st_nyan1302_87", "lang": "nyb", "glosses": "that COMP ??? AM-come 3SG inside ,"}
+{"id": "sigmorphon_st_nyan1302_88", "lang": "nyb", "glosses": "AM-turn_round CM-back 3PL-VENTIVE-PROG-put_in ADDR ,"}
+{"id": "sigmorphon_st_nyan1302_89", "lang": "nyb", "glosses": "1PL-FUT 3PL-REP-SCONN-leave ."}
+{"id": "sigmorphon_st_nyan1302_91", "lang": "nyb", "glosses": "inside ."}
+{"id": "sigmorphon_st_nyan1302_92", "lang": "nyb", "glosses": "AM-this just ,"}
+{"id": "sigmorphon_st_nyan1302_93", "lang": "nyb", "glosses": "3PL-FUT-give 1PL"}
+{"id": "sigmorphon_st_nyan1302_96", "lang": "nyb", "glosses": "therefore CM-beverage this 1PL-PROG-give at then ,"}
+{"id": "sigmorphon_st_nyan1302_97", "lang": "nyb", "glosses": "then 2SG-FUT-remove CM-small_pot ,"}
+{"id": "sigmorphon_st_nyan1302_98", "lang": "nyb", "glosses": "AM-PROG-be_high(river) ADDR"}
+{"id": "sigmorphon_st_nyan1302_99", "lang": "nyb", "glosses": "this_one CM-fire CM-3SG ,"}
+{"id": "sigmorphon_st_nyan1302_100", "lang": "nyb", "glosses": "TP PROG-teach CM-child DEF scattered REL"}
+{"id": "sigmorphon_st_nyan1302_101", "lang": "nyb", "glosses": "thus exactly 1SG-FUT-go CM-top"}
+{"id": "sigmorphon_st_nyan1302_102", "lang": "nyb", "glosses": "then 3PL-say well CM-death-DEF inside CM-then-PL ,"}
+{"id": "sigmorphon_st_nyan1302_104", "lang": "nyb", "glosses": "3PL-REP SCONN-remind CM-week AM-finish that also ,"}
+{"id": "sigmorphon_st_nyan1302_105", "lang": "nyb", "glosses": "then 3SG-take AM-ITIVE-put bag DEF inside just ,"}
+{"id": "sigmorphon_st_nyan1302_106", "lang": "nyb", "glosses": "uhm CM-be_at CM:PL-old AM-remain ."}
+{"id": "sigmorphon_st_nyan1302_107", "lang": "nyb", "glosses": "DEF ,"}
+{"id": "sigmorphon_st_nyan1302_108", "lang": "nyb", "glosses": "AM-die just-TP then 2SG-see that CM-beverage-DEF ??? at little-DEF inside ."}
+{"id": "sigmorphon_st_nyan1302_109", "lang": "nyb", "glosses": "3PL-PROG-wait_for 2SG ,"}
+{"id": "sigmorphon_st_nyan1302_110", "lang": "nyb", "glosses": "1PL-FUT-put_on metal_pot DEF at CM-fear at"}
+{"id": "sigmorphon_st_nyan1302_111", "lang": "nyb", "glosses": "that COMP 2SG-receive"}
+{"id": "sigmorphon_st_nyan1302_112", "lang": "nyb", "glosses": "CM:PL-thing a_certain REP-add_to before then 3PL-FUT-do CM-custom ,"}
+{"id": "sigmorphon_st_nyan1302_115", "lang": "nyb", "glosses": "DEF CM-underneath ,"}
+{"id": "sigmorphon_st_nyan1302_116", "lang": "nyb", "glosses": "2SG-go CM-human_being then 2SG-own CM-beverage"}
+{"id": "sigmorphon_st_nyan1302_117", "lang": "nyb", "glosses": "if 1PL-go ??? inside ,"}
+{"id": "sigmorphon_st_nyan1302_118", "lang": "nyb", "glosses": "1PL-FUT-put_on at CM-hearth CM-top thus ,"}
+{"id": "sigmorphon_st_nyan1302_119", "lang": "nyb", "glosses": "??? at remain body ,"}
+{"id": "sigmorphon_st_nyan1302_120", "lang": "nyb", "glosses": "little-DEF REL ??? ,"}
+{"id": "sigmorphon_st_nyan1302_121", "lang": "nyb", "glosses": "if CM-person just-TP REL 3SG-be CM-person"}
+{"id": "sigmorphon_st_nyan1302_122", "lang": "nyb", "glosses": "3PL-FUT-kill"}
+{"id": "sigmorphon_st_nyan1302_123", "lang": "nyb", "glosses": "then AM-turn_round ,"}
+{"id": "sigmorphon_st_nyan1302_124", "lang": "nyb", "glosses": "yes 1PL take 2SG-tie also 1PL take do"}
+{"id": "sigmorphon_st_nyan1302_125", "lang": "nyb", "glosses": "2PL-want 2SG-say 1PL-say Nyagbo_Sroe CM-chief-"}
+{"id": "sigmorphon_st_nyan1302_126", "lang": "nyb", "glosses": "2SG-see-3SG ,"}
+{"id": "sigmorphon_st_nyan1302_127", "lang": "nyb", "glosses": "3PL-FUT-drink CM-beverage-DEF at CM-there excessively"}
+{"id": "sigmorphon_st_nyan1302_128", "lang": "nyb", "glosses": "give CM:PL-guest uhm time CM:PL-family_member-DEF"}
+{"id": "sigmorphon_st_nyan1302_129", "lang": "nyb", "glosses": "1PL-put 3SG ??? ,"}
+{"id": "sigmorphon_st_nyan1302_130", "lang": "nyb", "glosses": "CM-tree certain CM-underneath ,"}
+{"id": "sigmorphon_st_nyan1302_131", "lang": "nyb", "glosses": "2PL 1PL also 1PL give be_cold ."}
+{"id": "sigmorphon_st_nyan1302_132", "lang": "nyb", "glosses": "3PL-VENITIVE-set_down CM-chief SCONN-give 1PL"}
+{"id": "sigmorphon_st_nyan1302_133", "lang": "nyb", "glosses": "then 3SG-need that COMP 1PL CM:PL-Tutrugbu_person-DEF1PL just 1PL COMP-come-come ,"}
+{"id": "sigmorphon_st_nyan1302_134", "lang": "nyb", "glosses": "3SG AM-FUT-give that ,"}
+{"id": "sigmorphon_st_nyan1302_135", "lang": "nyb", "glosses": "3SG-NEG:be CM-trouble other not_any ,"}
+{"id": "sigmorphon_st_nyan1302_136", "lang": "nyb", "glosses": "Konda ."}
+{"id": "sigmorphon_st_nyan1302_137", "lang": "nyb", "glosses": "or 2SG-already-remove CM-stomach look_at TP"}
+{"id": "sigmorphon_st_nyan1302_138", "lang": "nyb", "glosses": "3SG-put shrub_name CM-root at uhm uhm 3SG"}
+{"id": "sigmorphon_st_nyan1302_139", "lang": "nyb", "glosses": "2PL 1PL-go_ahead_of inside ,"}
+{"id": "sigmorphon_st_nyan1302_140", "lang": "nyb", "glosses": "CM:PL-frog 3SG-be_at CM-river-DEF skin at CM-tree"}
+{"id": "sigmorphon_st_nyan1302_141", "lang": "nyb", "glosses": "especially if CM-child_of CM-woman certain PL ,"}
+{"id": "sigmorphon_st_nyan1302_142", "lang": "nyb", "glosses": "therefore now right_away REL AM-die therefore-TP ,"}
+{"id": "sigmorphon_st_nyan1302_143", "lang": "nyb", "glosses": "COMP 1PL-VENTIVE-hear just 2SG CM-father-PL that"}
+{"id": "sigmorphon_st_nyan1302_144", "lang": "nyb", "glosses": "1PL-find happiness that CM-water-DEF AM-come"}
+{"id": "sigmorphon_st_nyan1302_145", "lang": "nyb", "glosses": "then then 1PL-receive this thus"}
+{"id": "sigmorphon_st_nyan1302_146", "lang": "nyb", "glosses": "CM-hear ?"}
+{"id": "sigmorphon_st_nyan1302_147", "lang": "nyb", "glosses": "CM-spring certain 3PL-pass at there just ,"}
+{"id": "sigmorphon_st_nyan1302_148", "lang": "nyb", "glosses": "3PL-do four as 1SG-say REL 1SG-PROG-say PL"}
+{"id": "sigmorphon_st_nyan1302_149", "lang": "nyb", "glosses": "thus 1PL:POSS ??? AM-this 1PL-FUT-ITIVE ISG ???"}
+{"id": "sigmorphon_st_nyan1302_150", "lang": "nyb", "glosses": "REL 1PL-find happiness that CM-water come CM-1PL"}
+{"id": "sigmorphon_st_nyan1302_153", "lang": "nyb", "glosses": "CM-then war_chief with spokesperson DEF"}
+{"id": "sigmorphon_st_nyan1302_154", "lang": "nyb", "glosses": "therefore if now if CM-person DEF if REL-NEG:be CM-chief ,"}
+{"id": "sigmorphon_st_nyan1302_155", "lang": "nyb", "glosses": "then Now 3PL-VENTIVE-narrate CM-word-DEF"}
+{"id": "sigmorphon_st_nyan1302_156", "lang": "nyb", "glosses": "that COMP blood AM-come"}
+{"id": "sigmorphon_st_nyan1302_157", "lang": "nyb", "glosses": "??? CM:PL-medicine COMP ??? ??? ,"}
+{"id": "sigmorphon_st_nyan1302_159", "lang": "nyb", "glosses": "2SG-FUT take cutlass big ,"}
+{"id": "sigmorphon_st_nyan1302_160", "lang": "nyb", "glosses": "then that 3PL-put_in 2SG at CM-room inside CM-week"}
+{"id": "sigmorphon_st_nyan1302_161", "lang": "nyb", "glosses": "1PL-FUT-say at 1PL CM-Tutrugbu_person DEF inside"}
+{"id": "sigmorphon_st_nyan1302_162", "lang": "nyb", "glosses": "then AM-take-3SG ,"}
+{"id": "sigmorphon_st_nyan1302_163", "lang": "nyb", "glosses": "CM-hometown-DEF ,"}
+{"id": "sigmorphon_st_nyan1302_164", "lang": "nyb", "glosses": "3PL-NEG:PST-be_able SCONN-look_through CM-word-DEF well"}
+{"id": "sigmorphon_st_nyan1302_165", "lang": "nyb", "glosses": "that 1SG-VENTIVE-pour CM-beverage 3SG-flee give"}
+{"id": "sigmorphon_st_nyan1302_166", "lang": "nyb", "glosses": "CM-tree DEF CM-underneath REL CM:PL-frog 3SG-be_at just ,"}
+{"id": "sigmorphon_st_nyan1302_167", "lang": "nyb", "glosses": "with 3SG-be_contained Nyagbo_Sroe CM:PL-old DEF between ."}
+{"id": "sigmorphon_st_nyan1302_168", "lang": "nyb", "glosses": "1SG-receive CM-remain-place exactly ,"}
+{"id": "sigmorphon_st_nyan1302_169", "lang": "nyb", "glosses": "??? 1PL Nyagbo_Sroe CM-chief-DEF"}
+{"id": "sigmorphon_st_nyan1302_170", "lang": "nyb", "glosses": "then 2SG-come ,"}
+{"id": "sigmorphon_st_nyan1302_171", "lang": "nyb", "glosses": "3SG-say3SG-ITIVE-hide DEF ,"}
+{"id": "sigmorphon_st_nyan1302_172", "lang": "nyb", "glosses": "then 3SG-take watch ,"}
+{"id": "sigmorphon_st_nyan1302_173", "lang": "nyb", "glosses": "CM-remain-place ,"}
+{"id": "sigmorphon_st_nyan1302_174", "lang": "nyb", "glosses": "2SG-FUT-reach CM:PL-3PL between ,"}
+{"id": "sigmorphon_st_nyan1302_175", "lang": "nyb", "glosses": "??? also ??? big certain also"}
+{"id": "sigmorphon_st_nyan1302_176", "lang": "nyb", "glosses": "CM-pot one ."}
+{"id": "sigmorphon_st_nyan1302_177", "lang": "nyb", "glosses": "yes 3PL-call CM-medicine ??? also that"}
+{"id": "sigmorphon_st_nyan1302_178", "lang": "nyb", "glosses": "but 1PL CM-then-PL CM:PL-NEG:PRES-hear Ewe_language"}
+{"id": "sigmorphon_st_nyan1302_180", "lang": "nyb", "glosses": "uhm 1PL-FUT-put underneath at from at"}
+{"id": "sigmorphon_st_nyan1302_181", "lang": "nyb", "glosses": "custom give remain ,"}
+{"id": "sigmorphon_st_nyan1302_182", "lang": "nyb", "glosses": "CM-state skin ."}
+{"id": "sigmorphon_st_nyan1302_183", "lang": "nyb", "glosses": "3SG-be ???"}
+{"id": "sigmorphon_st_nyan1302_184", "lang": "nyb", "glosses": "1PL-FUT-do 3SG ,"}
+{"id": "sigmorphon_st_nyan1302_187", "lang": "nyb", "glosses": "2SG-appear DEF edge just"}
+{"id": "sigmorphon_st_nyan1302_190", "lang": "nyb", "glosses": "PL is_this"}
+{"id": "sigmorphon_st_nyan1302_191", "lang": "nyb", "glosses": "1PL-FUT-do CM-3SG ,"}
+{"id": "sigmorphon_st_nyan1302_192", "lang": "nyb", "glosses": "good"}
+{"id": "sigmorphon_st_nyan1302_193", "lang": "nyb", "glosses": "2SG-FUT take CM-iron certain 2SG-take puncture CM-hole at then ,"}
+{"id": "sigmorphon_st_nyan1302_194", "lang": "nyb", "glosses": "CM-place certain just CM-spring ,"}
+{"id": "sigmorphon_st_nyan1302_197", "lang": "nyb", "glosses": "therefore-TP CM-beverage CM:PL-Tutrugbu_person CM-state"}
+{"id": "sigmorphon_st_nyan1302_198", "lang": "nyb", "glosses": "CM-kelome_tree 1PL-take cook CM-medicine give CM-child ,"}
+{"id": "sigmorphon_st_nyan1302_199", "lang": "nyb", "glosses": "3PL-give CM-announcer AM-announce ,"}
+{"id": "sigmorphon_st_nyan1302_200", "lang": "nyb", "glosses": "therefore CM-water-DEF AM-die AM-PROG-die NEG:PST-be"}
+{"id": "sigmorphon_st_nyan1302_201", "lang": "nyb", "glosses": "CM-woman-DEF 3SG 3SG-take watch DEF , watch DEF"}
+{"id": "sigmorphon_st_nyan1302_202", "lang": "nyb", "glosses": "therefore-DEF REL 1PL-be_at hereuhm at government DEF 3SG CM-name inside ,"}
+{"id": "sigmorphon_st_nyan1302_203", "lang": "nyb", "glosses": "then CM-day this 2SG 2SG-go 2SG-ITIVE-climb"}
+{"id": "sigmorphon_st_nyan1302_204", "lang": "nyb", "glosses": "3PL-FUT-buy_liquid_stuff CM-alcoholic_beverage"}
+{"id": "sigmorphon_st_nyan1302_205", "lang": "nyb", "glosses": "then CM-state REL that this CM-side REL 3PL-see thus"}
+{"id": "sigmorphon_st_nyan1302_206", "lang": "nyb", "glosses": "REL 1PL-be_at Oku-DEF inside at CM-here ADDR ,"}
+{"id": "sigmorphon_st_nyan1302_207", "lang": "nyb", "glosses": "put_in CM-iron ??? inside ,"}
+{"id": "sigmorphon_st_nyan1302_209", "lang": "nyb", "glosses": "CM-wrap as CM-book small DEF"}
+{"id": "sigmorphon_st_nyan1302_212", "lang": "nyb", "glosses": "therefore then 3PL-VENITIVE-set_down ,"}
+{"id": "sigmorphon_st_nyan1302_213", "lang": "nyb", "glosses": "inside just ,"}
+{"id": "sigmorphon_st_nyan1302_214", "lang": "nyb", "glosses": "1SG-FUT-put_in CM-underneath"}
+{"id": "sigmorphon_st_nyan1302_216", "lang": "nyb", "glosses": "Konda 1PL-carry-3SG go-COMITATIVE"}
+{"id": "sigmorphon_st_nyan1302_217", "lang": "nyb", "glosses": "??? but 3PL-NEG:PST-see TP ,"}
+{"id": "sigmorphon_st_nyan1302_218", "lang": "nyb", "glosses": "??? 3SG one 3SG-AM-remain CM-room-DEF inside ,"}
+{"id": "sigmorphon_st_nyan1302_219", "lang": "nyb", "glosses": "3PL-walk then 3SG-go at CM-forest DEF inside ,"}
+{"id": "sigmorphon_st_nyan1302_221", "lang": "nyb", "glosses": "FUT-still-PROG-do"}
+{"id": "sigmorphon_st_nyan1302_222", "lang": "nyb", "glosses": "REL 1PL-come CM-medicine ,"}
+{"id": "sigmorphon_st_nyan1302_223", "lang": "nyb", "glosses": "then SCONN-that 3SG-say-look_at 3SG-say-look_at ,"}
+{"id": "sigmorphon_st_nyan1302_224", "lang": "nyb", "glosses": "then CM-beverage DEF REL be_contained ,"}
+{"id": "sigmorphon_st_nyan1302_226", "lang": "nyb", "glosses": "REL AM-remain there ,"}
+{"id": "sigmorphon_st_nyan1302_227", "lang": "nyb", "glosses": "1PL-cook CM-3SG ,"}
+{"id": "sigmorphon_st_nyan1302_228", "lang": "nyb", "glosses": "REL if 3PL-call meeting 3PL-call 1PL CM-house-inside ."}
+{"id": "sigmorphon_st_nyan1302_229", "lang": "nyb", "glosses": "CM-book CM-second ?"}
+{"id": "sigmorphon_st_nyan1302_230", "lang": "nyb", "glosses": "grave at here now AM-this ."}
+{"id": "sigmorphon_st_nyan1302_231", "lang": "nyb", "glosses": "CM-place ,"}
+{"id": "sigmorphon_st_nyan1302_232", "lang": "nyb", "glosses": "REL CM:PL father AM-hear CM:PL-that"}
+{"id": "sigmorphon_st_nyan1302_233", "lang": "nyb", "glosses": "2SG-spin just ,"}
+{"id": "sigmorphon_st_nyan1302_234", "lang": "nyb", "glosses": "1PL also 1PL-say well ,"}
+{"id": "sigmorphon_st_nyan1302_235", "lang": "nyb", "glosses": "spokesperson DEF DEF REL AM-FUT-receive CM-beverage"}
+{"id": "sigmorphon_st_nyan1302_236", "lang": "nyb", "glosses": "3PL-untie at CM-stone DEF skin ,"}
+{"id": "sigmorphon_st_nyan1302_237", "lang": "nyb", "glosses": "yes"}
+{"id": "sigmorphon_st_nyan1302_238", "lang": "nyb", "glosses": "just then CM-need-need ??? ???"}
+{"id": "sigmorphon_st_nyan1302_239", "lang": "nyb", "glosses": "3SG-raise CM:PL-mountain-DEF inside ."}
+{"id": "sigmorphon_st_nyan1302_240", "lang": "nyb", "glosses": "then AM-come just ,"}
+{"id": "sigmorphon_st_nyan1302_241", "lang": "nyb", "glosses": "then **committee FUT-come ."}
+{"id": "sigmorphon_st_nyan1302_243", "lang": "nyb", "glosses": "CM:PL-bee AM-PROG-be_high(river)"}
+{"id": "sigmorphon_st_nyan1302_244", "lang": "nyb", "glosses": "CM-water-DEF remain CM-water remain CM-table ???"}
+{"id": "sigmorphon_st_nyan1302_246", "lang": "nyb", "glosses": "CM-clan DEF three all inside ."}
+{"id": "sigmorphon_st_nyan1302_247", "lang": "nyb", "glosses": "3SG also 1PL take do CM-medicine DEF ,"}
+{"id": "sigmorphon_st_nyan1302_249", "lang": "nyb", "glosses": "there CM-today ,"}
+{"id": "sigmorphon_st_nyan1302_250", "lang": "nyb", "glosses": "then 3PL-ITIVE-cut CM-state last CM-3SG ,"}
+{"id": "sigmorphon_st_nyan1302_251", "lang": "nyb", "glosses": "if 2SG CM-woman-DEF CM-3SG well ,"}
+{"id": "sigmorphon_st_nyan1302_252", "lang": "nyb", "glosses": "therefore 3SG this that COMP CM-dawadawa_tree AM-fruit also COMP 1PL-eat 3SG ."}
+{"id": "sigmorphon_st_nyan1302_254", "lang": "nyb", "glosses": "???"}
+{"id": "sigmorphon_st_nyan1302_255", "lang": "nyb", "glosses": "then 1PL also remain here ,"}
+{"id": "sigmorphon_st_nyan1302_256", "lang": "nyb", "glosses": "then CM-trouble CM-everyCM-NEG:PRES-FUT-come"}
+{"id": "sigmorphon_st_nyan1302_257", "lang": "nyb", "glosses": "CM-second ,"}
+{"id": "sigmorphon_st_nyan1302_258", "lang": "nyb", "glosses": "CM-side AM-one ,"}
+{"id": "sigmorphon_st_nyan1302_259", "lang": "nyb", "glosses": "CM-boy DEF AM-hide REL uhm that 3SG"}
+{"id": "sigmorphon_st_nyan1302_260", "lang": "nyb", "glosses": "thus REL 2PL-FUT"}
+{"id": "sigmorphon_st_nyan1302_261", "lang": "nyb", "glosses": "COMP CM-here ??? ."}
+{"id": "sigmorphon_st_nyan1302_262", "lang": "nyb", "glosses": "AM-one DEF ??? be_contained ??? DEF inside ,"}
+{"id": "amis_sent_000", "lang": "ami", "glosses": "??? ??? ??? Nom ??? ??? ???-spouse-AY ??? ??? ??? ???"}
+{"id": "amis_sent_001", "lang": "ami", "glosses": "??? ??? ??? Lnk ??? ??? ??? ??? ??? Lnk ??? ??? ???"}
+{"id": "amis_sent_002", "lang": "ami", "glosses": "??? ??? ??? ??? ???"}
+{"id": "amis_sent_003", "lang": "ami", "glosses": "??? Loc ??? ??? ??? ??? ??? ??? ??? ??? ??? kid"}
+{"id": "amis_sent_004", "lang": "ami", "glosses": "??? ??? ??? ??? ??? ??? ??? ???"}
+{"id": "amis_sent_005", "lang": "ami", "glosses": "??? ??? ??? ???"}
+{"id": "amis_sent_006", "lang": "ami", "glosses": "PST ??? ??? ??? ??? ??? ??? ??? ??? ??? ???"}
+{"id": "amis_sent_007", "lang": "ami", "glosses": "??? ??? ??? ??? ??? 2SG.ABS ??? ??? ??? ???"}
+{"id": "amis_sent_008", "lang": "ami", "glosses": "??? ??? ???"}
+{"id": "amis_sent_009", "lang": "ami", "glosses": "??? ??? ??? ???"}
+{"id": "even_sent_004", "lang": "eve", "glosses": "??? ??? ??? ??? ??? ???"}
+{"id": "even_sent_090", "lang": "eve", "glosses": "??? ??? ??? ??? ??? ??? ??? ???"}
+{"id": "japhug_dev_sent_000", "lang": "jya", "glosses": "thing QU-SENS-INV-kill-1SG DEM bowl PST.IPFV-be"}
+{"id": "japhug_dev_sent_001", "lang": "jya", "glosses": "??? 1SG-alone DEM INDEF.POSS-son one-piece ??? LNK DEM LNK SBJ:PCP-exist IFR.IPFV-not.exist"}
+{"id": "japhug_dev_sent_002", "lang": "jya", "glosses": "3SG IPFV-AUTO-REFL-take.care can:FACT"}
+{"id": "japhug_dev_sent_003", "lang": "jya", "glosses": "yes ADD yes DEM IFR-say-PL IFR.IPFV-be.needed"}
+{"id": "japhug_dev_sent_004", "lang": "jya", "glosses": "3SG.POSS-father DEM ERG can:FACT always IPFV:DOWNSTREAM-drink LNK 3SG.POSS-daughter NEG:SENS-take.care"}
+{"id": "japhug_dev_sent_005", "lang": "jya", "glosses": "ANTHR 2PL ANTHR DEM"}
+{"id": "japhug_dev_sent_006", "lang": "jya", "glosses": "tiger DEM TOP.ADVERS IFR-lose SFP 1SG.POSS-daughter DEM ??? ??? RH.Q-come:FACT LNK"}
+{"id": "japhug_dev_sent_007", "lang": "jya", "glosses": "COND~NEG-AOR-die-1SG IFR-think later IRR-PFV-INV-AUTO-kill-1SG IFR-think"}
+{"id": "japhug_dev_sent_008", "lang": "jya", "glosses": "???-day AOR-pass(time) SBJ:PCP-have.a.good.time SENS-be"}
+{"id": "japhug_dev_sent_009", "lang": "jya", "glosses": "where 2-go:FACT"}
+{"id": "japhug_dev_sent_010", "lang": "jya", "glosses": "cow 3SG.POSS-BARE.INF:eat be.good:FACT LNK DEM LNK be.good:FACT not.exist:FACT"}
+{"id": "japhug_dev_sent_011", "lang": "jya", "glosses": "girl SBJ:PCP-be.beautiful"}
+{"id": "japhug_dev_sent_012", "lang": "jya", "glosses": "most SBJ:PCP-be.small DEM ERG IFR-say LNK pigeon DEM 3SG.POSS-clothes DEM 3PL.POSS-clothes LNK LNK DEM 3SG.POSS-neck IPFV-hug LNK LNK IPFV:WEST-2-INV-take.away PROXM-SBJ:PCP-fly LNK"}
+{"id": "japhug_dev_sent_013", "lang": "jya", "glosses": "NMLZ:ACTION-dance IFR:DOWN-start"}
+{"id": "japhug_dev_sent_014", "lang": "jya", "glosses": "DEM SBJ:PCP-EMPH~be.few EMPH INDEF.POSS-child IPFV:DOWNSTREAM-INV-take.out IFR.IPFV-be.needed LNK"}
+{"id": "japhug_dev_sent_015", "lang": "jya", "glosses": "AOR-put-PST:TR-1SG"}
+{"id": "japhug_dev_sent_016", "lang": "jya", "glosses": "SBJ:PCP-not.exist DEM:PL LNK not.exist:FACT where SBJ:PCP-exist DEM LNK SBJ:PCP-EMPH~be.many IPFV-come.out be:FACT"}
+{"id": "japhug_dev_sent_017", "lang": "jya", "glosses": "LNK DEM:LOC also 3SG.POSS-hand 3SG.POSS-one.of.a.pair staff IPFV-plant[III] 3SG.POSS-hand 3SG.POSS-one.of.a.pair ERG whatever IPFV-CAUS-do[III] LNK 3PL 3PL.POSS-food IPFV-make[III] animal PL 3PL.POSS-food IPFV-make[III]"}
+{"id": "japhug_dev_sent_018", "lang": "jya", "glosses": "DEM TOPO IPFV:EAST-go SBJ:PCP-be.needed be.AFF:FACT"}
+{"id": "japhug_dev_sent_019", "lang": "jya", "glosses": "DEM lie PROHIB-IMP-make[III]-1SG PL LNK"}
+{"id": "japhug_dev_sent_020", "lang": "jya", "glosses": "2SG.POSS-son NEG-be.born:FACT LNK SENS-be.good LNK ??? 1SG SENS-like-1SG"}
+{"id": "japhug_dev_sent_021", "lang": "jya", "glosses": "3SG.POSS-excess DEM:PL the.aforementioned IPFV-tell-1SG DEM:PL ERG LNK LNK grass IPFV-eat-PL"}
+{"id": "japhug_dev_sent_022", "lang": "jya", "glosses": "INDEF.POSS-clothes not.exist:FACT INDEF.POSS-shoe not.exist:FACT DEM INDEF.POSS-son PL ERG completely EMPH IPFV-sew-PL IFR.IPFV-be"}
+{"id": "japhug_dev_sent_023", "lang": "jya", "glosses": "1SG 1SG.POSS-son SBJ:PCP-PASS-count be:FACT"}
+{"id": "japhug_dev_sent_024", "lang": "jya", "glosses": "DEM INDEF.POSS-son DEM GEN 3SG.POSS-house DEM:LOC girl SBJ:PCP-be.beautiful INDEF exist:SENS DEM IFR-understand-PL"}
+{"id": "japhug_dev_sent_025", "lang": "jya", "glosses": "IPFV-eat[III] PST.IPFV-be"}
+{"id": "japhug_dev_sent_026", "lang": "jya", "glosses": "COLL-female.yak.hybrid DEM ??? ???-CAUS-not.exist LNK"}
+{"id": "japhug_dev_sent_027", "lang": "jya", "glosses": "the.aforementioned DEM downstream DEM DEM.PROX heddle downstream DEM.PROX AOR-lift-1SG PST.IPFV-be LNK now LNK upstream.one DEM:PL IPFV-INV-lift PL"}
+{"id": "japhug_dev_sent_028", "lang": "jya", "glosses": "LNK GENR.POSS-sole also INDEF.POSS-shoe IRR-NEG-IPFV-be.good COMIT INDEF.POSS-time SBJ:PCP-be.long IPFV-GENR:S/O-walk LNK GENR.POSS-sole LNK phlycten IPFV-put.in[III] be.usually.the.case:FACT"}
+{"id": "japhug_dev_sent_029", "lang": "jya", "glosses": "like.that IFR-tell COMP QU-SENS-be.better"}
+{"id": "japhug_dev_sent_030", "lang": "jya", "glosses": "LNK SBJ:PCP-steal some IFR.IPFV-exist-PL LNK LNK"}
+{"id": "japhug_dev_sent_031", "lang": "jya", "glosses": "3SG-NMLZ:DEG-be.high DEM 3PL.POSS-waist 3SG.POSS-equal.in.size about LNK IPFV-be.high NEG-can:FACT"}
+{"id": "japhug_dev_sent_032", "lang": "jya", "glosses": "2SG.POSS-lunch"}
+{"id": "japhug_dev_sent_033", "lang": "jya", "glosses": "bug completely IPFV-AUTO-eat[III] LNK DEM LNK INDEF.POSS-crops SBJ:PCP-be.like PL eat[III]:FACT NEG-be.usually.the.case:FACT"}
+{"id": "japhug_dev_sent_034", "lang": "jya", "glosses": "TOPO AOR-SBJ:PCP-come[II] monk AOR-2-be.old INDEF IFR.IPFV-exist"}
+{"id": "japhug_dev_sent_035", "lang": "jya", "glosses": "1SG:GEN 1SG.POSS-SBJ:PCP-be.needed INDEF exist:FACT LNK DEM yes IMP-say PL"}
+{"id": "japhug_dev_sent_036", "lang": "jya", "glosses": "hunting.dog DEM ERG DEM:PL IFR-make.noise PL IFR.IPFV-DEIDPH:INTR-wiggling"}
+{"id": "japhug_dev_sent_037", "lang": "jya", "glosses": "pheasant INF-say INDEF exist:FACT LNK DEM TOP.ADVERS of.course again DEM bird be:FACT"}
+{"id": "japhug_dev_sent_038", "lang": "jya", "glosses": "people ??? DEM AOR-2-be.old LNK LNK DEM pine IPFV-call-PL be:FACT"}
+{"id": "japhug_dev_sent_039", "lang": "jya", "glosses": "LNK IPFV-INV-open NEG-SBJ:PCP-be.possible OBL:PCP-AUTO-come.out LNK SBJ:PCP-not.exist AOR:3→3-make"}
+{"id": "japhug_dev_sent_040", "lang": "jya", "glosses": "??? SBJ:PCP-be.like AOR-be.needed LNK INF-walk completely EMPH IPFV-GENR:S/O-go PST.IPFV-be.needed"}
+{"id": "japhug_dev_sent_041", "lang": "jya", "glosses": "tea overflow:FACT SENS-be IFR-say-1SG be:FACT SFP"}
+{"id": "japhug_dev_sent_042", "lang": "jya", "glosses": "pig ERG also eat[III]:FACT cow ERG also eat[III]:FACT hybrid.yak ERG also eat[III]:FACT"}
+{"id": "japhug_dev_sent_043", "lang": "jya", "glosses": "IPFV-INV-block LNK LNK DEM 3SG.POSS-in what SENS-AUTO-EMPH~be DEM IPFV-be.spoiled NEG:SENS-can"}
+{"id": "japhug_dev_sent_044", "lang": "jya", "glosses": "DEM ERG at.all 3SG.POSS-eye INF:II-be.flat can:FACT LNK"}
+{"id": "japhug_dev_sent_045", "lang": "jya", "glosses": "1SG-as.wish 3SG.POSS-OBL:PCP-go.around NEG-IFR.IPFV-be.possible"}
+{"id": "japhug_dev_sent_046", "lang": "jya", "glosses": "sun IFR-AUTO-come.out"}
+{"id": "japhug_dev_sent_047", "lang": "jya", "glosses": "a.lot EMPH IPFV-eat-PL until IFR-swallow IPFV:DOWNSTREAM-make[III]"}
+{"id": "japhug_dev_sent_048", "lang": "jya", "glosses": "boy SBJ:PCP-be.small DEM GEN INDEF.POSS-feather DEM again 3SG.POSS-ground DEM:LOC IFR:UP-turn.around"}
+{"id": "japhug_dev_sent_049", "lang": "jya", "glosses": "1SG.POSS-life AOR-OBJ:PCP-save LNK NEG-2-can:FACT IPFV-2$\\to$1-help-1SG LNK NEG-2-can:FACT"}
+{"id": "japhug_dev_sent_050", "lang": "jya", "glosses": "2SG IMP-go 1DU NEG-have.a.kinship.relationship:FACT-1DU LNK NEG-be.allowed:FACT"}
+{"id": "japhug_dev_sent_051", "lang": "jya", "glosses": "NEG-1\\fl2-give:FACT LNK two IPFV-1→2-give LNK 2SG ??? be.AFF:FACT LNK"}
+{"id": "japhug_dev_sent_052", "lang": "jya", "glosses": "IPFV:DOWNSTREAM-be.big 3SG.POSS-NMLZ:DEG-easy SENS-be.ridiculous EMPH"}
+{"id": "japhug_dev_sent_053", "lang": "jya", "glosses": "IMP-ask[III] be.possible:FACT"}
+{"id": "japhug_dev_sent_054", "lang": "jya", "glosses": "INDEF.POSS-seed IFR:EAST-reach-DU EMPH DEM AOR:EAST-go[II]-DU"}
+{"id": "japhug_dev_sent_055", "lang": "jya", "glosses": "LNK IPFV-drink DEM:LOC IFR.IPFV-be LNK"}
+{"id": "japhug_dev_sent_056", "lang": "jya", "glosses": "LNK everywhere EMPH TRAL-IPFV-land LNK ??? IPFV-release LNK really EMPH 3SG.POSS-while COMIT GENR.POSS-thing PL IFR-be.dirty"}
+{"id": "japhug_dev_sent_057", "lang": "jya", "glosses": "LNK 3SG.POSS-mind AOR-SBJ:PCP-<AUTO>go[II] ADD IPFV-GENR:S/O-go AOR-SBJ:PCP-<AUTO>go[II] ADD IPFV-GENR:S/O-go PST.IPFV-be.needed"}
+{"id": "japhug_dev_sent_058", "lang": "jya", "glosses": "DEM ??? not.be:FACT ??? DEM 2SG.POSS-clothes LNK left.and.right DEM ??? DEM ERG PROG-take:FACT"}
+{"id": "japhug_dev_sent_059", "lang": "jya", "glosses": "down IPFV-GENR:S/O-listen"}
+{"id": "japhug_dev_sent_060", "lang": "jya", "glosses": "OBJ:PCP-buy AOR-go[II]-1SG"}
+{"id": "japhug_dev_sent_061", "lang": "jya", "glosses": "lion DEM 3SG.POSS-NMLZ:DEG-PROP-be.afraid LNK 2SG.POSS-SBJ:PCP-APPL-be.afraid SENS-be"}
+{"id": "japhug_dev_sent_062", "lang": "jya", "glosses": "3SG IFR.IPFV-be.beautiful TOP.ADVERS not.only LNK song LNK ???-be.expert:FACT NMLZ:ACTION-dance LNK ???-be.expert:FACT"}
+{"id": "japhug_dev_sent_063", "lang": "jya", "glosses": "INTERJ LNK IFR-kill"}
+{"id": "japhug_dev_sent_064", "lang": "jya", "glosses": "??? ??? IFR-take SENS-be LNK"}
+{"id": "japhug_dev_sent_065", "lang": "jya", "glosses": "LNK DEM SBJ:PCP-have.a.hole be:FACT 3SG.POSS-in DEM ??? LNK"}
+{"id": "japhug_dev_sent_066", "lang": "jya", "glosses": "DEM soldier TOTAL~SBJ:PCP-exist EMPH AOR-wake.up-PL SENS-be"}
+{"id": "japhug_dev_sent_067", "lang": "jya", "glosses": "INDEF.POSS-crops 3PL.POSS-food people always AOR-INV-CAUS-borrow-PL NEG-SBJ:PCP-be.needed completely people SBJ:PCP-EMPH~be.good EMPH IFR-make-PL prayer"}
+{"id": "japhug_dev_sent_068", "lang": "jya", "glosses": "3SG.POSS-stalk DEM:PL IPFV-read 3SG.POSS-handle also NEG-be.good:FACT LNK ???"}
+{"id": "japhug_dev_sent_069", "lang": "jya", "glosses": "LNK in.former.times LNK hour PST.IPFV-not.exist LNK DEM IPFV:DOWNSTREAM-come.out IPFV:WEST-disappear DEM:PL IPFV:EAST-GENR:S/O-look LNK DEM IMP-get.up TOPO SENS-FACIL-be.the.time COMIT IPFV-GENR:S/O-work INF-go TOPO SENS-FACIL-be.the.time DEM:LOC IPFV:EAST-GENR:S/O-look PST.IPFV-be.usually.the.case"}
+{"id": "japhug_dev_sent_070", "lang": "jya", "glosses": "ANTHR IFR:WEST-go"}
+{"id": "japhug_dev_sent_071", "lang": "jya", "glosses": "fire IFR-INV-AUTO-forget-1SG"}
+{"id": "japhug_dev_sent_072", "lang": "jya", "glosses": "3SG.POSS-NMLZ:DEG-be.sour ??? LNK 3SG.POSS-OBJ:PCP-ESTIM-be.tasty be.AFF:FACT"}
+{"id": "japhug_dev_sent_073", "lang": "jya", "glosses": "3SG.POSS-leaf DEM ???-leaf LNK not.exist:FACT LNK"}
+{"id": "japhug_dev_sent_074", "lang": "jya", "glosses": "1SG DEM.PROX staff DEM.PROX AOR-AUTO-break-PST:TR-1SG LNK"}
+{"id": "japhug_dev_sent_075", "lang": "jya", "glosses": "LNK badger be:FACT LNK GENR.POSS-side PL really EMPH come:FACT LNK DEM IFR-CAUS-kill be.usually.the.case:FACT"}
+{"id": "japhug_dev_sent_076", "lang": "jya", "glosses": "NEG-GENR:know SFP DEM:PL IFR-AUTO-forget-1SG"}
+{"id": "japhug_dev_sent_077", "lang": "jya", "glosses": "3PL.POSS-grave 1SG.POSS-offering TOPO SENS-be"}
+{"id": "japhug_dev_sent_078", "lang": "jya", "glosses": "bull-DIM NEG:SENS-dare-1SG DEM AOR:3\\flobv{}-see LNK"}
+{"id": "japhug_dev_sent_079", "lang": "jya", "glosses": "INF-CAUS-be.defeated IRR-PFV-go-DU"}
+{"id": "japhug_dev_sent_080", "lang": "jya", "glosses": "cat GEN LNK 3SG 3SG.POSS-body what SBJ:PCP-be.long about 3SG.POSS-tail DEM also be.long:FACT LNK"}
+{"id": "japhug_dev_sent_081", "lang": "jya", "glosses": "DEM.PROX ??? be:FACT"}
+{"id": "japhug_dev_sent_082", "lang": "jya", "glosses": "3SG.POSS-younger.sibling COMP 3SG.POSS-elder.sibling DEM ERG be.beautiful:FACT"}
+{"id": "japhug_dev_sent_083", "lang": "jya", "glosses": "GENR.POSS-side AOR-2-arrive until NEG-OBJ:PCP-hear LNK"}
+{"id": "japhug_dev_sent_084", "lang": "jya", "glosses": "SFP PRS-be.many"}
+{"id": "japhug_dev_sent_085", "lang": "jya", "glosses": "LNK IPFV-AUTO-APASS-plant-PL LNK 3PL.POSS-OBJ:PCP-eat DEM:PL 3PL IPFV-AUTO-take.out-PL IFR.IPFV-be LNK"}
+{"id": "japhug_dev_sent_086", "lang": "jya", "glosses": "tree really IPFV-be.high NEG-SBJ:PCP-can INDEF be:FACT LNK"}
+{"id": "japhug_dev_sent_087", "lang": "jya", "glosses": "3DU.POSS-relatives PL DEM:DU NEG-IFR-PEG-meet-PL-PEG"}
+{"id": "japhug_dev_sent_088", "lang": "jya", "glosses": "tree not.exist:SENS LNK LNK DEM:LOC LNK AOR-die 3SG.POSS-proper.measure SENS-be"}
+{"id": "japhug_dev_sent_089", "lang": "jya", "glosses": "house AOR:3\\flobv{}-throw.away DEM twelve IFR-pass.X.years LNK"}
+{"id": "japhug_dev_sent_090", "lang": "jya", "glosses": "dhole DEM ERG again INDEF.POSS-grandmother PL IFR-pretend LNK LNK 3SG.POSS-voice PL SBJ:PCP-be.pointy EMPH LNK DEM:PL IFR-say"}
+{"id": "japhug_dev_sent_091", "lang": "jya", "glosses": "door key NEG-PASS-throw"}
+{"id": "japhug_dev_sent_092", "lang": "jya", "glosses": "3SG.POSS-on IFR-AUTO-take.away-PL also SBJ:PCP-be.long IPFV-come.out NEG:SENS-can LNK ??? EMPH SENS-be.like LNK DEM ??? IPFV-GENR-say be:FACT LNK DEM 3SG.POSS-head SBJ:PCP-not.exist INF-say SENS-be ??? DEM 3SG.POSS-head SBJ:PCP-not.exist INF-say SENS-be"}
+{"id": "japhug_dev_sent_093", "lang": "jya", "glosses": "2SG people really 3PL.POSS-NMLZ:DEG-be.good"}
+{"id": "japhug_dev_sent_094", "lang": "jya", "glosses": "3SG.POSS-bone GEN ??? 3SG.POSS-SBJ:PCP-treat GEN doctor be:FACT"}
+{"id": "japhug_dev_sent_095", "lang": "jya", "glosses": "at.all stone COMIT tree UNEXP:DEG one-long.object even EMPH SBJ:PCP-not.exist APPROX.LOC IFR:EAST-reach-DU SENS-be"}
+{"id": "japhug_dev_sent_096", "lang": "jya", "glosses": "one-piece PROHIB-IMP-INV-kill PL LNK LNK UNEXP:DEG several-years EMPH IPFV-AUTO-search LNK DEM 3SG.POSS-companion DEM ERG IPFV-search ADD IPFV-search LNK"}
+{"id": "japhug_dev_sent_097", "lang": "jya", "glosses": "1SG.POSS-lady INDEF.POSS-mat IPFV-look.for-1SG QU 1SG IPFV-bend-1SG DEM:PL IFR-say LNK 2SG.POSS-elder.sibling GEN 1SG IPFV-bend-1SG be.AFF:FACT IFR-say"}
+{"id": "japhug_dev_sent_098", "lang": "jya", "glosses": "3SG.POSS-elder.sibling GEN 3SG.POSS-husband PL 3PL.POSS-DAT also 1SG.POSS-elder.sibling IPFV-GENR-say be.AFF:FACT LNK DEM LNK Chinese SBJ:PCP-be.like each 3SG.POSS-name not.exist:FACT"}
+{"id": "japhug_dev_sent_099", "lang": "jya", "glosses": "DEM 3SG.POSS-on DEM:LOC INF-do.like.this QU-exist:SENS LNK IRR-PFV-2-do.like[III] LNK LNK"}
+{"id": "japhug_dev_sent_100", "lang": "jya", "glosses": "3SG.POSS-tomorrow-morning LNK ??? EMPH"}
+{"id": "japhug_dev_sent_101", "lang": "jya", "glosses": "AOR-burn-1SG jar 3SG.POSS-in IPFV:DOWNSTREAM-2$\\to$1-put.in-1SG"}
+{"id": "japhug_dev_sent_102", "lang": "jya", "glosses": "horse UNEXP:DEG 3SG.POSS-strength PST.IPFV-2-exist EMPH ??? ???"}
+{"id": "japhug_dev_sent_103", "lang": "jya", "glosses": "IRR-PFV-2-be.better"}
+{"id": "japhug_dev_sent_104", "lang": "jya", "glosses": "3SG SBJ:PCP-stay 3SG.POSS-place EMPH DEM IFR-CAUS-be.tight"}
+{"id": "japhug_dev_sent_105", "lang": "jya", "glosses": "LNK AOR:UPSTREAM-land-PL LNK together IPFV:UPSTREAM-land-PL AOR:DOWNSTREAM-fly-PL LNK together IPFV:DOWNSTREAM-fly-PL"}
+{"id": "japhug_dev_sent_106", "lang": "jya", "glosses": "ANTHR COMIT ANTHR ERG IFR-take-DU LNK"}
+{"id": "japhug_dev_sent_107", "lang": "jya", "glosses": "LNK boulder DEM IFR-PEG-meet-DU-PEG LNK LNK 3DU IFR:DOWN-ACAUS:shatter-DU"}
+{"id": "japhug_dev_sent_108", "lang": "jya", "glosses": "1SG.POSS-shoe AOR-2-CAUS-bring-DU DEM 1SG.POSS-adapted really IPFV-make[III]"}
+{"id": "japhug_dev_sent_109", "lang": "jya", "glosses": "1SG.POSS-head door 3SG.POSS-on AOR-AUTO-bump-PST:TR-1SG"}
+{"id": "japhug_dev_sent_110", "lang": "jya", "glosses": "NEG:SENS-PROP-obtain COMP AOR-lose-PST:TR-1SG"}
+{"id": "japhug_dev_sent_111", "lang": "jya", "glosses": "fox ERG INDEF.POSS-son AOR-say[II]-1SG DEM IRR-PFV-2-do.like[III] say:FACT SENS-be"}
+{"id": "japhug_dev_sent_112", "lang": "jya", "glosses": "LNK 3SG.POSS-fruit DEM 3SG.POSS-on IPFV:EAST-SBJ:PCP-be.thin 3SG.POSS-under IPFV-SBJ:PCP-be.thick INDEF IPFV:DOWNSTREAM-make[III] SENS-be LNK DEM gourd IPFV-call-PL"}
+{"id": "japhug_dev_sent_113", "lang": "jya", "glosses": "LNK DEM INDEF.POSS-ZC DEM INDEF.POSS-MB COMP IPFV:UPSTREAM-GENR:S/O-be.upstream NEG-IFR.IPFV-be.usually.the.case"}
+{"id": "japhug_dev_sent_114", "lang": "jya", "glosses": "LNK IPFV-APASS-teach-1SG PST.IPFV-be LNK TOPO PST.IPFV-stay-1SG TOPO PST.IPFV-stay-1SG"}
+{"id": "japhug_dev_sent_115", "lang": "jya", "glosses": "3SG.POSS-day LNK LNK again IPFV-collect.Potentilla\\_anserina-PL LNK"}
+{"id": "japhug_dev_sent_116", "lang": "jya", "glosses": "prayer DEM AOR-be.many-PL LNK DEM.PROX 3SG.POSS-front DEM COMP EMPH SBJ:PCP-be.capable DEM.PROX 3SG.POSS-front DEM COMP EMPH SBJ:PCP-be.good IPFV:DOWNSTREAM-make[III] prayer RH.Q-TRAL-AOR-2-say[II]-PL"}
+{"id": "japhug_dev_sent_117", "lang": "jya", "glosses": "word IPFV-GENR:S/O-RECIP-understand"}
+{"id": "japhug_dev_sent_118", "lang": "jya", "glosses": "2SG how.many IPFV-2-give[III]"}
+{"id": "japhug_dev_sent_119", "lang": "jya", "glosses": "SENS-be.needed ADD IRR-NEG-PFV-ACAUS:disappoint(2)"}
+{"id": "japhug_dev_sent_120", "lang": "jya", "glosses": "even.more 3SG.POSS-name IFR.IPFV-be.able SENS-be.many be.AFF:FACT"}
+{"id": "japhug_dev_sent_121", "lang": "jya", "glosses": "2SG 3SG.POSS-voice DEM ANTHR EMPH IPFV-AUTO-CAUS-reach be:FACT"}
+{"id": "japhug_dev_sent_122", "lang": "jya", "glosses": "what SBJ:PCP-AUX COND~NEG-AOR-2-come[II]"}
+{"id": "japhug_dev_sent_123", "lang": "jya", "glosses": "1SG.POSS-free.time exist:FACT LNK later NEG-IPFV-ACAUS:break LNK LNK ??? AOR-not.exist reason be:FACT"}
+{"id": "japhug_dev_sent_124", "lang": "jya", "glosses": "3SG.POSS-between ??? exist:FACT"}
+{"id": "japhug_dev_sent_125", "lang": "jya", "glosses": "IPFV-INV-break LNK AOR-SBJ:PCP-ACAUS:break SENS-be.AFF"}
+{"id": "japhug_dev_sent_126", "lang": "jya", "glosses": "INDEF.POSS-crops DEM:LOC 3SG.POSS-DAT DEM:LOC IFR:EAST-reach-DU LNK"}
+{"id": "japhug_dev_sent_127", "lang": "jya", "glosses": "people TRAL-IPFV-collect LNK not.exist:SENS-1DU LNK IFR-INV-ask.to.do AOR:EAST-put-1DU"}
+{"id": "japhug_dev_sent_128", "lang": "jya", "glosses": "again 2SG.POSS-house LNK ??? IFR-sleep LNK again 3SG.POSS-dream IFR-appear LNK"}
+{"id": "japhug_dev_sent_129", "lang": "jya", "glosses": "LNK in.former.times ??? DEM:PL INF-carry.on.the.back completely ERG AOR:DOWN-reach-PL PST.IPFV-be.needed"}
+{"id": "japhug_dev_sent_130", "lang": "jya", "glosses": "LNK DEM ??? ??? about IPFV-2-take.off exist:FACT"}
+{"id": "japhug_dev_sent_131", "lang": "jya", "glosses": "LNK ???-year AOR-pass LNK again oath AOR-put-PST:TR-1SG LNK"}
+{"id": "japhug_dev_sent_132", "lang": "jya", "glosses": "ANTHR ERG IFR:EAST-VERT-come-DU about.to LNK 1SG-donkey 3SG.POSS-DAT 3SG ERG AOR:3\\flobv{}-say[II] DEM:PL INDEF ???"}
+{"id": "japhug_dev_sent_133", "lang": "jya", "glosses": "INF-kill 3SG.POSS-material IPFV:WEST-2-INV-take.away SENS-be"}
+{"id": "japhug_dev_sent_134", "lang": "jya", "glosses": "DEM only.then ADD IPFV-2→1-eat-1SG"}
+{"id": "japhug_dev_sent_135", "lang": "jya", "glosses": "SFP 1SG.POSS-mother PROHIB-IMP-2-REFL-kill LNK 1SG IPFV:DOWN-VERT-come-1SG be:FACT"}
+{"id": "japhug_dev_sent_136", "lang": "jya", "glosses": "1SG DEM.PROX:LOC 1SG.POSS-free.time PRS-not.exist food PROHIB-IMP-2$\\to$1-CAUS-make-1SG be.AFF:FACT"}
+{"id": "japhug_dev_sent_137", "lang": "jya", "glosses": "LNK cow poor LNK PROHIB-IMP-2-be.afraid DEM PST.IPFV-be.extremely EMPH SFP SENS-think[III]-1SG be:FACT"}
+{"id": "japhug_dev_sent_138", "lang": "jya", "glosses": "3SG.POSS-crest exist:SENS LNK LNK for.this.reason 3SG.POSS-crest IPFV-say-PL SENS-be"}
+{"id": "japhug_dev_sent_139", "lang": "jya", "glosses": "cat DEM ERG bird DEM IFR-eat"}
+{"id": "japhug_dev_sent_140", "lang": "jya", "glosses": "mushroom 3SG.POSS-OBL:PCP-exist DEM ???-year exist:FACT"}
+{"id": "japhug_dev_sent_141", "lang": "jya", "glosses": "GENR where AOR:DOWN-2-VERT-come[II]-PL where TRAL-PST:IPFV-2-exist-PL"}
+{"id": "japhug_dev_sent_142", "lang": "jya", "glosses": "1SG sheep have:FACT-1SG DEM DEM.PROX be:FACT"}
+{"id": "japhug_dev_sent_143", "lang": "jya", "glosses": "DEM.PROX:LOC IPFV-stay-1SG"}
+{"id": "japhug_dev_sent_144", "lang": "jya", "glosses": "TOPO COMIT temple DU 3SG.POSS-between LNK be:FACT"}
+{"id": "japhug_dev_sent_145", "lang": "jya", "glosses": "2SG.POSS-FZ 3SG.POSS-offspring GEN 3SG.POSS-offspring DEM 3SG.POSS-DAT LNK LNK 1SG.POSS-ZCh IPFV-2-say SBJ:PCP-be.needed"}
+{"id": "japhug_dev_sent_146", "lang": "jya", "glosses": "down IPFV-GENR:S/O-listen LNK ??? people IFR-come LNK INDEF.POSS-water AOR-SBJ:PCP-be.dangerous 3SG.POSS-in AOR-INV-throw.away SENS-be.needed 3SG.POSS-SBJ:PCP-say INDEF exist:SENS LNK COND~SENS-be ERG"}
+{"id": "japhug_dev_sent_147", "lang": "jya", "glosses": "??? FILLER dog ERG IPFV-eat[III] LNK IPFV-INV-CAUS-vomit SENS-be"}
+{"id": "japhug_dev_sent_148", "lang": "jya", "glosses": "??? PROXM-IFR-faint(2) SFP"}
+{"id": "japhug_dev_sent_149", "lang": "jya", "glosses": "DEM.PROX where SENS-be.usually.the.case"}
+{"id": "japhug_dev_sent_150", "lang": "jya", "glosses": "girl DEM ERG 3SG.POSS-face ??? ???"}
+{"id": "japhug_dev_sent_151", "lang": "jya", "glosses": "people GEN 3SG.POSS-meat 3SG.POSS-colour a.little PROG-take:FACT SBJ:PCP-be.like"}
+{"id": "japhug_dev_sent_152", "lang": "jya", "glosses": "2SG.POSS-clothes AOR-2-AUTO-sew PROB-PEG-be-PEG LNK SBJ:PCP-have.a.hole be.AFF:FACT"}
+{"id": "japhug_dev_sent_153", "lang": "jya", "glosses": "??? DEM:PL 3SG.POSS-companion PL IPFV-share[III] IRR-NEG-PFV-ACAUS:disappoint(2) always IFR.IPFV-be"}
+{"id": "japhug_dev_sent_154", "lang": "jya", "glosses": "1SG.POSS-child PL VERT-come:FACT-PL be.AFF:FACT later INF-eat manner 2-INV-make:FACT be.AFF:FACT LNK IPFV-1$\\to$2-CAUS-hide be:FACT"}
+{"id": "japhug_dev_sent_155", "lang": "jya", "glosses": "some people PL IPFV-INV-bite-PL LNK NEG.SENS-be.serious some people PL IPFV-INV-bite-PL LNK LNK really EMPH IPFV-attach-PL LNK NEG:SENS-2-AUTO-realize-PL LNK AOR-AUTO-lie.down-PL SENS-be.needed"}
+{"id": "japhug_dev_sent_156", "lang": "jya", "glosses": "INDEF.POSS-mother DEM ERG UNEXP:DEG at.all EMPH NEG-INF-think ERG IFR-agree"}
+{"id": "japhug_dev_sent_157", "lang": "jya", "glosses": "INDEF AOR-SBJ:PCP-EMPH~be.old SENS-be.AFF LNK INDEF SBJ:PCP-EMPH~be.small SENS-be.AFF LNK 3SG.POSS-beginning ??? LNK 1SG NEG-come:FACT-1SG"}
+{"id": "japhug_dev_sent_158", "lang": "jya", "glosses": "3SG.POSS-stalk DEM ??? EMPH be:FACT 3SG.POSS-thorn LNK SBJ:PCP-exist not.exist:FACT"}
+{"id": "japhug_dev_sent_159", "lang": "jya", "glosses": "immediately 3SG.POSS-BARE.INF:say COMIT ???-go:FACT INDEF IFR-CAUS-do LNK"}
+{"id": "japhug_dev_sent_160", "lang": "jya", "glosses": "not.be:FACT ADD 1SG AOR-experience-PST:TR-1SG DEM.PROX ERG also NEG-make[III] UNEXP:DEG"}
+{"id": "japhug_dev_sent_161", "lang": "jya", "glosses": "yesterday COMP 3SG.POSS-day ERG AOR-be.warm"}
+{"id": "japhug_dev_sent_162", "lang": "jya", "glosses": "gold 1SG.POSS-toy"}
+{"id": "japhug_dev_sent_163", "lang": "jya", "glosses": "DEM people ERG INF-eat be.good:FACT"}
+{"id": "japhug_dev_sent_164", "lang": "jya", "glosses": "one-pound ERG hundred about 3DU-SBJ:PCP-exchange SENS-be.possible"}
+{"id": "japhug_dev_sent_165", "lang": "jya", "glosses": "path AOR-ACAUS:take.off 3SG.POSS-order not.exist:SENS"}
+{"id": "japhug_dev_sent_166", "lang": "jya", "glosses": "1SG DEM ??? EMPH DEM.PROX:LOC DEM.PROX NEG-PST.IPFV-be.like-1SG ???-1SG always SENS-be.needed LNK"}
+{"id": "japhug_dev_sent_167", "lang": "jya", "glosses": "LNK 3SG.POSS-hand DEM ERG earth DEM.PROX IRR-PFV-2-do.like[III] DEM 3SG.POSS-downstream NEG-IFR-ABIL-throw"}
+{"id": "japhug_dev_sent_168", "lang": "jya", "glosses": "??? DEM FILLER SENS-be SFP SBJ:PCP-having.white.colour.on.the.back SENS-be SFP"}
+{"id": "japhug_dev_sent_169", "lang": "jya", "glosses": "2SG.POSS-together 1SG also France IPFV:WEST-come-1SG"}
+{"id": "japhug_dev_sent_170", "lang": "jya", "glosses": "2SG contest INDEF IRR-IPFV-2-can SENS-think[III]-1SG LNK DEM IPFV-cause.to.worry-1SG SFP"}
+{"id": "japhug_dev_sent_171", "lang": "jya", "glosses": "letter AOR-OBJ:PCP-CAUS-write AOR:3\\flobv{}-start"}
+{"id": "japhug_dev_sent_172", "lang": "jya", "glosses": "3SG ERG 1SG.POSS-son IPFV-INV-CAUS-see-1SG"}
+{"id": "japhug_dev_sent_173", "lang": "jya", "glosses": "LNK 3SG.POSS-wife COMIT 3DU.POSS-girl INDEF exist:FACT LNK"}
+{"id": "japhug_dev_sent_174", "lang": "jya", "glosses": "SBJ:PCP-be.small DEM GEN IFR.IPFV-not.exist LNK LNK UNEXP:DEG long.time-search EMPH IFR-make-PL LNK IFR.IPFV-not.exist"}
+{"id": "japhug_dev_sent_175", "lang": "jya", "glosses": "2SG:GEN what {IPFV-make[III]-1SG} PL IMP-say"}
+{"id": "japhug_dev_sent_176", "lang": "jya", "glosses": "INDEF.POSS-child DEM AOR-GENR:S/O-<AUTO>sit NEG:SENS-stay-PL"}
+{"id": "japhug_dev_sent_177", "lang": "jya", "glosses": "PROB-AOR-PEG-arrive-PEG"}
+{"id": "japhug_dev_sent_178", "lang": "jya", "glosses": "at.all 3SG.POSS-servants AOR-OBJ:PCP-flatter DEM SENS-like-PL"}
+{"id": "japhug_dev_sent_179", "lang": "jya", "glosses": "??? IFR-2-take.out"}
+{"id": "japhug_dev_sent_180", "lang": "jya", "glosses": "LNK 1SG now DEM.PROX apple INDEF ???-1SG LNK LNK 2PL also IFR-not.exist-PL PL"}
+{"id": "japhug_dev_sent_181", "lang": "jya", "glosses": "DEM noble PL GEN 3PL.POSS-house 3SG.POSS-door DEM:LOC INF-AUTO-come.out LNK"}
+{"id": "japhug_dev_sent_182", "lang": "jya", "glosses": "3SG.POSS-stalk DEM DEM.PROX IPFV-INV-do.like IPFV-INV-break"}
+{"id": "japhug_dev_sent_183", "lang": "jya", "glosses": "3SG NEG-be.big:FACT 3SG.POSS-along LNK 3SG.POSS-leaf DEM SBJ:PCP-EMPH~small EMPH SENS-be"}
+{"id": "japhug_dev_sent_184", "lang": "jya", "glosses": "LNK ??? IPFV-INV-AUTO-make LNK DEM INF-grind 3SG.POSS-material DEM IPFV:DOWNSTREAM-INV-spread LNK AOR-be.dry only.then INF-grind PL LNK DEM:PL TRAL-IPFV-steal[III] IPFV-eat[III] be:FACT"}
+{"id": "japhug_dev_sent_185", "lang": "jya", "glosses": "???-bowl DEM 1PL Tibetan girl PL GEN DEM absolutely EMPH IPFV-exist SBJ:PCP-be.needed LNK most INF-APPL-like be.AFF:FACT"}
+{"id": "japhug_dev_sent_186", "lang": "jya", "glosses": "IMP-take.away LNK the.aforementioned DEM noble DEM GEN IPFV-2-give[III]"}
+{"id": "japhug_dev_sent_187", "lang": "jya", "glosses": "2SG.POSS-OBJ:PCP-ask QU-exist:SENS ADD IMP-ask[III] be.possible:FACT"}
+{"id": "japhug_dev_sent_188", "lang": "jya", "glosses": "3SG.POSS-upstream 1SG-NEG-PURP:CONV-forget LNK ???-be.expert:FACT DEM INF-REFL-CAUS-be.full be:FACT"}
+{"id": "japhug_dev_sent_189", "lang": "jya", "glosses": "??? IFR-ACAUS:attach"}
+{"id": "japhug_dev_sent_190", "lang": "jya", "glosses": "LNK DEM INDEF.POSS-clothes DEM AOR-2-AUTO-sew AOR-finish"}
+{"id": "japhug_dev_sent_191", "lang": "jya", "glosses": "LNK NEG-SBJ:PCP-be.similar LNK 3SG.POSS-nail exist:SENS"}
+{"id": "japhug_dev_sent_192", "lang": "jya", "glosses": "LNK NEG-IFR:DOWN-obtain ERG INDEF.POSS-water 3SG.POSS-in IFR:EAST-jump LNK IFR-die"}
+{"id": "japhug_dev_sent_193", "lang": "jya", "glosses": "??? SENS-be.needed IFR-think LNK toy some IFR-give LNK"}
+{"id": "japhug_dev_sent_194", "lang": "jya", "glosses": "LNK can:FACT 3SG.POSS-voice AOR-OBJ:PCP-CAUS-make IFR:UPSTREAM-start"}
+{"id": "japhug_dev_sent_195", "lang": "jya", "glosses": "door IRR-IPFV-be.good LNK door IFR-AUTO-ACAUS:open ??? LNK thing PL TRAL-IPFV-steal[III]"}
+{"id": "japhug_dev_sent_196", "lang": "jya", "glosses": "wealth thing COMIT silver PL IRR-NEG-PFV-2-bring ADD FILLER IPFV-1$\\to$2-kill be:FACT"}
+{"id": "japhug_dev_sent_197", "lang": "jya", "glosses": "again INDEF IMP-say"}
+{"id": "japhug_dev_sent_198", "lang": "jya", "glosses": "each 3SG.POSS-colour also NEG-SBJ:PCP-be.similar exist:SENS 3SG.POSS-shape also NEG-SBJ:PCP-be.similar exist:SENS"}
+{"id": "japhug_dev_sent_199", "lang": "jya", "glosses": "DEM.PROX girl SBJ:PCP-be.beautiful three SBJ:PCP-be.needed"}
+{"id": "japhug_dev_sent_200", "lang": "jya", "glosses": "1SG 3SG.POSS-DAT 2SG IPFV-2-go PL SENS-say-PL"}
+{"id": "japhug_dev_sent_201", "lang": "jya", "glosses": "IPFV:UP-DENOM:CAUS-smoke-PL LNK LNK LNK up.there 1SG.POSS-mother INDEF exist:FACT LNK DEM 3SG.POSS-DAT LOC IFR-APASS-ask-PL LNK"}
+{"id": "japhug_dev_sent_202", "lang": "jya", "glosses": "LNK one-year one-year IPFV-come.out LNK LNK winter LNK 3DU.POSS-body be.AFF:FACT"}
+{"id": "japhug_dev_sent_203", "lang": "jya", "glosses": "three-year"}
+{"id": "japhug_dev_sent_204", "lang": "jya", "glosses": "3SG.POSS-teacher DEM ERG ???-box 3SG.POSS-in LOC FILLER ??? INDEF IFR-take.out LNK IFR-give"}
+{"id": "japhug_dev_sent_205", "lang": "jya", "glosses": "PST.IPFV-AUTO-be.big-PL a.little LNK LNK ???-take.away LNK ??? SENS-be.AFF LNK 3SG OBJ:PCP-take.away NEG:SENS-2-INV-CAUS-can"}
+{"id": "japhug_dev_sent_206", "lang": "jya", "glosses": "LNK most SBJ:PCP-be.many DEM one-year one-time up.from INF-RECIP-meet PST.IPFV-not.exist"}
+{"id": "japhug_dev_sent_207", "lang": "jya", "glosses": "3SG.POSS-side DEM:LOC tree SBJ:PCP-be.big IRR-IPFV-exist LNK SBJ:PCP-be.after LNK 3SG IPFV-be.high NEG:SENS-can"}
+{"id": "japhug_dev_sent_208", "lang": "jya", "glosses": "really EMPH IFR-INV-CAUS-eat-DU IRR-IPFV-be.good about EMPH LNK LNK DEM FILLER house DEM GEN 3SG.POSS-door IFR-AUTO-ACAUS:open"}
+{"id": "japhug_dev_sent_209", "lang": "jya", "glosses": "boy DEM ERG the.aforementioned ??? DEM ERG ???-say[II] DEM ???"}
+{"id": "japhug_dev_sent_210", "lang": "jya", "glosses": "??? bowl DEM:PL IPFV-use-1SG"}
+{"id": "japhug_dev_sent_211", "lang": "jya", "glosses": "1SG.POSS-mother COMIT really SENS-be.poor-1DU"}
+{"id": "japhug_dev_sent_212", "lang": "jya", "glosses": "snake ERG 3SG.POSS-tongue SENS-DEIPH:INTR-flicking EMPH"}
+{"id": "japhug_dev_sent_213", "lang": "jya", "glosses": "GENR:S/O-bite:FACT 3SG ERG dog PASS-attach:FACT"}
+{"id": "japhug_dev_sent_214", "lang": "jya", "glosses": "young.man DUB-AUTO-be.strong EMPH 3SG.POSS-NMLZ:DEG-be.handsome EMPH IFR-PEG-become-PEG"}
+{"id": "japhug_dev_sent_215", "lang": "jya", "glosses": "pine DEM TOP LNK DEM NEG-be.like:FACT LNK LNK 3SG.POSS-leaf DEM DUB-AUTO-exist ADD DUB-AUTO-exist LNK"}
+{"id": "japhug_dev_sent_216", "lang": "jya", "glosses": "INDEF.POSS-meat 3SG.POSS-SBJ:PCP-sell 3SG.POSS-DAT LNK INDEF.POSS-meat OBJ:PCP-buy LNK"}
+{"id": "japhug_dev_sent_217", "lang": "jya", "glosses": "whatever NEG-IFR-say LNK LNK INF-AUTO-lie.down IFR-VERT-go LNK INF-AUTO-lie.down"}
+{"id": "japhug_dev_sent_218", "lang": "jya", "glosses": "???-laugh"}
+{"id": "japhug_dev_sent_219", "lang": "jya", "glosses": "2PL LNK DEM.PROX IFR.IPFV-AUTO-sleep while IFR.IPFV-AUTO-sleep DEM IRR-PFV-attack.in.pack-PL LNK IPFV:DOWNSTREAM-flee-PL"}
+{"id": "japhug_dev_sent_220", "lang": "jya", "glosses": "3SG.POSS-SBJ:PCP-eat"}
+{"id": "japhug_dev_sent_221", "lang": "jya", "glosses": "LNK be.poisonous:FACT IPFV-say-PL be.usually.the.case:FACT LNK NEG:SENS-2-AUTO-realize-PL TOP.ADVERS LNK at.all IPFV-AUTO-pluck-PL IPFV-AUTO-pluck-PL also IPFV-throw-PL be.AFF:FACT LNK IPFV-RECIP-do.harm-PL LNK people PL ERG IPFV-1$\\to$2-CAUS-take-PL LNK IPFV-shear-PL IFR-think-PL"}
+{"id": "japhug_dev_sent_222", "lang": "jya", "glosses": "nowadays LNK IPFV-GENR:S/O-kill completely not.exist:SENS LNK DEM eared.pheasant 3SG.POSS-feather also GENR.POSS-hand NEG:SENS-come SFP"}
+{"id": "japhug_dev_sent_223", "lang": "jya", "glosses": "leech LNK DEM INF-REFL-CAUS-be.full LNK LNK IPFV-fall LNK DEM 3SG.POSS-after LNK DEM NEG-IPFV-SBJ:PCP-drink NEG:SENS-be.possible"}
+{"id": "japhug_dev_sent_224", "lang": "jya", "glosses": "deer 3SG.POSS-skin ERG IPFV-make-PL LNK DEM most SBJ:PCP-be.strong"}
+{"id": "japhug_dev_sent_225", "lang": "jya", "glosses": "later 2SG 2-die:FACT be.AFF:FACT"}
+{"id": "japhug_dev_sent_226", "lang": "jya", "glosses": "the.aforementioned animal PL ERG AOR:3\\flobv{}-say[II] DEM:PL people 3SG.POSS-DAT IRR-PFV-2-say LNK"}
+{"id": "japhug_dev_sent_227", "lang": "jya", "glosses": "3SG 3SG.POSS-under INF-VERT-go"}
+{"id": "japhug_dev_sent_228", "lang": "jya", "glosses": "1SG-as.wish IPFV-AUTO-do[III]-1SG INF:STAT-be.possible DEM:LOC IPFV-AUTO-go-1SG be:FACT"}
+{"id": "japhug_dev_sent_229", "lang": "jya", "glosses": "3SG.POSS-OBJ:PCP-worry.about SENS-be.many LNK 3SG.POSS-mind 1SG.POSS-grandmother NEG:SENS-have.time.to"}
+{"id": "japhug_dev_sent_230", "lang": "jya", "glosses": "SFP 1SG.POSS-lady PL ??? NEG-IPFV-ACAUS:break"}
+{"id": "japhug_dev_sent_231", "lang": "jya", "glosses": "1SG AOR-whet-PST:TR-1SG AOR-can-1SG"}
+{"id": "japhug_dev_sent_232", "lang": "jya", "glosses": "DEM COMP ??? OBL:PCP-put.in IRR-IPFV-be SENS-be.needed"}
+{"id": "japhug_dev_sent_233", "lang": "jya", "glosses": "people ??? also IPFV-SBJ:PCP-hug SBJ:PCP-be.like IPFV-SBJ:PCP-be.thick IPFV-make[III] can:FACT"}
+{"id": "japhug_dev_sent_234", "lang": "jya", "glosses": "IMP-flee what AOR-be.like-1PL"}
+{"id": "japhug_dev_sent_235", "lang": "jya", "glosses": "3SG.POSS-next.year summer AOR-ACAUS:attach LNK again IPFV-come.out"}
+{"id": "japhug_dev_sent_236", "lang": "jya", "glosses": "three-day three-night EMPH IFR.IPFV-stay"}
+{"id": "japhug_dev_sent_237", "lang": "jya", "glosses": "3SG.POSS-work.point about 3PL.POSS-poor 3SG.POSS-flame about LNK INDEF IPFV-bear.young"}
+{"id": "japhug_dev_sent_238", "lang": "jya", "glosses": "DEM IMP-kill-PL LNK LNK IFR:DOWN-CAUS-bring-PL LNK IFR:DOWN-AUTO-butcher-PL"}
+{"id": "japhug_dev_sent_239", "lang": "jya", "glosses": "1SG mouse be.AFF:FACT-1SG LNK FILLER bird not.be:FACT-1SG"}
+{"id": "japhug_dev_sent_240", "lang": "jya", "glosses": "LNK nowadays DEM:PL SBJ:PCP-be.like INF-hear not.exist:SENS LNK medicine 3SG.POSS-mercy PROB-be:FACT LNK"}
+{"id": "japhug_dev_sent_241", "lang": "jya", "glosses": "DEM.PROX old.man DEM.PROX ERG the.aforementioned sheep DEM IPFV-2-lead LNK again path SBJ:PCP-be.big DEM:LOC IFR-go LNK"}
+{"id": "japhug_dev_sent_242", "lang": "jya", "glosses": "??? SFP"}
+{"id": "japhug_dev_sent_243", "lang": "jya", "glosses": "DEM path DEM up.from DEM up.there pasture ??? until DEM INDEF.POSS-field all EMPH 3PL.POSS-name DEM together 3PL.POSS-name DEM 3SG.POSS-border be.called:FACT LNK 3SG.POSS-border DEM 3PL.POSS-name ??? SBJ:PCP-be.like be:FACT"}
+{"id": "japhug_dev_sent_244", "lang": "jya", "glosses": "INDEF.POSS-grandmother DEM certainly EMPH like:FACT"}
+{"id": "japhug_dev_sent_245", "lang": "jya", "glosses": "INDEF.POSS-child IPFV-<AUTO>play some exist:SENS-PL AOR-come[II]-PL LNK DEM:PL ERG 3SG.POSS-apple PL INF-gather AOR:3\\flobv{}-help-PL LNK ???-help-PL"}
+{"id": "japhug_dev_sent_246", "lang": "jya", "glosses": "3SG.POSS-BARE.INF:say COMIT ???-go:FACT INDEF IPFV-do.the.whole.night-1SG"}
+{"id": "japhug_dev_sent_247", "lang": "jya", "glosses": "??? be.AFF:FACT LNK 3SG ERG AOR:3\\flobv{}-say[II] be:FACT not.be:FACT NEG-GENR:know"}
+{"id": "japhug_dev_sent_248", "lang": "jya", "glosses": "platform LNK PST.IPFV-stay-1SG LNK INDEF.POSS-meat IPFV-eat[III]-1SG PST.IPFV-be LNK a.moment LNK falcon IFR:DOWN-come LNK DEM:PL IPFV:UP-understand-1SG LNK LNK 1SG.POSS-hand INDEF.POSS-meat DEM IFR:UP-AUTO-take LNK"}
+{"id": "japhug_dev_sent_249", "lang": "jya", "glosses": "one-time INF-VERT-go be.possible:FACT LNK"}
+{"id": "japhug_dev_sent_250", "lang": "jya", "glosses": "SBJ:PCP-be.red EMPH IDPH(II):brilliant.red INDEF be:FACT LNK"}
+{"id": "japhug_dev_sent_251", "lang": "jya", "glosses": "people GEN 3SG.POSS-servants IFR-PEG-meet-1SG-PEG"}
+{"id": "japhug_dev_sent_252", "lang": "jya", "glosses": "INTERJ INDEF AOR:3\\flobv{}-say[II] SENS-be"}
+{"id": "japhug_dev_sent_253", "lang": "jya", "glosses": "INDEF.POSS-husband DEM SBJ:PCP-be.alive Q-IPFV-2-think[III] ADD DEM.PROX IMP-eat[III]"}
+{"id": "japhug_dev_sent_254", "lang": "jya", "glosses": "DEM.PROX again ???-put QU"}
+{"id": "japhug_dev_sent_255", "lang": "jya", "glosses": "lake DEM IDPH(II):slowly EMPH LNK INF:II-dry.up IFR:DOWN-start"}
+{"id": "japhug_dev_sent_256", "lang": "jya", "glosses": "SBJ:PCP-be.rich PL GEN 3PL.POSS-son DEM:PL ERG girl INDEF IFR-PEG-DEIDPH-in.group-PL-PEG"}
+{"id": "japhug_dev_sent_257", "lang": "jya", "glosses": "INF-weave like:FACT-1SG"}
+{"id": "japhug_dev_sent_258", "lang": "jya", "glosses": "??? PL 3SG.POSS-money PL NEG-be.needed:FACT ERG iron stairs 3SG.POSS-on IPFV:UP-go-1SG be:FACT"}
+{"id": "japhug_dev_sent_259", "lang": "jya", "glosses": "3PL.POSS-grave 3SG.POSS-side 1PL.POSS-INDEF.POSS-clothes all IFR-CAUS-RECIP-gather LNK"}
+{"id": "japhug_dev_sent_260", "lang": "jya", "glosses": "3SG.POSS-wife about AOR-pass LNK LNK ??? LNK IPFV-look LNK LNK ??? ADD LNK DEM LNK NEG-be.needed:FACT ??? ADD LNK again IPFV-attach be:FACT"}
+{"id": "japhug_dev_sent_261", "lang": "jya", "glosses": "house 3SG.POSS-in DEM:LOC girl two IPFV-GENR:S/O-speak IFR.IPFV-exist"}
+{"id": "japhug_dev_sent_262", "lang": "jya", "glosses": "DEM LNK 2SG.POSS-SBJ:PCP-give not.exist:FACT"}
+{"id": "japhug_dev_sent_263", "lang": "jya", "glosses": "what INF-can EMPH IPFV-take.out-PL"}
+{"id": "japhug_dev_sent_264", "lang": "jya", "glosses": "early AOR-arrive-1SG INDEF LNK not.exist:FACT AOR-want-PST:TR-1SG LNK AOR-be.the.time LNK PROB-PEG-be.better-PEG"}
+{"id": "japhug_dev_sent_265", "lang": "jya", "glosses": "PROHIB-IMP-stain each IFR-make-PL LNK IFR-VERT-go-PL"}
+{"id": "japhug_dev_sent_266", "lang": "jya", "glosses": "1SG INF-go NEG-AOR-experience-PST:TR-1SG"}
+{"id": "japhug_dev_sent_267", "lang": "jya", "glosses": "2SG.POSS-elbow-stab TRAL-IPFV-throw-1SG"}
+{"id": "japhug_dev_sent_268", "lang": "jya", "glosses": "LNK sun not.exist:FACT DEM:LOC LNK cloud IPFV-come be:FACT LNK DEM 3SG.POSS-in DEM:PL INDEF.POSS-sky SBJ:PCP-EMPH~be.small EMPH ???-CAUS-release LNK LNK DEM ??? really EMPH be.many:FACT"}
+{"id": "japhug_dev_sent_269", "lang": "jya", "glosses": "five 3SG.POSS-in one-piece IPFV:DOWNSTREAM-INV-take.out LNK four LNK IPFV-not.exist be:FACT"}
+{"id": "japhug_dev_sent_270", "lang": "jya", "glosses": "AOR:DOWN-2-go[II] LNK people INF-kill IPFV-SBJ:PCP-prepare two INF:II-be.flat LNK"}
+{"id": "japhug_dev_sent_271", "lang": "jya", "glosses": "DEM LNK SBJ:PCP-be.many last.year TRAL-AOR-buy-PST:TR-1SG the.year.before upstream ??? ERG IFR-search LNK"}
+{"id": "japhug_dev_sent_272", "lang": "jya", "glosses": "INDEF.POSS-son people INDEF IFR.IPFV-exist 3SG.POSS-outside SBJ:PCP-be.called INDEF IFR.IPFV-exist people 3PL.POSS-name SENS-be ADD"}
+{"id": "japhug_dev_sent_273", "lang": "jya", "glosses": "really EMPH king INDEF SBJ:PCP-be.evil INDEF IFR.IPFV-exist LNK"}
+{"id": "japhug_dev_sent_274", "lang": "jya", "glosses": "DEM bear DEM ERG FILLER people SENS-be.like LNK FILLER the.aforementioned DEM INDEF.POSS-crops also IPFV-eat[III] meat also IPFV-eat[III] SENS-be.usually.the.case"}
+{"id": "japhug_dev_sent_275", "lang": "jya", "glosses": "OBJ:PCP-see AOR-SBJ:PCP-can LNK DEM really EMPH be.good:FACT IPFV-say-PL SENS-be.usually.the.case LNK be:FACT not.be:FACT NEG-GENR:know LNK"}
+{"id": "japhug_dev_sent_276", "lang": "jya", "glosses": "1SG TRAL-AOR:UP-bring-PST:TR-1SG be:FACT"}
+{"id": "japhug_dev_sent_277", "lang": "jya", "glosses": "3SG.POSS-age AOR:DOWNSTREAM-SBJ:PCP-come[II] a.little DEM:PL LNK TOPO 3SG.POSS-voice IPFV-make[III]-1SG NEG:SENS-understand-PL"}
+{"id": "japhug_dev_sent_278", "lang": "jya", "glosses": "LNK 1SG.POSS-house PL 3SG.POSS-IPFV:DOWNSTREAM-OBL:PCP-sweep ??? PL AOR:3→3-make be:FACT QU"}
+{"id": "japhug_dev_sent_279", "lang": "jya", "glosses": "1SG-alone COMIT SENS-be.brittle DU IFR-EMPH~make.up-DU LNK AOR-ACAUS:separate-DU be:FACT"}
+{"id": "japhug_dev_sent_280", "lang": "jya", "glosses": "tsampa DEM Tibetan people PL NEG-SBJ:PCP-like at.all EMPH not.exist:FACT who SENS-AUTO-EMPH~be EMPH tsampa IRR-IPFV-exist LNK LNK 3PL.POSS-OBJ:PCP-eat SBJ:PCP-DENOM-EMPH~branch be.AFF:FACT"}
+{"id": "japhug_dev_sent_281", "lang": "jya", "glosses": "1SG INDEF.POSS-son IRR-IPFV-be-1SG LNK LNK COLL-brother GEN 3SG.POSS-offspring DEM:PL 3PL.POSS-DAT 1SG.POSS-BCh be:FACT"}
+{"id": "japhug_dev_sent_282", "lang": "jya", "glosses": "1SG:GEN AOR-lose-PST:TR-1SG DEM QU-be:FACT"}
+{"id": "japhug_dev_sent_283", "lang": "jya", "glosses": "3DU GEN female.hybrid.yak ??? INDEF aor:3\\flobv{}-put.in-PL SENS-be"}
+{"id": "japhug_dev_sent_284", "lang": "jya", "glosses": "DEM:LOC 3PL.POSS-grave be:FACT LNK 2SG ERG DEM 1SG 3SG.POSS-bone DEM:PL IFR-2-take.out LNK"}
+{"id": "japhug_dev_sent_285", "lang": "jya", "glosses": "DEM:PL PST.IPFV-be.like DEM:PL ANTHR"}
+{"id": "japhug_dev_sent_286", "lang": "jya", "glosses": "1SG.POSS-child 1SG.POSS-husband EMPH DEM IPFV-do.like-PL be.AFF:FACT LNK 1SG 3SG.POSS-proper.measure a.little IPFV-2$\\to$1-torture-1SG-PL SFP LNK"}
+{"id": "japhug_dev_sent_287", "lang": "jya", "glosses": "3SG.POSS-mother COMIT 3SG.POSS-OBJ:PCP-eat INF-drink SBJ:PCP-EMPH~be.many EMPH DEM AOR:3\\flobv{}-make.noise ADD"}
+{"id": "japhug_dev_sent_288", "lang": "jya", "glosses": "IPFV-2-be.rich can:FACT"}
+{"id": "japhug_dev_sent_289", "lang": "jya", "glosses": "DEM.PROX SENS-PROP-burn LNK ??? SENS-be.better"}
+{"id": "japhug_dev_sent_290", "lang": "jya", "glosses": "IFR.IPFV-AUTO-sleep EMPH SENS-be"}
+{"id": "japhug_dev_sent_291", "lang": "jya", "glosses": "3SG.POSS-elder.sibling COMIT 2DU.POSS-head IMP-make-DU LNK"}
+{"id": "japhug_dev_sent_292", "lang": "jya", "glosses": "please EMPH IRR-CISL-AOR-2-ask[III] QU-be.possible:FACT"}
+{"id": "japhug_dev_sent_293", "lang": "jya", "glosses": "what SENS-2-do[III]"}
+{"id": "japhug_dev_sent_294", "lang": "jya", "glosses": "3SG ERG 3SG.POSS-life IFR-AUTO-save SENS-be"}
+{"id": "japhug_dev_sent_295", "lang": "jya", "glosses": "3DU ???-go:FACT IMP-make-DU"}
+{"id": "japhug_dev_sent_296", "lang": "jya", "glosses": "LNK seating.place DEM LNK DEM tree 1PL.POSS-OBL:PCP-put 3SG.POSS-special EMPH IFR.IPFV-be"}
+{"id": "japhug_dev_sent_297", "lang": "jya", "glosses": "DEM LNK 3SG.POSS-outside IPFV-stay be.AFF:FACT LNK FILLER DEM the.aforementioned DEM house 3SG.POSS-in IPFV-come NEG-be.usually.the.case:FACT"}
+{"id": "japhug_dev_sent_298", "lang": "jya", "glosses": "TRAL-IPFV:DOWNSTREAM-INV-welcome INDEF.POSS-son"}
+{"id": "japhug_dev_sent_299", "lang": "jya", "glosses": "1SG before 1SG.POSS-elder.sibling PL up.there stay:FACT-PL LNK DEM:PL GEN 3PL.POSS-name IPFV-CAUS-be.first[III] LNK"}
+{"id": "japhug_dev_sent_300", "lang": "jya", "glosses": "3SG.POSS-offspring nine AOR-exist LNK six AOR-die"}
+{"id": "japhug_dev_sent_301", "lang": "jya", "glosses": "DEM ERG DEM:LOC SBJ:PCP-stay DEM IFR-CAUS-be.better IFR-CAUS-be.better 3SG.POSS-after LNK LNK ??? LNK TOTAL~AOR-SBJ:PCP-have.leprosy DEM ???-CAUS-not.exist"}
+{"id": "japhug_dev_sent_302", "lang": "jya", "glosses": "LNK 1SG.POSS-OBL:PCP-be.on.good.terms 3PL.POSS-2-be.happy PST.IPFV-be.extremely EMPH SENS-be"}
+{"id": "japhug_dev_sent_303", "lang": "jya", "glosses": "1SG.POSS-mother INDEF.POSS-shoe IRR-IPFV-be SENS-be.needed"}
+{"id": "japhug_dev_sent_304", "lang": "jya", "glosses": "LNK 3DU.POSS-son DEM ANTHR IPFV-call-PL"}
+{"id": "japhug_dev_sent_305", "lang": "jya", "glosses": "where people 2-be:FACT"}
+{"id": "japhug_dev_sent_306", "lang": "jya", "glosses": "1SG.POSS-father 3SG.POSS-mouth 3SG.POSS-in LOC DEM:LOC INDEF.POSS-necklace INDEF ???-put.in LNK"}
+{"id": "japhug_dev_sent_307", "lang": "jya", "glosses": "INDEF.POSS-child PL poor-PL LNK LNK ??? EMPH 3PL.POSS-knee TRAL-IPFV-attach-PL LNK"}
+{"id": "japhug_dev_sent_308", "lang": "jya", "glosses": "some ???-piece ERG EMPH SBJ:PCP-PASS-count 3SG.POSS-SBJ:PCP-put exist:SENS"}
+{"id": "japhug_dev_sent_309", "lang": "jya", "glosses": "1SG DEM TOPO LOC SBJ:PCP-APASS-study IPFV:WEST-go-1SG PST.IPFV-be"}
+{"id": "japhug_dev_sent_310", "lang": "jya", "glosses": "1SG INDEF.POSS-child three have:FACT-1SG"}
+{"id": "japhug_dev_sent_311", "lang": "jya", "glosses": "DEM:PL LNK GENR COMP PST.IPFV-AUTO-be.big-PL LNK 1SG.POSS-elder.sibling IPFV-GENR-say GENR COMP PST.IPFV-AUTO-be.small-PL LNK 1SG.POSS-younger.sibling IPFV-SBJ:PCP-AUTO-say be.AFF:FACT COLL-brother PL IPFV-AUTO-say-PL be.AFF:FACT"}
+{"id": "japhug_dev_sent_312", "lang": "jya", "glosses": "INDEF.POSS-name SBJ:PCP-be.the.same IFR.IPFV-be.many SFP TOPO FILLER Tibetan PL LNK"}
+{"id": "japhug_dev_sent_313", "lang": "jya", "glosses": "AOR-OBJ:PCP-break EMPH IRR-PFV-2-eat[III]"}
+{"id": "japhug_dev_sent_314", "lang": "jya", "glosses": "LNK DEM 3SG.POSS-on AOR-SBJ:PCP-come[II] DEM IPFV-take[III] SENS-be"}
+{"id": "japhug_dev_sent_315", "lang": "jya", "glosses": "student PL GEN something SBJ:PCP-be.like DEM INF-APASS-learn PL SENS-be.assiduous SENS-be.assiduous DEM DEM:PL 3PL.POSS-parent PL 3PL.POSS-DAT GENR:S/O-tell SENS-be.needed"}
+{"id": "japhug_dev_sent_316", "lang": "jya", "glosses": "3SG.POSS-body UNEXP:DEG frog 3SG.POSS-body DEM AOR-CAUS-treat-1SG EMPH SENS-be"}
+{"id": "japhug_dev_sent_317", "lang": "jya", "glosses": "LNK 3SG.POSS-son DEM progressively NEG-be.big:FACT"}
+{"id": "japhug_dev_sent_318", "lang": "jya", "glosses": "LNK DEM 3SG.POSS-skin DEM IPFV-attach-PL LNK LNK INDEF.POSS-clothes 3SG.POSS-border LNK IPFV-release-PL INDEF.POSS-clothes ??? TRAL-IPFV-make.nest 3SG.POSS-head 3SG.POSS-border DEM:PL IPFV-release-PL IPFV-REFL-shake-PL be:FACT"}
+{"id": "japhug_dev_sent_319", "lang": "jya", "glosses": "INDEF.POSS-son DEM ERG DEM girl three DEM all IPFV-1$\\to$2-teach SENS-be"}
+{"id": "japhug_dev_sent_320", "lang": "jya", "glosses": "SFP 1SG.POSS-brother PL IRR-NEG-PFV-2-come-PL QU-be:FACT LNK IPFV-GENR:S/O-eat SENS-be"}
+{"id": "japhug_dev_sent_321", "lang": "jya", "glosses": "1SG IPFV-give.to.drink-1SG PL"}
+{"id": "japhug_dev_sent_322", "lang": "jya", "glosses": "INDEF.POSS-field be.good:FACT LNK what IPFV-plant EMPH be.good:FACT"}
+{"id": "japhug_dev_sent_323", "lang": "jya", "glosses": "letter NEG-PASS-write:FACT"}
+{"id": "japhug_dev_sent_324", "lang": "jya", "glosses": "iron watchtower SBJ:PCP-EMPH~be.high EMPH ??? LOC what 1SG.POSS-SBJ:PCP-hit INDEF PST.IPFV-exist SENS-be"}
+{"id": "japhug_dev_sent_325", "lang": "jya", "glosses": "INF-eat 3SG.POSS-extremity LNK be.poisonous:FACT IPFV-say-PL SENS-be"}
+{"id": "japhug_dev_sent_326", "lang": "jya", "glosses": "bird INF-speak 3SG.POSS-SBJ:PCP-be.able INDEF"}
+{"id": "japhug_dev_sent_327", "lang": "jya", "glosses": "2SG 1SG-IPFV-PURP:CONV-believe ADD 3PL 3PL.POSS-DAT IMP-ask[III] be.possible:FACT"}
+{"id": "japhug_dev_sent_328", "lang": "jya", "glosses": "SBJ:PCP-EMPH~like ERG IFR-VERT-go"}
+{"id": "japhug_dev_sent_329", "lang": "jya", "glosses": "IMP-kill-PL LNK one-pair ADD one-pair DEM FILLER ??? 3SG.POSS-on LNK top.of.trees 3SG.POSS-on DEM:LOC ???-PL LNK"}
+{"id": "japhug_dev_sent_330", "lang": "jya", "glosses": "FILLER 3SG.POSS-staff 3SG.POSS-on INF-write DEM ???-PL"}
+{"id": "japhug_dev_sent_331", "lang": "jya", "glosses": "LNK GENR INDEF.POSS-speech 3PL 1SG-OBJ:PCP-teach SENS-be.needed 3PL 3PL.POSS-speech GENR 1SG-OBJ:PCP-teach SENS-be.needed"}
+{"id": "japhug_dev_sent_332", "lang": "jya", "glosses": "2DU.POSS-commerce 3SG.POSS-SBJ:PCP-make DEM ERG apple IFR-give NEG-be.needed:FACT LNK DEM COMP IFR-INV-scold LNK IFR:UP-INV-CAUS-go"}
+{"id": "japhug_dev_sent_333", "lang": "jya", "glosses": "??? 3SG.POSS-time LNK LNK bird PL 3PL.POSS-OBJ:PCP-eat at.all SBJ:PCP-not.exist SENS-be LNK LNK 3SG.POSS-NMLZ:DEG-hungry IFR.IPFV-be.extremely EMPH SENS-be"}
+{"id": "japhug_dev_sent_334", "lang": "jya", "glosses": "IPFV-ACAUS:make.fall LNK apple PL IFR-spill LNK"}
+{"id": "japhug_dev_sent_335", "lang": "jya", "glosses": "DEM oak completely EMPH forest be:FACT LNK"}
+{"id": "japhug_dev_sent_336", "lang": "jya", "glosses": "3SG.POSS-meat 3SG.POSS-in AOR:EAST-go[II] LNK completely 3SG.POSS-in EMPH IPFV:EAST-go be.AFF:FACT"}
+{"id": "japhug_dev_sent_337", "lang": "jya", "glosses": "the.aforementioned TRAL-AOR:UP-bring-PST:TR-1SG DEM IFR.IPFV-be.good 1SG.POSS-work"}
+{"id": "japhug_dev_sent_338", "lang": "jya", "glosses": "snow SBJ:PCP-EMPH~be.small AOR:3\\flobv{}-release LNK NEG.SENS-be.serious still ??? SENS-can"}
+{"id": "japhug_dev_sent_339", "lang": "jya", "glosses": "winter LNK 3SG.POSS-leaf one-leaf even 3SG.POSS-head SBJ:PCP-ACAUS:attach not.exist:FACT"}
+{"id": "japhug_dev_sent_340", "lang": "jya", "glosses": "ANTHR 3SG.POSS-house DEM TOPO be.called:FACT LNK TOPO ANTHR IPFV-GENR-say"}
+{"id": "japhug_dev_sent_341", "lang": "jya", "glosses": "DEM.PROX 3SG.POSS-front SBJ:PCP-be.like DEM 3SG.POSS-place EMPH IRR-IPFV-AUTO-be.like ADD"}
+{"id": "japhug_dev_sent_342", "lang": "jya", "glosses": "SENS-DENOM:PROP-thorn be.extremely:FACT"}
+{"id": "japhug_dev_sent_343", "lang": "jya", "glosses": "OBJ:PCP-invite NEG-dare:FACT-1SG"}
+{"id": "japhug_dev_sent_344", "lang": "jya", "glosses": "1DU 3SG.POSS-between five-years IFR-INV-CAUS-do.a.long.time"}
+{"id": "japhug_dev_sent_345", "lang": "jya", "glosses": "DEM.PROX ??? ERG DEM.PROX SBJ:PCP-be.like FILLER forest bird ???-1PL"}
+{"id": "japhug_dev_sent_346", "lang": "jya", "glosses": "1SG INV-scold:FACT-1SG-PL NEG-be.needed:FACT 1SG 1SG.POSS-free.time be.possible:FACT"}
+{"id": "japhug_dev_sent_347", "lang": "jya", "glosses": "hundred 3SG.POSS-excess EMPH 3SG.POSS-household exist:FACT-1PL"}
+{"id": "japhug_dev_sent_348", "lang": "jya", "glosses": "1SG 1SG.POSS-mind LNK 3PL.POSS-horn EMPH exist:SENS be.AFF:FACT LNK"}
+{"id": "japhug_dev_sent_349", "lang": "jya", "glosses": "LNK INDEF.POSS-corner LNK LNK IPFV:EAST-INV-wrap ??? LNK ??? 3SG.POSS-behind-APPROX.LOC INDEF.POSS-corner DEM 3SG.POSS-DAT until IPFV:EAST-INV-wrap"}
+{"id": "japhug_dev_sent_350", "lang": "jya", "glosses": "cave LOC INDEF.POSS-mother INDEF 3SG.POSS-head SBJ:PCP-be.white INDEF ??? IFR.IPFV-stay LNK"}
+{"id": "japhug_dev_sent_351", "lang": "jya", "glosses": "upstream DEM.PROX:LOC GENR.POSS-spit INDEF TRAL-IPFV:DOWNSTREAM-REFL-throw-1SG DEM who GEN 1DU.POSS-on SENS-PASS-glue DEM 1SG.POSS-wife SENS-be-DU IFR-say LNK LNK INDEF ??? LNK 2SG.POSS-medicine 3SG.POSS-on ??? be.AFF:FACT LNK 3SG.POSS-root ERG OBL:PCP-wipe LNK 3SG 3SG.POSS-on SENS-PASS-glue"}
+{"id": "japhug_dev_sent_352", "lang": "jya", "glosses": "??? ERG EMPH ???-want-PL LNK UNEXP:DEG ??? four EMPH IFR-come-PL"}
+{"id": "japhug_dev_sent_353", "lang": "jya", "glosses": "GENR ERG 3SG.POSS-companion IPFV-AUTO-search other ERG 3PL.POSS-parent PL ERG 3SG.POSS-companion IPFV-search-PL"}
+{"id": "japhug_dev_sent_354", "lang": "jya", "glosses": "1SG PST.IPFV-be.correct"}
+{"id": "japhug_dev_sent_355", "lang": "jya", "glosses": "AOR-make.noise hundred ???-fathom IPFV-attach hundred eight-piece PL"}
+{"id": "japhug_dev_sent_356", "lang": "jya", "glosses": "girl SBJ:PCP-be.evil DEM ERG the.aforementioned DEM old.person DEM ??? IFR-make LNK"}
+{"id": "japhug_dev_sent_357", "lang": "jya", "glosses": "SENS-be.thick.and.strong GEN 3SG.POSS-hair DEM ERG AOR-SBJ:PCP-itch DEM 3SG.POSS-meat IRR-PFV-2-CAUS-happen.to.be.at PL LNK pimple ??? EMPH IPFV-take.out SENS-be"}
+{"id": "japhug_dev_sent_358", "lang": "jya", "glosses": "LNK INDEF.POSS-water IRR-PFV:DOWN-drink-PL"}
+{"id": "japhug_dev_sent_359", "lang": "jya", "glosses": "3SG.POSS-anger TOPO INTERJ ??? IRR-NEG-PFV-ACAUS:disappoint(2)"}
+{"id": "japhug_dev_sent_360", "lang": "jya", "glosses": "GENR.POSS-eye CISL-INF-open SBJ:PCP-PROP-can EMPH hurt:FACT"}
+{"id": "japhug_dev_sent_361", "lang": "jya", "glosses": "BARE.INF:go NEG-BARE.INF:go 3SG.POSS-not.exist LNK INF-work 2-can:FACT not.exist:FACT LNK be.the.same:FACT be.AFF:FACT"}
+{"id": "japhug_dev_sent_362", "lang": "jya", "glosses": "INDEF.POSS-necklace AOR-AUTO-break-1SG"}
+{"id": "japhug_dev_sent_363", "lang": "jya", "glosses": "wolf DEM ERG meat SENS-eat[III]"}
+{"id": "japhug_dev_sent_364", "lang": "jya", "glosses": "animal AOR-not.exist IRR-PFV-die LNK DEM dhole ERG AOR:3\\flobv{}-eat be:FACT LNK IPFV-say-PL be.AFF:FACT LNK"}
+{"id": "japhug_dev_sent_365", "lang": "jya", "glosses": "some be.black:FACT some be.yellowish:FACT"}
+{"id": "japhug_dev_sent_366", "lang": "jya", "glosses": "3SG.POSS-son two DEM IFR-die one-piece DEM INDEF.POSS-thread LNK"}
+{"id": "japhug_dev_sent_367", "lang": "jya", "glosses": "girl DEM ERG TOTAL~AOR-SBJ:PCP-hear LNK DEM ??? DEM IPFV-bring-1SG be:FACT 3SG.POSS-SBJ:PCP-say IFR.IPFV-exist LNK"}
+{"id": "japhug_dev_sent_368", "lang": "jya", "glosses": "GENR.POSS-hand left DEM ERG INF-patch 3SG.POSS-material DEM IPFV-INV-CAUS-press be:FACT"}
+{"id": "japhug_dev_sent_369", "lang": "jya", "glosses": "??? what TOTAL~AOR-2-make-PST:TR ??? EMPH DEM night until 3SG TRAL-IMP-do[III] PL"}
+{"id": "japhug_dev_sent_370", "lang": "jya", "glosses": "SENS-be.possible ERG AOR-want-PST:TR-1SG"}
+{"id": "japhug_dev_sent_371", "lang": "jya", "glosses": "AOR-not.exist most SBJ:PCP-be.small DEM IFR-give-PL LNK AOR-not.exist most SBJ:PCP-be.small DEM IFR-give-PL LNK LNK girl DEM 3SG-SBJ.PCP-ride"}
+{"id": "japhug_dev_sent_372", "lang": "jya", "glosses": "lie INF-make 1SG.POSS-want NEG-come:FACT"}
+{"id": "japhug_dev_sent_373", "lang": "jya", "glosses": "soon IRR-PFV-2-say LNK IRR-IPFV-be.good"}
+{"id": "japhug_dev_sent_374", "lang": "jya", "glosses": "2SG.POSS-together IPFV:UP-2→1-take.away-1SG PL"}
+{"id": "japhug_dev_sent_375", "lang": "jya", "glosses": "AOR-SBJ:PCP-die 3SG.POSS-meat DEM IPFV-eat[III] be:FACT LNK"}
+{"id": "japhug_dev_sent_376", "lang": "jya", "glosses": "DEM.PROX path DEM.PROX IPFV-CONV:IMM-throw EMPH IMP-go"}
+{"id": "japhug_dev_sent_377", "lang": "jya", "glosses": "LNK louse DEM LNK some ERG ??? 3SG.POSS-in IPFV:UP-AUTO-come.out be:FACT IPFV-say-PL be:FACT LNK NEG-GENR:know LNK 3SG IPFV:DOWNSTREAM-make[III] INDEF SENS-be.AFF LNK"}
+{"id": "japhug_dev_sent_378", "lang": "jya", "glosses": "2SG ??? exist:SENS AOR-say[II]-1SG 3SG.POSS-reason LOC ERG 1SG.POSS-father 1SG.POSS-work DU ERG lake 3SG.POSS-in LNK together IRR-NEG-PFV:DOWN-go LNK NEG-be.allowed:FACT"}
+{"id": "japhug_dev_sent_379", "lang": "jya", "glosses": "INDEF.POSS-child IPFV-treat IPFV-1→2-give"}
+{"id": "japhug_dev_sent_380", "lang": "jya", "glosses": "DEM ERG 3SG.POSS-apple ???-basket DEM AOR:3\\flobv{}-VERT-take.away"}
+{"id": "japhug_dev_sent_381", "lang": "jya", "glosses": "3SG.POSS-OBJ:PCP-watch DEM:PL SBJ:PCP-EMPH~be.like EMPH IFR-make IFR-can"}
+{"id": "japhug_dev_sent_382", "lang": "jya", "glosses": "INDEF.POSS-water TRAL-IPFV-throw-1SG"}
+{"id": "japhug_dev_sent_383", "lang": "jya", "glosses": "???-DEIDPH-heavy.object EMPH AOR:3\\flobv{}:DOWN-throw"}
+{"id": "japhug_dev_sent_384", "lang": "jya", "glosses": "trade INDEF AOR-learn-1SG something IFR.IPFV-be.able INDEF IRR-IPFV-exist SENS-be.needed"}
+{"id": "japhug_dev_sent_385", "lang": "jya", "glosses": "1SG.POSS-grandfather COMIT 1SG.POSS-younger.sibling DU IPFV:DOWNSTREAM-come-DU PL LNK 3DU-alone INF-stay NEG-can:FACT-DU LNK IPFV:DOWNSTREAM-come-DU PL"}
+{"id": "japhug_dev_sent_386", "lang": "jya", "glosses": "axe INDEF IFR-release LNK tree DEM 3SG.POSS-on IFR-hit ERG 3SG GEN 3SG.POSS-hand EMPH IPFV-hit"}
+{"id": "japhug_dev_sent_387", "lang": "jya", "glosses": "1SG ERG ??? SENS-be.good"}
+{"id": "japhug_dev_sent_388", "lang": "jya", "glosses": "AOR-OBJ:PCP-CAUS-write"}
+{"id": "japhug_dev_sent_389", "lang": "jya", "glosses": "INF-AUTO-burn also IPFV-burn TOP.ADVERS be:FACT LNK AOR-OBJ:PCP-CAUS-write DEM be.black:FACT EMPH LNK at.all ??? NEG-can:FACT"}
+{"id": "japhug_dev_sent_390", "lang": "jya", "glosses": "INF-thresh IPFV-INV-DENOM-manner PL"}
+{"id": "japhug_dev_sent_391", "lang": "jya", "glosses": "1SG 1SG.POSS-younger.sibling DEM:PL all 1SG ERG IPFV-do.the.whole.night-1SG"}
+{"id": "japhug_dev_sent_392", "lang": "jya", "glosses": "IPFV-die before AOR-ACAUS:separate-DU"}
+{"id": "japhug_dev_sent_393", "lang": "jya", "glosses": "??? 3SG.POSS-material INDEF IPFV-weave-1SG"}
+{"id": "japhug_dev_sent_394", "lang": "jya", "glosses": "AOR-pass(time) about three-night about IFR-pass LNK LNK can:FACT 3SG.POSS-smell SENS-CAUS-smell SENS-be"}
+{"id": "japhug_dev_sent_395", "lang": "jya", "glosses": "AOR-be.ripe LNK LNK SBJ:PCP-be.white SENS-be"}
+{"id": "japhug_dev_sent_396", "lang": "jya", "glosses": "LNK eared.pheasant DEM one-night LNK four five about IPFV-kill-PL one-piece people one-piece ERG"}
+{"id": "japhug_dev_sent_397", "lang": "jya", "glosses": "LNK nomad LNK hybrid.yak DEM CISL-IPFV:DOWNSTREAM-CAUS-buy-PL completely PST.IPFV-be.needed"}
+{"id": "japhug_dev_sent_398", "lang": "jya", "glosses": "3SG.POSS-hat TRAL-AOR-AUTO-say[II]-1SG AOR-go[II]"}
+{"id": "japhug_dev_sent_399", "lang": "jya", "glosses": "??? INF-say DEM:LOC LOC FILLER"}
+{"id": "japhug_dev_sent_400", "lang": "jya", "glosses": "2SG TOP demon PL GEN ??? 3PL.POSS-king 2-be:FACT"}
+{"id": "japhug_dev_sent_401", "lang": "jya", "glosses": "IFR-CAUS-attach LNK who ERG AOR:3\\flobv{}-see DEM LNK LNK DEM GEN 3SG:GEN not.be:FACT ADD 3SG.POSS-house GEN not.be:FACT ADD ??? SBJ:PCP-be.like PL GEN 3PL.POSS-son not.be:FACT ADD AOR-not.exist exist:FACT IPFV-say-PL SENS-be LNK DEM ??? SBJ:PCP-be.like 1SG.POSS-strength PL AOR-INV-be.pregnant.from NEG-INF:STAT-be.well IRR-IPFV-exist LNK SFP 3SG.POSS-offspring INDEF.POSS-son 1SG.POSS-instead LNK IFR-CAUS-attach AOR-see-PST:TR-1SG"}
+{"id": "japhug_dev_sent_402", "lang": "jya", "glosses": "cave 3SG.POSS-in DEM:LOC IFR:UPSTREAM-go SENS-be LNK"}
+{"id": "japhug_dev_sent_403", "lang": "jya", "glosses": "moon SBJ:PCP-be.sick be:FACT IPFV-say-PL be:FACT Tibetan PL ERG"}
+{"id": "japhug_dev_sent_404", "lang": "jya", "glosses": "DEM GEN 3SG.POSS-ear 3SG.POSS-in tick IFR:EAST-go SENS-be"}
+{"id": "japhug_dev_sent_405", "lang": "jya", "glosses": "3SG.POSS-voice be.beautiful:FACT LNK ??? ??? always IPFV-say be:FACT"}
+{"id": "japhug_dev_sent_406", "lang": "jya", "glosses": "???-tobacco.unit ERG pan IRR-PFV-2$\\to$1-hit.with.forelegs-1SG"}
+{"id": "japhug_dev_sent_407", "lang": "jya", "glosses": "Sinbad DEM LNK again INF:II-walk IFR-start"}
+{"id": "japhug_dev_sent_408", "lang": "jya", "glosses": "some ERG LNK radish PL ??? IPFV-release-PL LNK DEM:PL TRAL-IPFV-put.in-PL SENS-be"}
+{"id": "japhug_dev_sent_409", "lang": "jya", "glosses": "LNK 3SG.POSS-skin SBJ:PCP-be.like INDEF exist:SENS LNK DEM ERG ??? DEM IPFV:DOWNSTREAM-cover SBJ:PCP-be.like SENS-be"}
+{"id": "japhug_dev_sent_410", "lang": "jya", "glosses": "GENR.POSS-FZ GEN 3SG.POSS-offspring DEM:PL ERG GENR GENR.POSS-DAT 1SG.POSS-MB INDEF.POSS-son PST.IPFV-SBJ:PCP-be ADD 1SG.POSS-MB IPFV-say-PL girl PST.IPFV-SBJ:PCP-be ADD 1SG.POSS-MZ IPFV-say-PL SBJ:PCP-be.needed be:FACT"}
+{"id": "japhug_dev_sent_411", "lang": "jya", "glosses": "1SG 2SG.POSS-SBJ:PCP-help IPFV:DOWNSTREAM-come-1SG SFP"}
+{"id": "japhug_dev_sent_412", "lang": "jya", "glosses": "LNK INDEF.POSS-mother DEM ERG king PL NEG:SENS-stay-PL LNK bird DEM IFR-CAUS-kill"}
+{"id": "japhug_dev_sent_413", "lang": "jya", "glosses": "IPFV-<AUTO>play SBJ:PCP-be.like IPFV-INV-eat be.AFF:FACT LNK"}
+{"id": "japhug_dev_sent_414", "lang": "jya", "glosses": "at.all barley wheat DEM:PL really EMPH eat[III]:FACT"}
+{"id": "japhug_dev_sent_415", "lang": "jya", "glosses": "horse ERG girl DEM IPFV-swell EMPH IFR-throw.down LNK"}
+{"id": "japhug_dev_sent_416", "lang": "jya", "glosses": "DEM ball DEM immediately EMPH ??? IFR:INDEFINITE-start LNK IFR:DOWN-ACAUS:cause.to.fall ADD IFR:DOWN-ACAUS:cause.to.fall"}
+{"id": "japhug_dev_sent_417", "lang": "jya", "glosses": "3SG.POSS-leaf DEM one-year COMP one-year IPFV-be.many be:FACT LNK"}
+{"id": "japhug_dev_sent_418", "lang": "jya", "glosses": "3SG.POSS-stalk PL IPFV:EAST-SBJ:PCP-be.thin be:FACT LNK SBJ:PCP-EMPH~be.long EMPH IPFV:DOWNSTREAM-make[III] LNK"}
+{"id": "japhug_dev_sent_419", "lang": "jya", "glosses": "1SG.POSS-clothes AOR-2-CAUS-bring-DU DEM 1SG.POSS-shoe DEM really SENS-be.good"}
+{"id": "japhug_dev_sent_420", "lang": "jya", "glosses": "2SG PST.IPFV-AUTO-cry LNK 2SG.POSS-SBJ:PCP-APPL-be.afraid not.exist:FACT LNK NEG-1\\fl2-give:FACT"}
+{"id": "japhug_dev_sent_421", "lang": "jya", "glosses": "3SG.POSS-OBJ:PCP-eat INF-drink NEG-IPFV-ACAUS:break 3SG.POSS-meal IRR-IPFV-not.exist prayer"}
+{"id": "japhug_dev_sent_422", "lang": "jya", "glosses": "LNK INF-go IFR.IPFV-not.exist"}
+{"id": "japhug_dev_sent_423", "lang": "jya", "glosses": "1PL TOPO PL ERG ??? IPFV-say-1PL be:FACT ??? PL COMIT ??? PL ERG ??? IPFV-say-PL be:FACT"}
+{"id": "japhug_dev_sent_424", "lang": "jya", "glosses": "1PL ??? DEM TOPO AOR:WEST-SBJ:PCP-come[III] IFR.IPFV-be 1SG IPFV:UP-understand-1SG 3SG.POSS-after LNK TOPO IPFV-go-1SG LNK TOPO DEM ??? completely SENS-be LNK LNK 1SG.POSS-MB 1SG.POSS-MZ always IPFV-GENR-say SENS-be.needed LNK 3PL.POSS-seniority SENS-be.high INDEF.POSS-child SBJ:PCP-EMPH~be.small PL ERG DEM 3SG.POSS-DAT 1SG.POSS-ZCh 1SG.POSS-ZCh IPFV-say-PL 1SG.POSS-MB 1SG.POSS-MZ INF-say SENS-be.needed LNK IPFV-say-1SG SENS-be.needed SENS-be.AFF LNK DEM 1SG ???"}
+{"id": "japhug_dev_sent_425", "lang": "jya", "glosses": "please EMPH 1SG 1SG.POSS-younger.sibling INDEF PROB-IPFV-see[III]-1SG QU-be.possible:FACT"}
+{"id": "japhug_dev_sent_426", "lang": "jya", "glosses": "old.man DEM AOR-come.out LNK LNK IFR-realize LNK IFR-VERT-take.away be.AFF:FACT LNK 3SG.POSS-method not.exist:SENS"}
+{"id": "japhug_dev_sent_427", "lang": "jya", "glosses": "LNK lake DEM IFR-not.exist LNK"}
+{"id": "japhug_dev_sent_428", "lang": "jya", "glosses": "3SG.POSS-husband 3SG.POSS-DAT IFR-give LNK"}
+{"id": "japhug_dev_sent_429", "lang": "jya", "glosses": "3SG.POSS-body what SBJ:PCP-be.like DEM where 3SG.POSS-OBL:PCP-stay DEM GEN ???-bowl SBJ:PCP-be.like SENS-be.AFF LNK"}
+{"id": "japhug_dev_sent_430", "lang": "jya", "glosses": "where SENS-stay"}
+{"id": "japhug_dev_sent_431", "lang": "jya", "glosses": "the.aforementioned INDEF three DEM IFR-come-PL ERG"}
+{"id": "japhug_dev_sent_432", "lang": "jya", "glosses": "3SG.POSS-mind APPR-<AUTO>go[II] ADD IPFV-GENR:S/O-go APPR-<AUTO>go[II] ADD IPFV-GENR:S/O-go PST.IPFV-be.needed"}
+{"id": "japhug_dev_sent_433", "lang": "jya", "glosses": "hybrid.yak ERG 1SG.POSS-on ??? 1$\\to$2-release:FACT"}
+{"id": "japhug_dev_sent_434", "lang": "jya", "glosses": "people 3SG.POSS-DAT ??? be.AFF:FACT SFP"}
+{"id": "japhug_dev_sent_435", "lang": "jya", "glosses": "1SG.POSS-mother 1SG.POSS-father DU 1SG.POSS-dog AOR:EAST-go[II]-DU"}
+{"id": "japhug_dev_sent_436", "lang": "jya", "glosses": "AOR-DENOM-frost AOR:3\\flobv{}:DOWN-put SBJ:PCP-be.many EMPH IPFV-do.the.whole.night-1SG"}
+{"id": "japhug_dev_sent_437", "lang": "jya", "glosses": "LNK DEM SBJ:PCP-EMPH~be.small EMPH ???-INV-give:FACT LNK LNK ??? EMPH IPFV-REFL-do.like LNK ??? LNK IPFV-eat[III] SENS-be"}
+{"id": "japhug_dev_sent_438", "lang": "jya", "glosses": "???-CAUS-put-DU"}
+{"id": "japhug_dev_sent_439", "lang": "jya", "glosses": "???-be.happy:FACT-PL"}
+{"id": "japhug_dev_sent_440", "lang": "jya", "glosses": "tea IPFV:UPSTREAM-INV-put.in LNK bowl 3SG.POSS-border so.much IPFV:UP-reach NEG-be.needed:FACT LNK INF-take LNK burning"}
+{"id": "japhug_dev_sent_441", "lang": "jya", "glosses": "INDEF.POSS-mother DEM GEN 3SG.POSS-son DEM 3SG.POSS-after ??? LNK"}
+{"id": "japhug_dev_sent_442", "lang": "jya", "glosses": "1SG.POSS-elder.sibling DU ERG DEM:PL ???-CAUS-put-DU reason be.AFF:FACT LNK"}
+{"id": "japhug_dev_sent_443", "lang": "jya", "glosses": "1SG NEG:SENS-can-1SG DEM COMP COND~NEG-AOR-die-1SG SENS-be.better"}
+{"id": "japhug_dev_sent_444", "lang": "jya", "glosses": "what AOR-be.the.time LNK DEM 3SG ??? DEM IPFV:WEST-INV-pass.through LNK IPFV-INV-AUTO-drink ???-drink LNK LNK again IFR:UPSTREAM-take.out LNK ??? IPFV:WEST-INV-pass.through"}
+{"id": "japhug_dev_sent_445", "lang": "jya", "glosses": "IFR-ESTIM-be.good be.AFF:FACT LNK 1SG INF-APPL-like"}
+{"id": "japhug_dev_sent_446", "lang": "jya", "glosses": "AOR:3\\flobv{}-say[II]"}
+{"id": "japhug_dev_sent_447", "lang": "jya", "glosses": "??? GEN 3SG.POSS-thing PST.IPFV-SBJ:PCP-exist DEM:PL IRR-PFV-2-REFL-CAUS-see LNK"}
+{"id": "japhug_dev_sent_448", "lang": "jya", "glosses": "??? so.much 3SG.POSS-NMLZ:DEG-be.hard LNK SBJ:PCP-be.soft LNK TOPO ??? DEM:PL SENS-be.easy"}
+{"id": "japhug_dev_sent_449", "lang": "jya", "glosses": "IRR-PFV-2-bring LNK 1SG COMIT girl DEM ERG DEM street GEN 3SG.POSS-outside DEM:LOC PRS-1$\\to$2-wait"}
+{"id": "japhug_dev_sent_450", "lang": "jya", "glosses": "IFR-shout DEM here 1PL COMIT be.the.same:FACT about SENS-be.cold IPFV-2-say"}
+{"id": "japhug_dev_sent_451", "lang": "jya", "glosses": "DEM LNK LNK SIMULT-NMLZ:ACTION-sew NEG-INF:STAT-be.well IPFV-GENR-say be:FACT"}
+{"id": "japhug_dev_sent_452", "lang": "jya", "glosses": "3SG.POSS-in IPFV:DOWN-GENR:S/O-go LNK GENR.POSS-head INDEF 1SG.POSS-strength IMP-AUTO-wash IRR-IPFV-be LNK really EMPH NEG-PROP-be.happy:FACT SFP ADD"}
+{"id": "japhug_dev_sent_453", "lang": "jya", "glosses": "chieftain 3SG.POSS-son DEM COMP 3SG.POSS-NMLZ:DEG-be.heavy"}
+{"id": "japhug_dev_sent_454", "lang": "jya", "glosses": "3SG.POSS-leaf 3SG.POSS-shape DEM ??? SBJ:PCP-be.like be.the.same:FACT LNK"}
+{"id": "japhug_dev_sent_455", "lang": "jya", "glosses": "1PL SBJ:PCP-be.first still 3SG.POSS-age ??? DEM INDEF IPFV-INV-pluck"}
+{"id": "japhug_dev_sent_456", "lang": "jya", "glosses": "noble PL GEN 3PL.POSS-cow SBJ:PCP-be.many IFR.IPFV-exist"}
+{"id": "japhug_dev_sent_457", "lang": "jya", "glosses": "fowl COMIT dog DU again IFR-INV-scold AOR-OBJ:PCP-skin ERG IFR:EAST-VERT-come-DU LNK"}
+{"id": "japhug_dev_sent_458", "lang": "jya", "glosses": "IRR-IPFV-be LNK ANTHR two DEM not.be:FACT ADD three SBJ:PCP-be.like SBJ:PCP-be.the.same together PST.IPFV-stay-PL LNK ANTHR DU ANTHR PL DEM:PL IPFV-GENR-say be.possible:FACT"}
+{"id": "japhug_dev_sent_459", "lang": "jya", "glosses": "1SG.POSS-silver INF-exist AOR-experience-PST:TR-1SG"}
+{"id": "japhug_dev_sent_460", "lang": "jya", "glosses": "SBJ:PCP-herd IPFV:UPSTREAM-go-1SG SENS-be.good IRR-PFV-2-say PL SBJ:PCP-be.big DU 3DU.POSS-DAT say:FACT SENS-be"}
+{"id": "japhug_dev_sent_461", "lang": "jya", "glosses": "some ERG ??? IPFV-say-PL be:FACT some ERG IPFV-auto-put.in-1PL IPFV-say-PL be:FACT IPFV-auto-put.in-1PL IPFV-GENR-say also exist:FACT ??? IPFV-GENR-say also exist:FACT LNK"}
+{"id": "japhug_dev_sent_462", "lang": "jya", "glosses": "animal PL INF-eat really like:FACT-PL"}
+{"id": "japhug_dev_sent_463", "lang": "jya", "glosses": "LNK girl PL ERG 3PL.POSS-knee 3SG.POSS-one.of.a.pair AOR:UPSTREAM-INV-release-1SG-PL INDEF.POSS-son PL ERG 3PL.POSS-knee two AOR:UPSTREAM-INV-release-1SG-PL LNK"}
+{"id": "japhug_dev_sent_464", "lang": "jya", "glosses": "INTERJ:SURPRISE DEM 2SG.POSS-NMLZ:DEG-be.ridiculous how.strange ??? DEM"}
+{"id": "japhug_dev_sent_465", "lang": "jya", "glosses": "IFR.IPFV-be.bright 3SG.POSS-along DEM IPFV:DOWN-look LNK IFR-REFL-ride DEM tiger PST.IPFV-be.AFF SENS-be"}
+{"id": "japhug_dev_sent_466", "lang": "jya", "glosses": "COLL-brother 3SG.POSS-offspring DEM AOR-be LNK LNK INDEF IPFV-INV-make at.all NEG-SBJ:PCP-be.possible SENS-be"}
+{"id": "japhug_dev_sent_467", "lang": "jya", "glosses": "1SG.POSS-SBJ:PCP-catch.up not.exist:FACT"}
+{"id": "japhug_dev_sent_468", "lang": "jya", "glosses": "??? INF-say INDEF exist:FACT LNK SBJ:PCP-be.far IPFV:EAST-GENR:S/O-look LNK ??? a.little be.like:FACT"}
+{"id": "japhug_dev_sent_469", "lang": "jya", "glosses": "rock.slide AOR:DOWNSTREAM-come[II] DEM 3SG.POSS-following DEM:LOC LNK cow PST.IPFV-SBJ:PCP-grazing DEM together IFR:DOWNSTREAM-INV-bring one-piece LNK DEM IFR:DOWNSTREAM-INV-bring LNK the.aforementioned DEM FILLER INDEF.POSS-water ERG IFR:DOWNSTREAM-INV-bring LNK"}
+{"id": "japhug_dev_sent_470", "lang": "jya", "glosses": "DEM.PROX.EMPH heddle two DEM:DU ERG"}
+{"id": "japhug_dev_sent_471", "lang": "jya", "glosses": "girl DEM 3SG.POSS-heart INDEF.POSS-toil"}
+{"id": "japhug_dev_sent_472", "lang": "jya", "glosses": "LNK pumpkin GEN COMIT really EMPH be.the.same:FACT"}
+{"id": "japhug_dev_sent_473", "lang": "jya", "glosses": "??? 3SG.POSS-in AOR:DOWNSTREAM-come[II]-1SG LNK"}
+{"id": "japhug_dev_sent_474", "lang": "jya", "glosses": "LNK 3SG DEM IFR-VERT-flee LNK LNK otherwise 3SG.POSS-BARE.INF:eat IFR.IPFV-be"}
+{"id": "japhug_dev_sent_475", "lang": "jya", "glosses": "LNK DEM.PROX ??? DEM.PROX AOR-AUTO-break-PST:TR-1SG LNK 1SG AOR:DOWNSTREAM-INV-put.in-1SG be:FACT LNK 1SG.POSS-after IMP:UPSTREAM-come SFP LNK ??? 3SG.POSS-trace EMPH IMP:UPSTREAM-come SFP LNK"}
+{"id": "japhug_dev_sent_476", "lang": "jya", "glosses": "1SG EMPH TRAL-IPFV:UP-look-1SG SENS-be.better"}
+{"id": "japhug_dev_sent_477", "lang": "jya", "glosses": "now TOPO two-household exist:FACT-PL"}
+{"id": "japhug_dev_sent_478", "lang": "jya", "glosses": "IFR:UPSTREAM-go LNK upstream ??? 3SG.POSS-place AOR-arrive ADD again ???"}
+{"id": "japhug_dev_sent_479", "lang": "jya", "glosses": "LNK DEM:PL 3SG.POSS-SBJ:PCP-take.out PL SBJ:PCP-exist not.exist:FACT LNK"}
+{"id": "japhug_dev_sent_480", "lang": "jya", "glosses": "1SG.POSS-grandfather food IPFV-GENR:S/O-ROG-give INDEF.POSS-water IFR-INV-give.to.eat.and.drink IFR.IPFV-exist"}
+{"id": "japhug_dev_sent_481", "lang": "jya", "glosses": "2SG what QU-SENS-2$\\to$1-APPL-believe-1SG EMPH be:FACT"}
+{"id": "japhug_dev_sent_482", "lang": "jya", "glosses": "even.more what TRAL-tell:FACT-1DU SFP"}
+{"id": "japhug_dev_sent_483", "lang": "jya", "glosses": "DEM 3SG.POSS-SBJ:PCP-search 3SG.POSS-AOR-SBJ:PCP-see DEM GEN SENS-be.fair LNK DEM FILLER ??? DEM GEN 3SG.POSS-justice"}
+{"id": "japhug_dev_sent_484", "lang": "jya", "glosses": "??? DEM:LOC 1PL.POSS-OBL:PCP-put not.exist:FACT QU-be:FACT"}
+{"id": "japhug_dev_sent_485", "lang": "jya", "glosses": "cloud SBJ:PCP-be.black DEM IFR:UP-turn.around IFR-can SENS-be"}
+{"id": "japhug_dev_sent_486", "lang": "jya", "glosses": "cat DEM night LNK IFR.IPFV-AUTO-work day LNK INF-AUTO-lie.down SENS-be"}
+{"id": "japhug_dev_sent_487", "lang": "jya", "glosses": "LNK what 3SG.POSS-material PST.IPFV-be NEG-GENR:know LNK LNK DEM SBJ:PCP-be.like IFR.IPFV-exist"}
+{"id": "japhug_dev_sent_488", "lang": "jya", "glosses": "IFR.IPFV-be.heavy LNK IFR.IPFV-be.heavy"}
+{"id": "japhug_dev_sent_489", "lang": "jya", "glosses": "LNK 3SG.POSS-tail DEM ERG IPFV-be.black"}
+{"id": "japhug_dev_sent_490", "lang": "jya", "glosses": "in.former.times LNK TOPO watchtower seven IFR.IPFV-exist"}
+{"id": "japhug_dev_sent_491", "lang": "jya", "glosses": "can:FACT also IFR:EAST-drink LNK IFR-INV-CAUS-become.drunk be.AFF:FACT LNK"}
+{"id": "japhug_dev_sent_492", "lang": "jya", "glosses": "IFR.IPFV-exist DEM GEN 3SG.POSS-center LNK have.a.hole:FACT DEM:LOC LNK INF-grind 3SG.POSS-material DEM:PL IPFV:DOWN-INV-release"}
+{"id": "japhug_dev_sent_493", "lang": "jya", "glosses": "IPFV-IMM:CONV-come.out"}
+{"id": "japhug_dev_sent_494", "lang": "jya", "glosses": "???-year down.from DEM GENR.POSS-tooth NEG-be.born:FACT be.possible:FACT"}
+{"id": "japhug_dev_sent_495", "lang": "jya", "glosses": "west west LNK lake INDEF IFR-PEG-meet-PEG lake IPFV-be.black INDEF IFR-PEG-meet-PEG LNK lake IPFV-be.black INDEF IRR-PFV-2-CAUS-happen.to.be.at LNK LNK"}
+{"id": "japhug_dev_sent_496", "lang": "jya", "glosses": "??? AOR-AUTO-give-PST:TR-1SG"}
+{"id": "japhug_dev_sent_497", "lang": "jya", "glosses": "LNK even.more what PST.IPFV-be"}
+{"id": "japhug_dev_sent_498", "lang": "jya", "glosses": "DEM bug SBJ:PCP-be.black IPFV-say-1SG DEM DEM SBJ:PCP-be.like IPFV-make[III] SENS-be"}
+{"id": "japhug_dev_sent_499", "lang": "jya", "glosses": "China IFR:DOWN-go LNK"}
+{"id": "japhug_dev_sent_500", "lang": "jya", "glosses": "SENS-be.a.shame 3DU.POSS-DAT AOR-say[II]-1SG LNK NEG-AOR:3\\flobv{}-say[II]-DU PROB-be:FACT LNK"}
+{"id": "japhug_dev_sent_501", "lang": "jya", "glosses": "who ERG SBJ:PCP-steal SBJ:PCP-be INF-take.out AOR-SBJ:PCP-can DEM 1SG.POSS-instead king IPFV-1$\\to$2-CAUS-take-PL be:FACT"}
+{"id": "japhug_dev_sent_502", "lang": "jya", "glosses": "3SG.POSS-normal IPFV-stay LNK 3SG.POSS-body DEM ???-DIM AOR-OBJ:PCP-turn.upside.down EMPH be.like:FACT"}
+{"id": "japhug_dev_sent_503", "lang": "jya", "glosses": "2SG NEG-IFR-REFL-APPL-believe EMPH IRR-IPFV-INV-APPL-like-1SG ADD"}
+{"id": "japhug_dev_sent_504", "lang": "jya", "glosses": "TOPO COMIT TOPO PL ERG pl.p-person.from IPFV-AUTO-say-PL LNK TOPO PL pl.p-person.from IPFV-INV-give.name-1PL be:FACT"}
+{"id": "japhug_dev_sent_505", "lang": "jya", "glosses": "up.there INDEF.POSS-meat DEM:LOC"}
+{"id": "japhug_dev_sent_506", "lang": "jya", "glosses": "1SG.POSS-younger.sibling DEM.PROX SBJ:PCP-be.like ice SBJ:PCP-be.big DEM:LOC INF-go what IRR-IPFV-be.like-DU"}
+{"id": "japhug_dev_sent_507", "lang": "jya", "glosses": "heddle ERG INDEF.POSS-thread PL LNK DEM ERG 3SG.POSS-servants LNK"}
+{"id": "japhug_dev_sent_508", "lang": "jya", "glosses": "1SG.POSS-elder.sibling COND~PST.IPFV-not.be LNK 3PL.POSS-2-be.happy DEM ??? ADD IRR-IPFV-AUTO-be.like"}
+{"id": "japhug_dev_sent_509", "lang": "jya", "glosses": "??? TRAL-IPFV-throw-1SG be.AFF:FACT"}
+{"id": "japhug_dev_sent_510", "lang": "jya", "glosses": "DEM.PROX needle DEM.PROX 3SG.POSS-normal needle DEM not.be:FACT FILLER like.that needle DEM not.be:FACT LNK DEM UNEXP:DEG what AOR-2-want-PST:TR IFR-CAUS-sew be.possible:FACT"}
+{"id": "japhug_dev_sent_511", "lang": "jya", "glosses": "SENS-be.green DEM:PL IPFV-GENR:S/O-CAUS-have.diarrhea INDEF IPFV-make[III] be.usually.the.case:FACT LNK"}
+{"id": "japhug_dev_sent_512", "lang": "jya", "glosses": "cat ??? INDEF.POSS-child PL ERG EMPH mouse IFR-eat-PL"}
+{"id": "japhug_dev_sent_513", "lang": "jya", "glosses": "DEM SBJ:PCP-APASS-eat GEN animal DEM LNK beast IPFV-GENR-say be:FACT"}
+{"id": "japhug_dev_sent_514", "lang": "jya", "glosses": "2PL CISL-IMP-exchange-PL"}
+{"id": "japhug_dev_sent_515", "lang": "jya", "glosses": "3DU.POSS-son SENS-be.pitiful"}
+{"id": "japhug_dev_sent_516", "lang": "jya", "glosses": "ANTHR AOR-reach-1PL LNK"}
+{"id": "japhug_dev_sent_517", "lang": "jya", "glosses": "SBJ:PCP-DISTR:walk 3SG.POSS-place DEM:PL UNEXP:DEG ??? TRAL-INF-throw EMPH be.like:FACT"}
+{"id": "japhug_dev_sent_518", "lang": "jya", "glosses": "INF:II-be.flat IPFV-1$\\to$2-gather LNK 3SG:GEN COND~SENS-not.be ERG table king GEN IPFV:EAST-gather"}
+{"id": "japhug_dev_sent_519", "lang": "jya", "glosses": "lady.seating.place DEM LNK downstream IPFV-say-PL upstream.from DEM LNK upstream IPFV-say-PL men.seating.place DEM LNK DEM.PROX:LOC side PST.IPFV-AUTO-be DEM.PROX:LOC side PST.IPFV-AUTO-be east IPFV-say-PL LNK 2SG east INF-VERT-go DEM:PL IPFV-say-PL"}
+{"id": "japhug_dev_sent_520", "lang": "jya", "glosses": "2SG SBJ:PCP-be.like 1SG.POSS-subject DEM GENR:S/O-see:FACT NEG-AOR-experience-PST:TR-1SG"}
+{"id": "japhug_dev_sent_521", "lang": "jya", "glosses": "2SG.POSS-elder.sibling DU AOR-2-save-PST:TR be:FACT"}
+{"id": "japhug_dev_sent_522", "lang": "jya", "glosses": "1SG DEM who 2-be:FACT ERG AOR-want-PST:TR-1SG LNK AOR-be.the.time LNK FILLER 1SG.POSS-ZCh COND~2-be:FACT"}
+{"id": "japhug_dev_sent_523", "lang": "jya", "glosses": "1SG-as.wish SBJ:PCP-AUX SENS-be.possible be.AFF:FACT"}
+{"id": "japhug_dev_sent_524", "lang": "jya", "glosses": "LNK LNK DEM fowl DEM FILLER IFR.IPFV-AUTO-sleep LNK 3SG.POSS-eye INDEF.POSS-grandmother SENS-be LNK 3SG.POSS-eye 3SG.POSS-skin DEM FILLER ??? LNK ??? DEM IPFV:DOWNSTREAM-cover SBJ:PCP-be.like SENS-be LNK"}
+{"id": "japhug_dev_sent_525", "lang": "jya", "glosses": "1SG ???-1SG EMPH LNK ??? IRR-PFV-meet-1SG LNK DEM INF-hurt AOR-experience-PST:TR-1SG"}
+{"id": "japhug_dev_sent_526", "lang": "jya", "glosses": "??? GEN 3SG.POSS-cover DEM IPFV-INV-glide LNK DEM IPFV-INV-open LNK DEM:LOC LNK LNK again immediately LNK again 3SG.POSS-clothes PL SBJ:PCP-EMPH~be.beautiful INDEF IPFV-INV-DENOM-EMPH~section PL SBJ:PCP-be.well INDEF girl INDEF the.aforementioned ??? GEN 3SG.POSS-in DEM:LOC IFR:UP-AUTO-come.out"}
+{"id": "japhug_dev_sent_527", "lang": "jya", "glosses": "LNK spider not.exist:FACT small.spider not.exist:FACT 3SG.POSS-young AOR-exist LNK DEM.PROX the.aforementioned 3SG.POSS-on DEM:LOC ??? EMPH IPFV-remove-PL LNK"}
+{"id": "japhug_dev_sent_528", "lang": "jya", "glosses": "bed 3SG.POSS-on DEM:LOC IFR:DOWNSTREAM-ACAUS:turn.over ADD IFR:DOWNSTREAM-ACAUS:turn.over LNK"}
+{"id": "japhug_dev_sent_529", "lang": "jya", "glosses": "DEM SBJ:PCP-be.like always INDEF.POSS-time IPFV:WEST-go be:FACT IPFV-break[III]-1SG LNK again INDEF ??? IPFV-go-1SG LNK LNK DEM SBJ:PCP-be.like always every.day 1SG.POSS-free.time IPFV:DOWNSTREAM-go be:FACT"}
+{"id": "japhug_dev_sent_530", "lang": "jya", "glosses": "2SG INDEF.POSS-time how.many about AOR-pass LNK CISL-AOR-2-eat-PST:TR"}
+{"id": "japhug_dev_sent_531", "lang": "jya", "glosses": "what IMP-be.high ??? up.from IPFV-be.high NEG:SENS-can"}
+{"id": "japhug_dev_sent_532", "lang": "jya", "glosses": "DEM.PROX horse DEM.PROX 2SG.POSS-hand ??? be:FACT"}
+{"id": "japhug_dev_sent_533", "lang": "jya", "glosses": "LNK pig.iron ERG NEG-SENS-PROG-release IPFV-read also exist:FACT LNK"}
+{"id": "japhug_dev_sent_534", "lang": "jya", "glosses": "NEG-INF-think ADD NEG-INF-think LNK"}
+{"id": "japhug_dev_sent_535", "lang": "jya", "glosses": "DEM west ??? DEM 3SG.POSS-colour really EMPH PST.IPFV-OBJ:PCP-PROG-take INTERJ DEM SBJ:PCP-be.like SENS-be"}
+{"id": "japhug_dev_sent_536", "lang": "jya", "glosses": "3SG.POSS-son four PST.IPFV-exist LNK 3SG SBJ:PCP-be.like 3SG.POSS-NMLZ:DEG-be.intelligent one-piece even PST.IPFV-not.exist SENS-be"}
+{"id": "japhug_dev_sent_537", "lang": "jya", "glosses": "1SG lama TRAL-IPFV-do.everywhere-1SG"}
+{"id": "japhug_dev_sent_538", "lang": "jya", "glosses": "hour ??? ??? about AOR-pass LNK IPFV-CAUS-be.cooked be.AFF:FACT"}
+{"id": "japhug_dev_sent_539", "lang": "jya", "glosses": "LNK girl DEM ERG LNK 3SG.POSS-father DEM ERG ??? LNK DEM before 3SG.POSS-day something AOR-SBJ:PCP-be.like DEM:PL 3SG.POSS-father 3SG.POSS-story IFR:DOWN-make"}
+{"id": "japhug_dev_sent_540", "lang": "jya", "glosses": "exam AOR-can"}
+{"id": "japhug_dev_sent_541", "lang": "jya", "glosses": "3SG.POSS-root ???"}
+{"id": "japhug_dev_sent_542", "lang": "jya", "glosses": "2PL GEN INF-shoot COMIT SBJ:PCP-be.like DEM 3SG.POSS-proper.measure DEM 1DU GEN ??? one-long.object PST.IPFV-exist LNK DEM LNK be.AFF:FACT SFP"}
+{"id": "japhug_dev_sent_543", "lang": "jya", "glosses": "INDEF.POSS-pillow exist:FACT"}
+{"id": "japhug_dev_sent_544", "lang": "jya", "glosses": "INDEF.POSS-saddle SENS-DENOM-EMPH~arm DEM IPFV:EAST-put-PL"}
+{"id": "japhug_dev_sent_545", "lang": "jya", "glosses": "DEM tree DEM IPFV-be.thick IFR.IPFV-be.extremely EMPH LNK"}
+{"id": "japhug_dev_sent_546", "lang": "jya", "glosses": "silver ERG hoe AOR-OBJ:PCP-CAUS-make DEM:PL ???-PL"}
+{"id": "japhug_dev_sent_547", "lang": "jya", "glosses": "3SG COMIT SBJ:PCP-be.the.same grass grass LNK NEG-SBJ:PCP-eat DEM:PL COMIT be.in.good.term:FACT-PL LNK"}
+{"id": "japhug_dev_sent_548", "lang": "jya", "glosses": "DEM AOR-be LNK LNK tree 3SG.POSS-addition fire NEG-be.big:FACT LNK SENS-be.efficient"}
+{"id": "japhug_dev_sent_549", "lang": "jya", "glosses": "LNK everywhere EMPH ??? always AOR-OBJ:PCP-CAUS-make LNK FILLER IPFV-AUTO-ACAUS:cause.to.fall always LNK last.year LNK LNK exam AOR-can"}
+{"id": "japhug_dev_sent_550", "lang": "jya", "glosses": "DEM LNK 1SG at.all INF-APPL-like NEG:SENS-be.possible EMPH SENS-like-1SG"}
+{"id": "japhug_dev_sent_551", "lang": "jya", "glosses": "snake ERG PROB-INV-bite:FACT-1SG SFP ADD"}
+{"id": "japhug_dev_sent_552", "lang": "jya", "glosses": "1SG DEM.PROX:LOC LNK book IRR-PFV-2$\\to$1-look-1SG be.AFF:FACT LNK at.all AOR-see-PST:TR-1SG at.all not.exist:FACT"}
+{"id": "japhug_dev_sent_553", "lang": "jya", "glosses": "DEM:PL ERG AOR-OBJ:PCP-skin IPFV-protect-PL IFR-hear"}
+{"id": "japhug_dev_sent_554", "lang": "jya", "glosses": "2SG.POSS-clothes SENS-be.enough QU NEG:SENS-be.enough ERG IMP-listen"}
+{"id": "japhug_dev_sent_555", "lang": "jya", "glosses": "gold GEN FILLER bowl INDEF IFR-AUTO-take"}
+{"id": "japhug_dev_sent_556", "lang": "jya", "glosses": "ANTHR ERG ??? be:FACT"}
+{"id": "japhug_dev_sent_557", "lang": "jya", "glosses": "horse DEM ERG mountain each three-turn 1$\\to$2-release:FACT"}
+{"id": "japhug_dev_sent_558", "lang": "jya", "glosses": "1SG 1SG.POSS-belly 3SG.POSS-in ???-put.in"}
+{"id": "japhug_dev_sent_559", "lang": "jya", "glosses": "IPFV-INV-touch LNK SBJ:PCP-be.soft"}
+{"id": "japhug_dev_sent_560", "lang": "jya", "glosses": "some ERG LNK one-piece even 3SG.POSS-NEG-SBJ:PCP-see exist:FACT"}
+{"id": "japhug_dev_sent_561", "lang": "jya", "glosses": "LNK 3SG.POSS-grain DEM SBJ:PCP-be.like OBJ:PCP-sell DEM NEG-AOR-see-PST:TR-1SG"}
+{"id": "japhug_dev_sent_562", "lang": "jya", "glosses": "IRR-PFV-2-AUTO-stay-PL"}
+{"id": "japhug_dev_sent_563", "lang": "jya", "glosses": "2SG 2-not.be:FACT at.all NEG-be.usually.the.case:FACT LNK 2SG LNK 3SG.POSS-companion SBJ:PCP-stay not.exist:FACT"}
+{"id": "japhug_dev_sent_564", "lang": "jya", "glosses": "night LNK star DEM AOR-marry EMPH LNK GENR.POSS-hair IPFV:DOWNSTREAM-INV-pull LNK SBJ:PCP-be.long not.exist:SENS instead SENS-hurt LNK"}
+{"id": "japhug_dev_sent_565", "lang": "jya", "glosses": "LNK INDEF.POSS-sky SENS-be.hot IFR.IPFV-be.ridiculous EMPH LNK"}
+{"id": "japhug_dev_sent_566", "lang": "jya", "glosses": "the.aforementioned radish 3SG.POSS-seed EMPH be.like:FACT"}
+{"id": "japhug_dev_sent_567", "lang": "jya", "glosses": "LNK king ERG IFR-be.upset SENS-be"}
+{"id": "japhug_dev_sent_568", "lang": "jya", "glosses": "1DU:GEN IMP:UPSTREAM-come PASS-DENOM-LOAD:FACT PST.IPFV-exist LNK DEM IPFV-2$\\to$1-CAUS-make.up-1DU be.AFF:FACT SFP"}
+{"id": "japhug_dev_sent_569", "lang": "jya", "glosses": "DEM ??? EMPH IFR:DOWN-throw"}
+{"id": "japhug_dev_sent_570", "lang": "jya", "glosses": "demon DEM UNEXP:DEG ??? EMPH IFR.IPFV-be.AFF LNK 3SG DEM LNK progressively LNK SENS-can EMPH IFR.IPFV-be.AFF LNK"}
+{"id": "japhug_dev_sent_571", "lang": "jya", "glosses": "2SG.POSS-NMLZ:DEG-APASS:HUM-bully DEM NEG-be.needed:FACT"}
+{"id": "japhug_dev_sent_572", "lang": "jya", "glosses": "chimney TRAL-IPFV-make.nest LNK 3SG.POSS-on INDEF.POSS-water LNK NEG:SENS-come cat ERG LNK ???-INV-catch.up:FACT snake IPFV:UP-go LNK NEG:SENS-can LNK"}
+{"id": "japhug_dev_sent_573", "lang": "jya", "glosses": "COND~SENS-not.be ??? just IPFV-say-1SG LNK"}
+{"id": "japhug_dev_sent_574", "lang": "jya", "glosses": "DEM not.be:FACT ADD 1PL.POSS-house 3SG.POSS-name also SENS-be.the.same LNK house ??? IPFV:UPSTREAM-CAUS-DENOM-up-downstream SBJ:PCP-be.like DEM:PL LNK upstream.one ANTHR downstream ANTHR ??? ANTHR ??? ANTHR DEM:PL IPFV-GENR-say be.usually.the.case:FACT"}
+{"id": "japhug_dev_sent_575", "lang": "jya", "glosses": "DEM 2SG.POSS-head SENS-be.long DEM down go:FACT-1DU LNK horse 3SG.POSS-tail COMIT 3SG.POSS-equal.in.size who ERG AOR:EAST-go[II]-DU ERG"}
+{"id": "japhug_dev_sent_576", "lang": "jya", "glosses": "cow 3SG.POSS-skin AOR-OBJ:PCP-skin 3SG.POSS-in DEM:LOC IFR:EAST-go"}
+{"id": "japhug_dev_sent_577", "lang": "jya", "glosses": "LNK 3SG.POSS-next.year LNK DEM 3SG.POSS-specific.time LNK again IFR-come"}
+{"id": "japhug_dev_sent_578", "lang": "jya", "glosses": "1SG:GEN NEG-SBJ:PCP-be.good not.exist:FACT"}
+{"id": "japhug_dev_sent_579", "lang": "jya", "glosses": "gold bed 3SG.POSS-on AOR-GENR:S/O-<AUTO>sit QU silver bed 3SG.POSS-on AOR-GENR:S/O-<AUTO>sit QU iron bed 3SG.POSS-on AOR-GENR:S/O-<AUTO>sit QU tree bed 3SG.POSS-on AOR-GENR:S/O-<AUTO>sit"}
+{"id": "japhug_dev_sent_580", "lang": "jya", "glosses": "LNK pigeon DEM really EMPH be.white:FACT SBJ:PCP-emph~be.white EMPH be:FACT"}
+{"id": "japhug_dev_sent_581", "lang": "jya", "glosses": "??? DEM:LOC even.more LNK IPFV-redden exist:FACT LNK"}
+{"id": "japhug_dev_sent_582", "lang": "jya", "glosses": "INDEF.POSS-time AOR:UP-be.long LNK 3PL.POSS-field PL SBJ:PCP-EMPH~be.many SBJ:PCP-EMPH~be.wide IFR:UPSTREAM-turn.over-PL IPFV-INV-CAUS-be.wrong SBJ:PCP-EMPH~be.many IPFV-AUTO-pluck-PL"}
+{"id": "japhug_dev_sent_583", "lang": "jya", "glosses": "IPFV:UP-SBJ:PCP-come ???-CAUS-not.exist LNK"}
+{"id": "japhug_dev_sent_584", "lang": "jya", "glosses": "tea ???"}
+{"id": "japhug_dev_sent_585", "lang": "jya", "glosses": "1SG INF-CAUS-be.defeated SBJ:PCP-can not.exist:FACT"}
+{"id": "japhug_dev_sent_586", "lang": "jya", "glosses": "??? AOR-OBJ:PCP-make PL INF-thresh manner AOR-OBJ:PCP-CAUS-make PL"}
+{"id": "japhug_dev_sent_587", "lang": "jya", "glosses": "LNK IPFV:UPSTREAM-look LNK 3SG.POSS-in DEM:LOC 3SG AOR:DOWN-SBJ:PCP-appear SENS-be"}
+{"id": "japhug_dev_sent_588", "lang": "jya", "glosses": "house 3SG.POSS-in IFR:EAST-VERT-come-DU LNK"}
+{"id": "japhug_dev_sent_589", "lang": "jya", "glosses": "SENS-not.be-1SG ADD DEM:PL"}
+{"id": "japhug_dev_sent_590", "lang": "jya", "glosses": "???-leaf QU-SENS-INV-kill-1SG"}
+{"id": "japhug_dev_sent_591", "lang": "jya", "glosses": "DEM 1SG.POSS-want come:FACT be.AFF:FACT"}
+{"id": "japhug_dev_sent_592", "lang": "jya", "glosses": "PST.IPFV-ESTIM-be.good-PST:TR-1SG"}
+{"id": "japhug_dev_sent_593", "lang": "jya", "glosses": "???-word PST.IPFV-be.on.good.terms-1DU"}
+{"id": "japhug_dev_sent_594", "lang": "jya", "glosses": "NEG-AOR-see-PST:TR-1SG"}
+{"id": "japhug_dev_sent_595", "lang": "jya", "glosses": "3SG.POSS-wife lady DEM really EMPH girl SBJ:PCP-be.good INDEF IFR.IPFV-be"}
+{"id": "japhug_dev_sent_596", "lang": "jya", "glosses": "3SG AOR-AUTO-not.exist be.AFF:FACT"}
+{"id": "japhug_dev_sent_597", "lang": "jya", "glosses": "at.all TOTAL~AOR-SBJ:PCP-build.house IPFV-make[III]-1SG PL LNK 1SG.POSS-son 3SG.POSS-life AOR-2-save-PST:TR LNK"}
+{"id": "japhug_dev_sent_598", "lang": "jya", "glosses": "LNK cow LNK 3SG.POSS-young DEM one-piece ADD one-piece LNK not.exist:FACT one-year one-time LNK IPFV-bear.young NEG-can:FACT"}
+{"id": "japhug_dev_sent_599", "lang": "jya", "glosses": "window LNK bird DU IPFV-<AUTO>play-DU LNK DEM TRAL-IPFV:WEST-bring[III]-1SG be.AFF:FACT SFP"}
+{"id": "japhug_dev_sent_600", "lang": "jya", "glosses": "LNK DEM:LOC also 1DU SBJ:PCP-be.idle DEM AOR:EAST-put-1DU"}
+{"id": "japhug_dev_sent_601", "lang": "jya", "glosses": "mushroom 3SG.POSS-OBL:PCP-be.many EMPH SENS-be now"}
+{"id": "japhug_dev_sent_602", "lang": "jya", "glosses": "1SG.POSS-elder.sibling COMIT 1SG.POSS-younger.sibling DU AOR-see-PST:TR$^{+1}$-1SG$^{+2}$-DU$^{+3}$"}
+{"id": "japhug_dev_sent_603", "lang": "jya", "glosses": "??? DEM AOR-come.out 3SG.POSS-after a.little LNK LNK LNK earthworm IPFV-come.out be:FACT"}
+{"id": "japhug_dev_sent_604", "lang": "jya", "glosses": "INDEF.POSS-present AOR-give-PST:TR-1SG INDEF.POSS-child DEM 1SG.POSS-son be:FACT"}
+{"id": "japhug_dev_sent_605", "lang": "jya", "glosses": "1SG.POSS-foot DEM AOR-be.better SENS-think[III]-1SG LNK DEM:PL AOR-CAUS-treat-1SG be:FACT"}
+{"id": "japhug_dev_sent_606", "lang": "jya", "glosses": "3SG.POSS-mother 3SG.POSS-father DU ERG SENS-CAUS-be.regrettable-DU LNK"}
+{"id": "japhug_dev_sent_607", "lang": "jya", "glosses": "INDEF.POSS-butter completely EMPH IPFV-search-PL"}
+{"id": "japhug_dev_sent_608", "lang": "jya", "glosses": "1SG.POSS-father DEM what SBJ:PCP-be.like INDEF PST.IPFV-be ERG all ??? IMP-tell PL"}
+{"id": "japhug_dev_sent_609", "lang": "jya", "glosses": "DEM ??? all 3SG ??? LNK 3SG.POSS-root IFR-INV-CAUS-take.out"}
+{"id": "japhug_dev_sent_610", "lang": "jya", "glosses": "1SG:GEN reason be:FACT QU 2SG:GEN reason be:FACT 1SG IPFV:UP-understand-1SG"}
+{"id": "japhug_dev_sent_611", "lang": "jya", "glosses": "DEM.PROX SENS-have.diarrhea SENS-be.AFF LNK DEM be.like:FACT thing 3SG.POSS-in NEG-2-be.innocent(2)[III]:FACT LNK IPFV-ACAUS:break ERG"}
+{"id": "japhug_dev_sent_612", "lang": "jya", "glosses": "LNK DEM INDEF CAUS-hurt:FACT DEM hour one-piece about until IPFV-stay"}
+{"id": "japhug_dev_sent_613", "lang": "jya", "glosses": "house PL IFR-cover-DU"}
+{"id": "japhug_dev_sent_614", "lang": "jya", "glosses": "the.aforementioned ??? DEM can:FACT 1PL.POSS-OBJ:PCP-like LNK"}
+{"id": "japhug_dev_sent_615", "lang": "jya", "glosses": "??? DEM really EMPH SBJ:PCP-APASS-eat really EMPH IPFV-GENR:S/O-eat LNK AOR-SBJ:PCP-itch"}
+{"id": "japhug_dev_sent_616", "lang": "jya", "glosses": "LNK 3SG tree AOR-be.the.time only.then ADD DEM IFR.IPFV-be.good DEM IFR-understand LNK SBJ:PCP-be.after SENS-be"}
+{"id": "japhug_dev_sent_617", "lang": "jya", "glosses": "LNK the.aforementioned rice GEN 3SG.POSS-fruit IPFV-CAUS-attach DEM 3SG.POSS-shape SENS-be.like"}
+{"id": "japhug_dev_sent_618", "lang": "jya", "glosses": "3SG ERG quietly mantra DEM IFR-read"}
+{"id": "japhug_dev_sent_619", "lang": "jya", "glosses": "PROHIB-IMP-stain AOR-die LNK LNK other side LNK again 1SG.POSS-instead SENS-be"}
+{"id": "japhug_dev_sent_620", "lang": "jya", "glosses": "LNK people ??? ADD ??? DEM lineage IPFV-GENR-say be:FACT IRR-IPFV-be LNK TOPO PL GEN 3PL.POSS-offspring DEM INDEF.POSS-son PST.IPFV-AUTO-be girl PST.IPFV-AUTO-be people 3SG.POSS-house INDEF.POSS-son SBJ:PCP-marry DEM:PL GEN 3PL.POSS-offspring 3PL.POSS-offspring 3PL.POSS-offspring SBJ:PCP-be.like ??? DEM:PL LNK TOPO lineage IPFV-GENR-say SENS-be"}
+{"id": "japhug_dev_sent_621", "lang": "jya", "glosses": "INF-stay really EMPH IFR-ESTIM-be.unpleasant"}
+{"id": "japhug_dev_sent_622", "lang": "jya", "glosses": "place 3SG.POSS-in DEM:LOC silver one-basket SENS-PASS-be.put.in LNK"}
+{"id": "japhug_dev_sent_623", "lang": "jya", "glosses": "??? 3SG.POSS-material IPFV-AUTO-pluck-PL be.usually.the.case:FACT"}
+{"id": "japhug_dev_sent_624", "lang": "jya", "glosses": "1SG.POSS-hen 3SG.POSS-young 2SG.POSS-NMLZ:DEG-be.cute EMPH PST.IPFV-be LNK LNK ??? vacation LNK IPFV-AUTO-go-1SG PST.IPFV-be.needed LNK AOR-2$\\to$1-entrust.with-1SG"}
+{"id": "japhug_dev_sent_625", "lang": "jya", "glosses": "1SG.POSS-elder.sibling DEM ERG word GENR.POSS-SBJ:PCP-be.good SBJ:PCP-be.beautiful all TOTAL~be.able.to:FACT EMPH IFR-say LNK"}
+{"id": "japhug_dev_sent_626", "lang": "jya", "glosses": "GENR.POSS-mother PL ??? LNK DEM ??? NEG-PST.IPFV-be.good GENR ??? SENS-be.good"}
+{"id": "japhug_dev_sent_627", "lang": "jya", "glosses": "??? 3SG.POSS-in LNK ???"}
+{"id": "japhug_dev_sent_628", "lang": "jya", "glosses": "LNK one-year IPFV:UP-SBJ:PCP-come.out GEN grass DEM be:FACT LNK"}
+{"id": "japhug_dev_sent_629", "lang": "jya", "glosses": "INDEF.POSS-child ice 3SG.POSS-on ???"}
+{"id": "japhug_dev_sent_630", "lang": "jya", "glosses": "INF-eat"}
+{"id": "japhug_dev_sent_631", "lang": "jya", "glosses": "SENS-DENOM:PROP-thorn LNK DEM INF-touch.with.hand PL NEG-PROP-dare:FACT LNK"}
+{"id": "japhug_dev_sent_632", "lang": "jya", "glosses": "in.former.times 1SG.POSS-work 3SG.POSS-on LNK ???-protect LNK 1SG.POSS-strength ???-protect LNK one-pound IFR.IPFV-be"}
+{"id": "japhug_dev_sent_633", "lang": "jya", "glosses": "tree INF-chop really EMPH can:FACT-1SG"}
+{"id": "japhug_dev_sent_634", "lang": "jya", "glosses": "flute 3SG.POSS-release IFR:DOWNSTREAM-start"}
+{"id": "japhug_dev_sent_635", "lang": "jya", "glosses": "3DU.POSS-son INDEF IFR-exist"}
+{"id": "japhug_dev_sent_636", "lang": "jya", "glosses": "2SG 2SG.POSS-horse DEM what be:FACT"}
+{"id": "japhug_dev_sent_637", "lang": "jya", "glosses": "garlic 3SG.POSS-leaf so.much ???"}
+{"id": "japhug_dev_sent_638", "lang": "jya", "glosses": "DEM:LOC LNK NEG-INF-meet LNK ??? IFR-do-DU LNK"}
+{"id": "japhug_dev_sent_639", "lang": "jya", "glosses": "bread SBJ:PCP-be.grey LNK LNK again NEG-AOR-agree-1PL EMPH IPFV-INV-make"}
+{"id": "japhug_dev_sent_640", "lang": "jya", "glosses": "DEM:PL ERG what IMP-do.like-PL LNK 3SG.POSS-INDEF.POSS-water exist:SENS"}
+{"id": "japhug_dev_sent_641", "lang": "jya", "glosses": "??? AOR-not.exist"}
+{"id": "japhug_dev_sent_642", "lang": "jya", "glosses": "drought IFR:UP-come"}
+{"id": "japhug_dev_sent_643", "lang": "jya", "glosses": "DEM bottle 3SG.POSS-in DEM:LOC AOR:DOWNSTREAM-INV-put.in-1SG"}
+{"id": "japhug_dev_sent_644", "lang": "jya", "glosses": "1SG.POSS-grandchild ??? EMPH AOR-grow"}
+{"id": "japhug_dev_sent_645", "lang": "jya", "glosses": "2PL fire IPFV-AUTO-burn-PL be:FACT QU electricity IMP-warm.by.fire-PL be:FACT"}
+{"id": "japhug_dev_sent_646", "lang": "jya", "glosses": "girl DEM ??? LNK IPFV-CAUS-be.efficient girl DEM PST.IPFV-AUTO-cry be.AFF:FACT"}
+{"id": "japhug_dev_sent_647", "lang": "jya", "glosses": "1SG.POSS-younger.sibling INDEF.POSS-son five exist:FACT LNK"}
+{"id": "japhug_dev_sent_648", "lang": "jya", "glosses": "INDEF.POSS-thread IFR-CAUS-hang"}
+{"id": "japhug_dev_sent_649", "lang": "jya", "glosses": "1SG:GEN really EMPH ESTIM-be.necessary:FACT SENS-be INF-use be.good:FACT SENS-be"}
+{"id": "japhug_dev_sent_650", "lang": "jya", "glosses": "3SG.POSS-hand ERG NMLZ:ACTION-scratch SENS-can"}
+{"id": "japhug_dev_sent_651", "lang": "jya", "glosses": "IRR-PFV-2-try.hard(1)=IRR-PFV-2-try.hard(2)-DU LNK 2SG.POSS-horse 3SG.POSS-tail LOC ??? IFR-CAUS-attach 2SG INDEF.POSS-feather so.much IRR-PFV-2-REFL-CAUS-be.light 2SG.POSS-horse wind so.much IRR-PFV-REFL-CAUS-be.quick"}
+{"id": "japhug_dev_sent_652", "lang": "jya", "glosses": "1SG 1SG.POSS-father DEM where EMPH DEM be:FACT ERG"}
+{"id": "japhug_dev_sent_653", "lang": "jya", "glosses": "INDEF.POSS-clothes UNEXP:DEG ??? ???-INV-make:FACT be.possible:FACT"}
+{"id": "japhug_dev_sent_654", "lang": "jya", "glosses": "FILLER DEM hour how.many IFR-reach"}
+{"id": "japhug_dev_sent_655", "lang": "jya", "glosses": "1SG:GEN ???"}
+{"id": "japhug_dev_sent_656", "lang": "jya", "glosses": "LNK 1SG.POSS-younger.sibling DEM:LOC LNK IFR-give-PL"}
+{"id": "japhug_dev_sent_657", "lang": "jya", "glosses": "the.aforementioned DEM INDEF.POSS-son DEM ERG 3SG.POSS-mother DEM 3SG.POSS-DAT IFR-say"}
+{"id": "japhug_dev_sent_658", "lang": "jya", "glosses": "IPFV:EAST-go-1SG QU ???-1SG ERG"}
+{"id": "japhug_dev_sent_659", "lang": "jya", "glosses": "3SG.POSS-body DEM:PL snake 3SG.POSS-body really EMPH SENS-be.like 3SG.POSS-hair LNK SBJ:PCP-exist not.exist:SENS LNK 3SG.POSS-limb exist:SENS"}
+{"id": "japhug_dev_sent_660", "lang": "jya", "glosses": "SBJ:PCP-die AOR-be.about IPFV-get.up NEG-AOR-can LNK DEM 3SG.POSS-age PL PST.IPFV-be.complete EMPH"}
+{"id": "japhug_dev_sent_661", "lang": "jya", "glosses": "3SG.POSS-mouth 3SG.POSS-on LNK INDEF.POSS-blood PL IFR.IPFV-PEG-PASS-smear-PEG EMPH"}
+{"id": "japhug_dev_sent_662", "lang": "jya", "glosses": "3SG.POSS-head DEM:PL UNEXP:DEG really EMPH SENS-be.beautiful COMIT variegated EMPH exist:SENS"}
+{"id": "japhug_dev_sent_663", "lang": "jya", "glosses": "SBJ:PCP-be.sick really EMPH be.rare:FACT ??? PST.IPFV-AUTO-EMPH~not.exist be.AFF:FACT LNK still AOR-not.exist"}
+{"id": "japhug_dev_sent_664", "lang": "jya", "glosses": "1SG people GEN 3SG.POSS-servants IFR-PEG-meet-1SG-PEG"}
+{"id": "japhug_dev_sent_665", "lang": "jya", "glosses": "LNK 3SG.POSS-NEG-OBJ:PCP-can DEM dog three PST.IPFV-exist LNK DEM:PL ERG UNEXP:DEG IDPH(I):immediately EMPH IPFV-take-PL SENS-be.AFF"}
+{"id": "japhug_dev_sent_666", "lang": "jya", "glosses": "SBJ:PCP-cry GEN 3SG.POSS-face DEM a.little SENS-be.like LNK"}
+{"id": "japhug_dev_sent_667", "lang": "jya", "glosses": "in.former.times LNK the.aforementioned boat-oar DEM ERG DEM can:FACT DEM IPFV-INV-CAUS-mix LNK NEG-SBJ:PCP-can be.tasty:FACT IPFV-say-PL PST.IPFV-be.usually.the.case"}
+{"id": "japhug_dev_sent_668", "lang": "jya", "glosses": "1DU ADVERS AOR-do-1DU SFP ADD LNK 2SG.POSS-ornament 3SG.POSS-material EMPH PST.IPFV-be.on.good.terms-1DU"}
+{"id": "japhug_dev_sent_669", "lang": "jya", "glosses": "LNK 3SG.POSS-front AOR:3\\flobv{}-say[II] COMIT 3SG.POSS-after AOR:3\\flobv{}-say[II] DEM:PL at.all ???"}
+{"id": "japhug_dev_sent_670", "lang": "jya", "glosses": "3SG.POSS-laugh AOR-come.out"}
+{"id": "japhug_dev_sent_671", "lang": "jya", "glosses": "DEM ??? DEM down DEM LNK NEG-AOR-OBJ:PCP-draw LNK IRR-IPFV-be.good LNK"}
+{"id": "japhug_dev_sent_672", "lang": "jya", "glosses": "3SG.POSS-NEG-IPFV-SBJ:PCP-AUTO-cover"}
+{"id": "japhug_dev_sent_673", "lang": "jya", "glosses": "DEM SBJ:PCP-be.like two AOR:EAST-come[II]-DU LNK 1PL.POSS-house LOC AOR-come[II] LNK"}
+{"id": "japhug_dev_sent_674", "lang": "jya", "glosses": "IPFV-be.thick LNK LNK one-day much IPFV:UPSTREAM-INV-weave AOR-SBJ:PCP-can LNK IPFV:EAST-SBJ:PCP-be.thin LNK LNK completely IPFV:UPSTREAM-INV-weave NEG:SENS-PROP-can"}
+{"id": "japhug_dev_sent_675", "lang": "jya", "glosses": "rabbit ERG DEM:PL SBJ:PCP-be.like 1SG.POSS-trick IPFV-make[III] IFR.IPFV-be.usually.the.case"}
+{"id": "japhug_dev_sent_676", "lang": "jya", "glosses": "DEM girl IFR-put-PL 3SG.POSS-in DEM SBJ:PCP-be.like SBJ:PCP-be.beautiful not.exist:SENS"}
+{"id": "japhug_dev_sent_677", "lang": "jya", "glosses": "1SG.POSS-son COND~2-be:FACT ADD AOR-1$\\to$2-teach DEM INDEF IMP-read PL"}
+{"id": "japhug_dev_sent_678", "lang": "jya", "glosses": "3SG.POSS-side SBJ:PCP-be.like IPFV-begin[III] LNK AOR-be.finished.up until TRAL-IPFV-eat[III] exist:SENS"}
+{"id": "japhug_dev_sent_679", "lang": "jya", "glosses": "3SG.POSS-companion animal 3SG.POSS-SBJ:PCP-eat all DEM:PL 3PL.POSS-name all beast IPFV-GENR-say be:FACT"}
+{"id": "japhug_dev_sent_680", "lang": "jya", "glosses": "3SG.POSS-west DEM:LOC ??? GEN 3SG.POSS-daughter DEM ERG bed IFR:DOWN-put LNK ERG IFR:UPSTREAM-look LNK upstream DEM:LOC ANTHR GEN ??? DEM AOR-wake.up-PL LNK downstream TRAL-IFR:DOWNSTREAM-AUTO-fetch-PL LNK"}
+{"id": "japhug_dev_sent_681", "lang": "jya", "glosses": "door SBJ:PCP-be.short LNK 1SG.POSS-head ??? IPFV-lower-1SG"}
+{"id": "japhug_dev_sent_682", "lang": "jya", "glosses": "1PL.POSS-house 1DU.POSS-mother 3PL.POSS-parent PL TRAL-look:FACT-1SG PL"}
+{"id": "japhug_dev_sent_683", "lang": "jya", "glosses": "3SG.POSS-on 3SG.POSS-NMLZ:DEG-be.well 3SG.POSS-NMLZ:DEG-be.beautiful"}
+{"id": "japhug_dev_sent_684", "lang": "jya", "glosses": "one-night DEM 1SG.POSS-IPFV-INF-sleep IFR.IPFV-not.exist LNK"}
+{"id": "japhug_dev_sent_685", "lang": "jya", "glosses": "INDEF.POSS-field 3SG.POSS-side PL AOR-DENOM-frost IPFV-put-PL LNK animal 3SG.POSS-OBL:PCP-go IPFV-make-PL be.usually.the.case:FACT"}
+{"id": "japhug_dev_sent_686", "lang": "jya", "glosses": "DEM not.be:FACT ERG ??? exist:FACT QU-be:FACT"}
+{"id": "japhug_dev_sent_687", "lang": "jya", "glosses": "DEM AOR-reach-1PL"}
+{"id": "japhug_dev_sent_688", "lang": "jya", "glosses": "3SG.POSS-BARE.INF:eat IFR-start"}
+{"id": "japhug_dev_sent_689", "lang": "jya", "glosses": "LNK 1SG.POSS-younger.sibling TRAL-IMP-go be.many:FACT LNK 1SG GEN FILLER 1SG.POSS-younger.sibling 1DU.POSS-mother 1DU.POSS-father SBJ:PCP-be.the.same 1SG.POSS-younger.sibling DEM:PL 3PL.POSS-DAT LNK 1SG.POSS-younger.sibling IPFV-say-1SG 1SG.POSS-brother 3SG.POSS-offspring LNK 1SG.POSS-younger.sibling IPFV-say-1SG"}
+{"id": "japhug_dev_sent_690", "lang": "jya", "glosses": "barley wheat broad.bean ???-DIM DEM:PL INF-grind ADD INF-eat NEG-be.possible:FACT"}
+{"id": "japhug_dev_sent_691", "lang": "jya", "glosses": "1SG:GEN CAUS-hurt:FACT 1SG:GEN ??? PL IFR-AUTO-take.away-PL"}
+{"id": "japhug_dev_sent_692", "lang": "jya", "glosses": "LNK 1SG IPFV-1$\\to$2-protect PL LNK"}
+{"id": "japhug_dev_sent_693", "lang": "jya", "glosses": "butterfly DEM DEM 3SG.POSS-reason ERG later IFR-die LNK"}
+{"id": "japhug_dev_sent_694", "lang": "jya", "glosses": "1SG.POSS-son AOR-SBJ:PCP-come[II] GEN 3SG.POSS-information ???-bring"}
+{"id": "japhug_dev_sent_695", "lang": "jya", "glosses": "3SG.POSS-daughter two IFR.IPFV-exist LNK one-piece DEM 2SG.POSS-medicine IFR.IPFV-be.called INDEF DEM 2SG.POSS-medicine IFR.IPFV-be.called LNK"}
+{"id": "japhug_dev_sent_696", "lang": "jya", "glosses": "INDEF INDEF 3SG.POSS-foot ERG the.aforementioned cat GEN 3SG.POSS-foot DEM:PL ??? SBJ:PCP-be.needed IPFV-do.like[III] LNK LNK PL IFR.IPFV-be"}
+{"id": "japhug_dev_sent_697", "lang": "jya", "glosses": "LNK INDEF.POSS-water TRAL-INF-bring 3SG.POSS-wish IPFV:UP-SBJ:PCP-come at.all EMPH IFR.IPFV-not.exist"}
+{"id": "japhug_dev_sent_698", "lang": "jya", "glosses": "three-day three-night until INF-AUTO-get.up PL LNK LNK NEG-be.efficient:FACT DEM:PL IFR-say LNK later three-day three-night before 3SG IRR-NEG-PFV-GENR:S/O-flee IFR.IPFV-be.needed upstream"}
+{"id": "japhug_dev_sent_699", "lang": "jya", "glosses": "people PL ERG GENR:S/O-see:FACT EMPH IMP-kill-PL be.AFF:FACT"}
+{"id": "japhug_dev_sent_700", "lang": "jya", "glosses": "LNK ??? LNK even.more again 1SG.POSS-on people IPFV-do.well-PL LNK"}
+{"id": "japhug_dev_sent_701", "lang": "jya", "glosses": "DEM SBJ:PCP-be.like INDEF 2-be:FACT DEM NEG-SBJ:PCP-be.similar INDEF 2-be:FACT 2-be:FACT"}
+{"id": "japhug_dev_sent_702", "lang": "jya", "glosses": "LNK IPFV:WEST-2-chase[III] LNK LNK 3PL IPFV:EAST-AUTO-VERT-come-PL be:FACT QU IPFV:WEST-2-chase[III] PL"}
+{"id": "japhug_dev_sent_703", "lang": "jya", "glosses": "1SG.POSS-INDEF.POSS-water ??? LNK 1SG INDEF.POSS-water TOPO INF-drink NEG-SBJ:PCP-be.possible IFR.IPFV-be.good SENS-be"}
+{"id": "japhug_dev_sent_704", "lang": "jya", "glosses": "??? SENS-hurt LNK OBJ:PCP-buy NEG:SENS-can-1SG"}
+{"id": "japhug_dev_sent_705", "lang": "jya", "glosses": "??? IPFV-INV-release otherwise ??? IPFV-INV-release otherwise bone IPFV-INV-release"}
+{"id": "japhug_dev_sent_706", "lang": "jya", "glosses": "1SG.POSS-OBL:PCP-be.on.good.terms ??? also NEG:SENS-be.the.same"}
+{"id": "japhug_dev_sent_707", "lang": "jya", "glosses": "3SG.POSS-offspring nine AOR-exist"}
+{"id": "japhug_dev_sent_708", "lang": "jya", "glosses": "2SG IPFV-2-be.rich ???"}
+{"id": "japhug_dev_sent_709", "lang": "jya", "glosses": "3DU.POSS-form DEM:PL really be.the.same:FACT LNK ??? DEM ERG be.small:FACT"}
+{"id": "japhug_dev_sent_710", "lang": "jya", "glosses": "SBJ:PCP-herd Askyabs DEM ERG 1SG-NEG-PURP:CONV-forget 3SG.POSS-fold.of.clothes DEM LOC ???-DIM-DIM ??? INDEF IFR:DOWN-put.in"}
+{"id": "japhug_dev_sent_711", "lang": "jya", "glosses": "NEG-be.able[III]:FACT-1SG IPFV-AUTO-put.in[III]-1SG not.exist:FACT"}
+{"id": "japhug_dev_sent_712", "lang": "jya", "glosses": "leopard DEM ERG FILLER people PL GEN 3PL.POSS-cattle DEM IPFV:DOWNSTREAM-eat[III] sheep goat DEM IPFV:DOWNSTREAM-eat[III] IFR.IPFV-be"}
+{"id": "japhug_dev_sent_713", "lang": "jya", "glosses": "cliff 3SG.POSS-under DEM:LOC 1SG.POSS-OBL:PCP-stay LNK INDEF.POSS-water DEM every.day EMPH up.there 2SG.POSS-on DEM:LOC IPFV-SBJ:PCP-release EMPH ???-CAUS-become be:FACT LNK"}
+{"id": "japhug_dev_sent_714", "lang": "jya", "glosses": "INDEF.POSS-sky NEG-SENS-PROG-release"}
+{"id": "japhug_dev_sent_715", "lang": "jya", "glosses": "LNK the.aforementioned Gesar three LNK 3SG.POSS-wife DEM"}
+{"id": "japhug_dev_sent_716", "lang": "jya", "glosses": "star SBJ:PCP-be.bright INDEF DEM COMP a.little SBJ:PCP-be.bright INDEF DEM COMP a.little SBJ:PCP-be.bright INDEF DEM COMP a.little SBJ:PCP-be.bright LNK four DEM.PROX IPFV-be.like LNK downstream AOR:DOWNSTREAM-go[II] 3SG.POSS-along SBJ:PCP-be.bright EMPH SENS-be LNK"}
+{"id": "japhug_dev_sent_717", "lang": "jya", "glosses": "people two IFR.IPFV-exist LNK people one-piece DEM UNEXP:DEG 1PL.POSS-speech completely EMPH IPFV-make[III] LNK"}
+{"id": "japhug_dev_sent_718", "lang": "jya", "glosses": "3SG.POSS-normal walnut DEM LNK fifteen-year until 3SG.POSS-fruit IPFV-attach NEG:SENS-can IPFV-INV-plant immediately 3SG.POSS-seed IPFV-INV-plant 3SG.POSS-after fifteen-year only.then ADD 3SG.POSS-fruit IPFV-attach be:FACT IPFV-say-PL be.usually.the.case:FACT LNK"}
+{"id": "japhug_dev_sent_719", "lang": "jya", "glosses": "3SG.POSS-OBL:PCP-measure be:FACT LNK IPFV:EAST-PASS-surround not.be:FACT"}
+{"id": "mukri_sent_000", "lang": "ckb", "glosses": "??? ??? ??? ??? ???"}
+{"id": "mukri_sent_001", "lang": "ckb", "glosses": "??? ??? ??? ??? ???"}
+{"id": "tsou_sent_000", "lang": "tsu", "glosses": "??? OBL R.AF ??? ??? Comp ??? ??? child.pl ??? ??? and ???"}
+{"id": "tsou_sent_001", "lang": "tsu", "glosses": "??? start OBL R.AF ??? ??? ??? ???"}
+{"id": "tsou_sent_002", "lang": "tsu", "glosses": "??? child Obl ??? start R.AF start OBL R.AF Asp child and very ??? ??? ???"}
+{"id": "tsou_sent_003", "lang": "tsu", "glosses": "??? R.NAF-3rd Hab so_called ??? ??? ??? and Irr-1st ??? old.man Irr-1st ??? ??? Obl ??? and ??? ??? ??? AV-Rea ??? ??? ???"}
+{"id": "tsou_sent_004", "lang": "tsu", "glosses": "EVI ??? ??? ??? ???"}
+{"id": "tsou_sent_005", "lang": "tsu", "glosses": "R.AF Hab ??? ??? Nom ??? and girl ??? ??? go OBL mountains ??? ???"}
+{"id": "tsou_sent_006", "lang": "tsu", "glosses": "??? ??? ??? ??? R.NAF-3rd ??? ??? ??? ??? Nom ???"}
+{"id": "tsou_sent_007", "lang": "tsu", "glosses": "??? ??? Irr ??? ??? ??? ??? and ??? ??? R.NAF-1st intend.PF ???"}
+{"id": "tsou_sent_008", "lang": "tsu", "glosses": "??? sing.song OBL ??? ??? AuX:uV:R-GEN:3S ??? ??? Comp sing.song ??? ??? ??? ??? ??? ???-GEN:3S ??? ??? ??? ??? child Obl ???"}
+{"id": "tsou_sent_009", "lang": "tsu", "glosses": "??? ???-uV3 and ??? ??? ??? ??? ??? and so_called Irr-1st intend.PF ???"}
+{"id": "tsou_sent_010", "lang": "tsu", "glosses": "??? ??? AV-Rea ??? ??? OBL ??? ??? be ??? ??? ??? ??? ???"}
+{"id": "tsou_sent_011", "lang": "tsu", "glosses": "AuX:uV:R-GEN:3S ??? ??? Asp ??? ???-father.and.son/daughter ??? one Comp child Obl ???"}
+{"id": "tsou_sent_012", "lang": "tsu", "glosses": "??? ??? ??? Asp AV-put and so_called AV-Rea ???-road"}
+{"id": "tsou_sent_013", "lang": "tsu", "glosses": "AuX:uV:R-GEN:3S so_called ???-1st ??? ??? AV-Rea ??? Nom R.NAF-1st ???-NAV"}
+{"id": "tsou_sent_014", "lang": "tsu", "glosses": "??? R.AF-1st AV-Rea ??? Comp ??? ??? Irr-1st ??? Obl ??? and ??? ??? ???"}
+{"id": "tsou_sent_015", "lang": "tsu", "glosses": "child Obl ??? ??? ??? Nom child Obl ??? AuX:uV:R-GEN:3S ??? ??? ??? ??? ??? ??? ??? AV-Rea ??? Comp ??? ??? ???-uV3 OBL child Obl ???"}
+{"id": "tsou_sent_016", "lang": "tsu", "glosses": "??? ??? ??? R.AF-1st R.AF ??? Comp child ??? ??? what ??? ??? ??? child Obl ???"}
+{"id": "tsou_sent_017", "lang": "tsu", "glosses": "??? ??? AuX:uV:R-GEN:3S so_called ??? child Obl ??? EVI Nom AV-Rea ??? ??? Hab ??? ??? ??? ??? ???-I ??? ??? ??? Neg Adv ???"}

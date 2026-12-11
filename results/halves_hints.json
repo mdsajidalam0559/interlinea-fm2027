@@ -1,0 +1,71 @@
+{
+ "mer": {
+  "ami_blocked_core": 0.4917,
+  "ami_blocked_hybrid_C0": 0.4432,
+  "ami_blocked_hybrid_C1": 0.4315,
+  "ami_blocked_llm_C0": 0.475,
+  "ami_blocked_llm_C1": 0.4632,
+  "ami_random_core": 0.4267,
+  "ami_random_hybrid_C0": 0.4231,
+  "ami_random_hybrid_C1": 0.3626,
+  "ami_random_llm_C0": 0.4551,
+  "ami_random_llm_C1": 0.4109,
+  "tsu_blocked_core": 0.5664,
+  "tsu_blocked_hybrid_C0": 0.5027,
+  "tsu_blocked_hybrid_C1": 0.5027,
+  "tsu_blocked_llm_C0": 0.4503,
+  "tsu_blocked_llm_C1": 0.4503,
+  "tsu_random_core": 0.4928,
+  "tsu_random_hybrid_C0": 0.4403,
+  "tsu_random_hybrid_C1": 0.4389,
+  "tsu_random_llm_C0": 0.427,
+  "tsu_random_llm_C1": 0.4256
+ },
+ "amis_objective": {
+  "core": 0.4592,
+  "llm_C0": 0.465,
+  "llm_C1": 0.437,
+  "hybrid_C0": 0.4331,
+  "hybrid_C1": 0.3971
+ },
+ "c0_lines_identical_to_stored_run": {
+  "ami": 39,
+  "tsu": 70
+ },
+ "amis_hybrid_targets_C1_vs_C0": {
+  "better": 14,
+  "worse": 9,
+  "same": 17
+ },
+ "amis_share_of_net_hybrid_gain_by_sentence": {
+  "amis_sent_000": 0.0,
+  "amis_sent_001": -0.138,
+  "amis_sent_002": 0.148,
+  "amis_sent_003": -0.08,
+  "amis_sent_004": 0.414,
+  "amis_sent_005": -0.0,
+  "amis_sent_006": 0.03,
+  "amis_sent_007": 0.065,
+  "amis_sent_008": 0.129,
+  "amis_sent_009": 0.431
+ },
+ "tsou_objective": {
+  "core": 0.5296,
+  "llm_C0": 0.4386,
+  "llm_C1": 0.4379,
+  "hybrid_C0": 0.4715,
+  "hybrid_C1": 0.4708
+ },
+ "c1_hybrid_worse_on_amis": false,
+ "c1_hybrid_worse_on_tsou": false,
+ "amis_target_evaluations": 40,
+ "amis_distinct_sentences": 10,
+ "amis_objective_difference_sentence_bootstrap": {
+  "mean": -0.0361,
+  "ci95": [
+   -0.0807,
+   0.0052
+  ]
+ },
+ "decision": "keep v8_main"
+}

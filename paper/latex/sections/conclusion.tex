@@ -1,0 +1,15 @@
+\section{Conclusion}
+\label{sec:conclusion}
+
+In these datasets, a few of the annotator's sentences helped a glosser that did not know the conventions when
+they shared the text's source, repairing tag naming and recurring word forms; sentences from the other sources we
+evaluated harmed it, as did a small lexicon where the model knew the conventions. Source compatibility and
+reference-set size help explain these cases (a development-data pattern, not a validated predictor). Without a
+same-source training split, a word-level Core--LLM hybrid beat Core on halves of two stories.
+\iftestscores
+\tbd[On the test set the main run scores 0.XXX (\existing{}) and 0.XXX (\newset{}) against 0.XXX and 0.XXX for the
+draft; of the five registered predictions, X held (Appendix~\ref{app:tuning}).]
+\else
+Official test scores and the outcomes of our five registered predictions (Appendix~\ref{app:tuning}) will be reported in
+the final version.
+\fi

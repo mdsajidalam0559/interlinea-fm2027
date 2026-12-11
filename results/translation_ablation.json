@@ -1,0 +1,173 @@
+{
+ "with_translation": {
+  "ain": {
+   "MER": 0.093,
+   "stemF1": 0.854,
+   "gramF1": 0.944
+  },
+  "ami": {
+   "MER": 0.759,
+   "stemF1": 0.125,
+   "gramF1": 0.299
+  },
+  "ckb": {
+   "MER": 0.767,
+   "stemF1": 0.222,
+   "gramF1": 0.333
+  },
+  "eve": {
+   "MER": 0.626,
+   "stemF1": 0.32,
+   "gramF1": 0.231
+  },
+  "git": {
+   "MER": 0.244,
+   "stemF1": 0.545,
+   "gramF1": 0.704
+  },
+  "jya": {
+   "MER": 0.142,
+   "stemF1": 0.739,
+   "gramF1": 0.863
+  },
+  "lez": {
+   "MER": 0.256,
+   "stemF1": 0.621,
+   "gramF1": 0.746
+  },
+  "ntu": {
+   "MER": 0.082,
+   "stemF1": 0.749,
+   "gramF1": 0.815
+  },
+  "tsu": {
+   "MER": 0.967,
+   "stemF1": 0.053,
+   "gramF1": 0.461
+  },
+  "AVG_existing": {
+   "MER": 0.169,
+   "stemF1": NaN,
+   "gramF1": NaN
+  },
+  "AVG_new": {
+   "MER": 0.652,
+   "stemF1": NaN,
+   "gramF1": NaN
+  }
+ },
+ "no_translation": {
+  "ain": {
+   "MER": 0.195,
+   "stemF1": 0.718,
+   "gramF1": 0.917
+  },
+  "ami": {
+   "MER": 0.954,
+   "stemF1": 0,
+   "gramF1": 0.393
+  },
+  "ckb": {
+   "MER": 1.0,
+   "stemF1": 0,
+   "gramF1": 0.171
+  },
+  "eve": {
+   "MER": 0.964,
+   "stemF1": 0,
+   "gramF1": 0.264
+  },
+  "git": {
+   "MER": 0.442,
+   "stemF1": 0.149,
+   "gramF1": 0.659
+  },
+  "jya": {
+   "MER": 0.323,
+   "stemF1": 0.405,
+   "gramF1": 0.786
+  },
+  "lez": {
+   "MER": 0.382,
+   "stemF1": 0.491,
+   "gramF1": 0.706
+  },
+  "ntu": {
+   "MER": 0.329,
+   "stemF1": 0.385,
+   "gramF1": 0.733
+  },
+  "tsu": {
+   "MER": 1.0,
+   "stemF1": 0,
+   "gramF1": 0.304
+  },
+  "AVG_existing": {
+   "MER": 0.337,
+   "stemF1": NaN,
+   "gramF1": NaN
+  },
+  "AVG_new": {
+   "MER": 0.848,
+   "stemF1": NaN,
+   "gramF1": NaN
+  }
+ },
+ "shuffled_translation": {
+  "ain": {
+   "MER": 0.207,
+   "stemF1": 0.69,
+   "gramF1": 0.916
+  },
+  "ami": {
+   "MER": 0.936,
+   "stemF1": 0,
+   "gramF1": 0.349
+  },
+  "ckb": {
+   "MER": 0.9,
+   "stemF1": 0,
+   "gramF1": 0.286
+  },
+  "eve": {
+   "MER": 1.0,
+   "stemF1": 0,
+   "gramF1": 0.038
+  },
+  "git": {
+   "MER": 0.509,
+   "stemF1": 0.133,
+   "gramF1": 0.64
+  },
+  "jya": {
+   "MER": 0.37,
+   "stemF1": 0.36,
+   "gramF1": 0.742
+  },
+  "lez": {
+   "MER": 0.407,
+   "stemF1": 0.491,
+   "gramF1": 0.741
+  },
+  "ntu": {
+   "MER": 0.371,
+   "stemF1": 0.327,
+   "gramF1": 0.701
+  },
+  "tsu": {
+   "MER": 0.99,
+   "stemF1": 0.011,
+   "gramF1": 0.293
+  },
+  "AVG_existing": {
+   "MER": 0.374,
+   "stemF1": NaN,
+   "gramF1": NaN
+  },
+  "AVG_new": {
+   "MER": 0.839,
+   "stemF1": NaN,
+   "gramF1": NaN
+  }
+ }
+}

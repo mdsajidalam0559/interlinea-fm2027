@@ -1,0 +1,134 @@
+{
+ "R1_train_only_refs": {
+  "git": {
+   "n": 42,
+   "polygloss": 0.2393,
+   "core_loo_dev_refs": 0.1221,
+   "core_train_only_refs": 0.2312
+  },
+  "ain": {
+   "n": 214,
+   "polygloss": 0.0885,
+   "core_loo_dev_refs": 0.0911,
+   "core_train_only_refs": 0.1471
+  },
+  "lez": {
+   "n": 51,
+   "polygloss": 0.2724,
+   "core_loo_dev_refs": 0.2072,
+   "core_train_only_refs": 0.2072
+  },
+  "ntu": {
+   "n": 99,
+   "polygloss": 0.0816,
+   "core_loo_dev_refs": 0.0543,
+   "core_train_only_refs": 0.0555
+  },
+  "nyb": {
+   "n": 225,
+   "polygloss": 0.1844,
+   "core_loo_dev_refs": 0.114,
+   "core_train_only_refs": 0.1132
+  },
+  "jya": {
+   "n": 720,
+   "polygloss": 0.1393,
+   "core_loo_dev_refs": 0.1274,
+   "core_train_only_refs": 0.1294
+  }
+ },
+ "R2_blocked_halves": {
+  "ami": {
+   "n": 10,
+   "polygloss": 0.7855,
+   "core_loo": 0.3612,
+   "core_blocked_2fold": 0.4917,
+   "refs_per_fold": [
+    5,
+    5
+   ]
+  },
+  "tsu": {
+   "n": 18,
+   "polygloss": 0.9672,
+   "core_loo": 0.3947,
+   "core_blocked_2fold": 0.5664,
+   "refs_per_fold": [
+    9,
+    9
+   ]
+  }
+ },
+ "R3_duplicate_stratified": {
+  "ain/novel": {
+   "n": 214,
+   "polygloss": 0.0885,
+   "core": 0.0911
+  },
+  "ami/novel": {
+   "n": 10,
+   "polygloss": 0.7855,
+   "core": 0.3612
+  },
+  "ckb/novel": {
+   "n": 2,
+   "polygloss": 0.7333,
+   "core": 0.7333
+  },
+  "eve/novel": {
+   "n": 2,
+   "polygloss": 0.6291,
+   "core": 0.6291
+  },
+  "git/novel": {
+   "n": 42,
+   "polygloss": 0.2393,
+   "core": 0.1221
+  },
+  "jya/in_train": {
+   "n": 14,
+   "polygloss": 0.1468,
+   "core": 0.0994
+  },
+  "jya/novel": {
+   "n": 706,
+   "polygloss": 0.1392,
+   "core": 0.1255
+  },
+  "lez/in_train": {
+   "n": 1,
+   "polygloss": 0.0,
+   "core": 0.0
+  },
+  "lez/novel": {
+   "n": 50,
+   "polygloss": 0.2778,
+   "core": 0.2114
+  },
+  "ntu/in_train": {
+   "n": 2,
+   "polygloss": 0.0,
+   "core": 0.0
+  },
+  "ntu/novel": {
+   "n": 97,
+   "polygloss": 0.0832,
+   "core": 0.0554
+  },
+  "nyb/in_train": {
+   "n": 122,
+   "polygloss": 0.1982,
+   "core": 0.0924
+  },
+  "nyb/novel": {
+   "n": 103,
+   "polygloss": 0.168,
+   "core": 0.1396
+  },
+  "tsu/novel": {
+   "n": 18,
+   "polygloss": 0.9672,
+   "core": 0.3947
+  }
+ }
+}

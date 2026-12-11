@@ -1,0 +1,81 @@
+{
+ "lang": "ami",
+ "targets": 56,
+ "distinct_sentences": 10,
+ "all": {
+  "hybrid_C0": 0.5118,
+  "hybrid_C1": 0.486,
+  "llm_C0": 0.5493,
+  "llm_C1": 0.5189
+ },
+ "per_episode": {
+  "first2": {
+   "n": 8,
+   "hybrid_C0": 0.463,
+   "hybrid_C1": 0.4883,
+   "llm_C0": 0.513,
+   "llm_C1": 0.553
+  },
+  "s0": {
+   "n": 8,
+   "hybrid_C0": 0.6082,
+   "hybrid_C1": 0.564,
+   "llm_C0": 0.6437,
+   "llm_C1": 0.5995
+  },
+  "s1": {
+   "n": 8,
+   "hybrid_C0": 0.5488,
+   "hybrid_C1": 0.5316,
+   "llm_C0": 0.564,
+   "llm_C1": 0.539
+  },
+  "s2": {
+   "n": 8,
+   "hybrid_C0": 0.4065,
+   "hybrid_C1": 0.3919,
+   "llm_C0": 0.4434,
+   "llm_C1": 0.4289
+  },
+  "s3": {
+   "n": 8,
+   "hybrid_C0": 0.5395,
+   "hybrid_C1": 0.4594,
+   "llm_C0": 0.6303,
+   "llm_C1": 0.4838
+  },
+  "s4": {
+   "n": 8,
+   "hybrid_C0": 0.476,
+   "hybrid_C1": 0.4814,
+   "llm_C0": 0.5105,
+   "llm_C1": 0.543
+  },
+  "s5": {
+   "n": 8,
+   "hybrid_C0": 0.5403,
+   "hybrid_C1": 0.4854,
+   "llm_C0": 0.5403,
+   "llm_C1": 0.4854
+  }
+ },
+ "episodes_hybrid_better": 5,
+ "episodes_hybrid_worse": 2,
+ "share_of_net_hybrid_gain_by_sentence": {
+  "amis_sent_000": 0.16,
+  "amis_sent_001": 0.046,
+  "amis_sent_002": -0.099,
+  "amis_sent_003": 0.107,
+  "amis_sent_004": 0.624,
+  "amis_sent_005": -0.139,
+  "amis_sent_006": 0.041,
+  "amis_sent_007": 0.087,
+  "amis_sent_008": 0.173,
+  "amis_sent_009": 0.0
+ },
+ "bootstrap_sentence_mean_diff": -0.025,
+ "bootstrap_95ci": [
+  -0.0572,
+  0.0011
+ ]
+}

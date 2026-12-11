@@ -1,0 +1,11 @@
+sah: test-only words none (allowed affix fragments: ['эр'])
+sah: tokens also in dev transcriptions/segmentations ['ан', 'ар', 'ты', 'ын']
+sah: dev gloss tag names in card none
+sah: Leipzig person-number labels shared with dev glosses (allowed) ['3SG']
+sah: mixed-script tokens none
+sgh: test-only words none (allowed affix fragments: ['at'])
+sgh: tokens also in dev transcriptions/segmentations none
+sgh: dev gloss tag names in card none
+sgh: Leipzig person-number labels shared with dev glosses (allowed) ['3SG']
+sgh: mixed-script tokens none
+PASS

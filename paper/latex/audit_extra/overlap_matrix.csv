@@ -1,0 +1,15 @@
+language,glottocode,in_ST2027,split,n,T,M,G,MG,T_residual,MG_residual
+Arapaho,arap1274,False,dev,4892,100.0,99.82,99.84,99.82,12.78,12.18
+Arapaho,arap1274,False,test,4892,100.0,99.94,99.96,99.94,12.43,11.96
+Tsez,dido1241,False,dev,445,100.0,100.0,100.0,100.0,0.45,0.22
+Tsez,dido1241,False,test,445,100.0,100.0,100.0,100.0,0.67,0.67
+Uspanteko,uspa1245,False,dev,232,100.0,100.0,100.0,100.0,28.88,28.02
+Uspanteko,uspa1245,False,test,633,100.0,100.0,100.0,100.0,12.64,12.32
+Gitksan,gitx1241,True,dev,42,100.0,100.0,100.0,100.0,0.0,0.0
+Gitksan,gitx1241,True,test,37,100.0,100.0,100.0,100.0,0.0,0.0
+Lezgi,lezg1247,True,dev,88,100.0,92.05,100.0,92.05,36.36,35.23
+Lezgi,lezg1247,True,test,87,100.0,93.1,100.0,93.1,37.93,31.03
+Natugu,natu1246,True,dev,99,100.0,100.0,100.0,100.0,2.02,2.02
+Natugu,natu1246,True,test,99,100.0,100.0,100.0,100.0,0.0,0.0
+Nyangbo,nyan1302,True,dev,263,100.0,98.1,98.1,98.1,55.51,51.71
+Nyangbo,nyan1302,True,test,263,100.0,99.62,99.62,99.62,50.19,48.67

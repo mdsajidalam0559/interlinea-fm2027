@@ -1,0 +1,31 @@
+\section*{Ethical Considerations}
+
+The shared-task data document minoritised and endangered languages and were annotated by field
+linguists. We use them only as released by the organisers and by the GlossLM and PolyGloss
+projects, under the licences listed in Appendix~\ref{app:licences}, several of which are
+non-commercial or forbid derivatives. Our public release contains code, cards, predictions and results; corpora and dictionaries are to be obtained from their sources with our build scripts. We identified
+public glossed corpora that may be sources of the new-language test sets and deliberately did
+not download them; the dictionaries and word lists we did download contain no glossed
+sentences, and only headword--gloss pairs were used.
+
+\paragraph{Use of a closed LLM.}
+A closed commercial LLM was used for three things, all permitted by the
+rules: (a)~drafting language cards from public grammars and, for the hand-written cards, from
+the conventions of the development sentences; (b)~helping us curate the vocabulary lists of the
+hand-written cards after we had read the \emph{unlabelled} test transcriptions; and (c)~writing
+559 synthetic glossed sentences for Even and Mukri Kurdish. No submitted run uses the products of (b) and (c); the submitted systems use only the generic card part of (a). The generic cards of the optional surprise track (Sakha, Shughni) were drafted after their development and unlabelled test inputs had been read; test-only words and development tag names were then removed and the result audited (Appendix~\ref{app:surprise}). The closed
+LLM never produced a test prediction, and no example sentence from a grammar or dictionary
+entered a card or a prompt. Development sentences, and for (b) and the surprise-track cards unlabelled test transcriptions,
+were sent to a commercial service in the process. We also used AI assistance for writing code
+and for drafting and editing this paper; the authors checked all content and are responsible
+for it.
+
+\paragraph{Use of the outputs.}
+Automatic glosses are drafts. Our system imitates the conventions of a particular annotator,
+and a fluent, consistent-looking gloss line can be wrong; outputs should be reviewed by someone
+who knows the language before they enter an archive or teaching material.
+
+We report overlaps between public training resources and evaluation sentences
+(\S\ref{sec:audit}) so that scores are interpreted correctly; they are a property of how the
+resources were assembled over time and not a criticism of their creators, whose open releases
+made this work possible.

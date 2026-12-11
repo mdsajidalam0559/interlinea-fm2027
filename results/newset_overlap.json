@@ -1,0 +1,312 @@
+{
+ "glosslm": {
+  "n_rows": 451108,
+  "by_lang": {
+   "ami": {
+    "n_test": 174,
+    "exact": 0,
+    "substring_ge20": 0,
+    "any_shared_5gram": 0,
+    "examples": {
+     "exact": [],
+     "substring": [],
+     "shared_5gram": []
+    }
+   },
+   "tsu": {
+    "n_test": 194,
+    "exact": 0,
+    "substring_ge20": 0,
+    "any_shared_5gram": 0,
+    "examples": {
+     "exact": [],
+     "substring": [],
+     "shared_5gram": []
+    }
+   },
+   "jya": {
+    "n_test": 271,
+    "exact": 0,
+    "substring_ge20": 1,
+    "any_shared_5gram": 5,
+    "examples": {
+     "exact": [],
+     "substring": [
+      [
+       "japhug_sent_test_157",
+       "langsci295-b2f410fdaa"
+      ]
+     ],
+     "shared_5gram": [
+      [
+       "japhug_sent_test_035",
+       1,
+       8,
+       [
+        "langsci295-1c75650f2f"
+       ]
+      ],
+      [
+       "japhug_sent_test_045",
+       3,
+       7,
+       [
+        "langsci295-ffb59733a3"
+       ]
+      ],
+      [
+       "japhug_sent_test_053",
+       3,
+       8,
+       [
+        "langsci295-08ed6858eb"
+       ]
+      ],
+      [
+       "japhug_sent_test_054",
+       2,
+       5,
+       [
+        "langsci295-08ed6858eb"
+       ]
+      ],
+      [
+       "japhug_sent_test_101",
+       1,
+       3,
+       [
+        "langsci295-dab6eeb5b9"
+       ]
+      ]
+     ]
+    }
+   },
+   "eve": {
+    "n_test": 102,
+    "exact": 0,
+    "substring_ge20": 0,
+    "any_shared_5gram": 0,
+    "examples": {
+     "exact": [],
+     "substring": [],
+     "shared_5gram": []
+    }
+   },
+   "ckb": {
+    "n_test": 40,
+    "exact": 0,
+    "substring_ge20": 0,
+    "any_shared_5gram": 0,
+    "examples": {
+     "exact": [],
+     "substring": [],
+     "shared_5gram": []
+    }
+   }
+  }
+ },
+ "odin_raw": {
+  "n_rows": 168261,
+  "by_lang": {
+   "ami": {
+    "n_test": 174,
+    "exact": 0,
+    "substring_ge20": 0,
+    "any_shared_5gram": 0,
+    "examples": {
+     "exact": [],
+     "substring": [],
+     "shared_5gram": []
+    }
+   },
+   "tsu": {
+    "n_test": 194,
+    "exact": 0,
+    "substring_ge20": 0,
+    "any_shared_5gram": 0,
+    "examples": {
+     "exact": [],
+     "substring": [],
+     "shared_5gram": []
+    }
+   },
+   "jya": {
+    "n_test": 271,
+    "exact": 0,
+    "substring_ge20": 0,
+    "any_shared_5gram": 0,
+    "examples": {
+     "exact": [],
+     "substring": [],
+     "shared_5gram": []
+    }
+   },
+   "eve": {
+    "n_test": 102,
+    "exact": 0,
+    "substring_ge20": 0,
+    "any_shared_5gram": 0,
+    "examples": {
+     "exact": [],
+     "substring": [],
+     "shared_5gram": []
+    }
+   },
+   "ckb": {
+    "n_test": 40,
+    "exact": 0,
+    "substring_ge20": 0,
+    "any_shared_5gram": 0,
+    "examples": {
+     "exact": [],
+     "substring": [],
+     "shared_5gram": []
+    }
+   }
+  }
+ },
+ "our_references_nonofficial": {
+  "n_rows": 996,
+  "by_lang": {
+   "ami": {
+    "n_test": 174,
+    "exact": 0,
+    "substring_ge20": 0,
+    "any_shared_5gram": 0,
+    "examples": {
+     "exact": [],
+     "substring": [],
+     "shared_5gram": []
+    }
+   },
+   "tsu": {
+    "n_test": 194,
+    "exact": 0,
+    "substring_ge20": 0,
+    "any_shared_5gram": 0,
+    "examples": {
+     "exact": [],
+     "substring": [],
+     "shared_5gram": []
+    }
+   },
+   "jya": {
+    "n_test": 271,
+    "exact": 0,
+    "substring_ge20": 0,
+    "any_shared_5gram": 0,
+    "examples": {
+     "exact": [],
+     "substring": [],
+     "shared_5gram": []
+    }
+   },
+   "eve": {
+    "n_test": 102,
+    "exact": 0,
+    "substring_ge20": 0,
+    "any_shared_5gram": 0,
+    "examples": {
+     "exact": [],
+     "substring": [],
+     "shared_5gram": []
+    }
+   },
+   "ckb": {
+    "n_test": 40,
+    "exact": 0,
+    "substring_ge20": 0,
+    "any_shared_5gram": 0,
+    "examples": {
+     "exact": [],
+     "substring": [],
+     "shared_5gram": []
+    }
+   }
+  }
+ },
+ "official_japhug_train_kept": {
+  "n_rows": 2859,
+  "by_lang": {
+   "ami": {
+    "n_test": 174,
+    "exact": 0,
+    "substring_ge20": 0,
+    "any_shared_5gram": 0,
+    "examples": {
+     "exact": [],
+     "substring": [],
+     "shared_5gram": []
+    }
+   },
+   "tsu": {
+    "n_test": 194,
+    "exact": 0,
+    "substring_ge20": 0,
+    "any_shared_5gram": 0,
+    "examples": {
+     "exact": [],
+     "substring": [],
+     "shared_5gram": []
+    }
+   },
+   "jya": {
+    "n_test": 271,
+    "exact": 0,
+    "substring_ge20": 1,
+    "any_shared_5gram": 2,
+    "examples": {
+     "exact": [],
+     "substring": [
+      [
+       "japhug_sent_test_157",
+       "japhug_train_sent_980"
+      ]
+     ],
+     "shared_5gram": [
+      [
+       "japhug_sent_test_045",
+       3,
+       7,
+       [
+        "japhug_train_sent_2637"
+       ]
+      ],
+      [
+       "japhug_sent_test_101",
+       1,
+       3,
+       [
+        "japhug_train_sent_650"
+       ]
+      ]
+     ]
+    }
+   },
+   "eve": {
+    "n_test": 102,
+    "exact": 0,
+    "substring_ge20": 0,
+    "any_shared_5gram": 0,
+    "examples": {
+     "exact": [],
+     "substring": [],
+     "shared_5gram": []
+    }
+   },
+   "ckb": {
+    "n_test": 40,
+    "exact": 0,
+    "substring_ge20": 0,
+    "any_shared_5gram": 0,
+    "examples": {
+     "exact": [],
+     "substring": [],
+     "shared_5gram": []
+    }
+   }
+  }
+ },
+ "note_scope": "glosslm/odin_raw = whole corpora BEFORE our filter; our_references_nonofficial and official_japhug_train_kept = rows in the final data/train.jsonl (after the filter); official rows are kept.",
+ "note": "wav2gloss/fieldwork (PolyGloss's other source) has no ami/tsu/jya/eve/ckb (README language table: 37 languages; 'even1259' is Evenki, not Even even1260). lecslab/polygloss-corpus itself is gated."
+}

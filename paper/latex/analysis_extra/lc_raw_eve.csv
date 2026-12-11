@@ -1,0 +1,9 @@
+lang,system,k,seed,id,mer
+eve,hybrid,0,0,even_sent_004,0.642857
+eve,lexonly,0,0,even_sent_004,1.000000
+eve,hybrid,0,0,even_sent_090,0.615385
+eve,lexonly,0,0,even_sent_090,1.000000
+eve,hybrid,1,0,even_sent_004,0.642857
+eve,lexonly,1,0,even_sent_004,0.928571
+eve,hybrid,1,0,even_sent_090,0.615385
+eve,lexonly,1,0,even_sent_090,0.923077

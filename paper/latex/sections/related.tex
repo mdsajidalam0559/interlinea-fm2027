@@ -1,0 +1,22 @@
+\section{Related Work}
+\label{sec:related}
+
+Four of our languages come from the SIGMORPHON 2023 shared task \citep{ginn-etal-2023-findings}.
+GlossLM \citep{ginn-etal-2024-glosslm} pools IGT from many languages, among others from ODIN \citep{lewis-xia-2010-odin} and IMTVault \citep{nordhoff-kramer-2022-imtvault}, and continues
+pre-training of ByT5 \citep{xue-etal-2022-byt5}; PolyGloss \citep{ginn-etal-2026-massively}
+adds the Fieldwork data of \citet{he-etal-2024-wav2gloss}, predicts segmentation and glosses
+jointly, and adapts quickly to an unseen language with LoRA \citep{hu-etal-2022-lora}. A user study of GlossLM
+\citep{rice-etal-2025-interdisciplinary} found that unfamiliar label conventions limit its
+usefulness for documentary linguists, which is the problem we study.
+
+Lexical resources have corrected glossers before: dictionary post-correction for Gitksan
+\citep{he-etal-2023-sigmorefun} and a morpheme lexicon extensible at inference time
+\citep{alper2026cwompmorphemerepresentationlearning}, but added resources can also hurt
+\citep{almendra-etal-2026-resources}; we ask which reference evidence conflicts with the annotator's
+conventions and when it can be trusted. LLMs gloss poorly without examples and
+improve with retrieved ones \citep{ginn-etal-2024-teach}, have been prompted word by word with
+concordance lines \citep{elsner-liu-2025-prompt}, and have post-corrected supervised glossers
+\citep{yang-etal-2024-multiple,shandilya-palmer-2025-boosting,liang-etal-2026-hybrid}. Finally,
+pre-training corpora are known to contain benchmark test sets
+\citep{dodge-etal-2021-documenting,magar-schwartz-2022-data,sainz-etal-2023-nlp}; we found no
+published overlap audit of the glossing corpora against shared-task splits.

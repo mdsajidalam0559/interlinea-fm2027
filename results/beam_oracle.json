@@ -1,0 +1,122 @@
+{
+ "git": {
+  "n": 42,
+  "mer_beam1": 0.2393,
+  "mer_oracle_of_4": 0.2075,
+  "sentences_misaligned": 0,
+  "structural_wrong_words": 35,
+  "structural_gold_in_other_beam": 1,
+  "structural_share_recoverable": 0.029,
+  "same_structure_wrong_words": 88,
+  "same_structure_gold_in_other_beam": 12,
+  "same_structure_share_recoverable": 0.136
+ },
+ "ain": {
+  "n": 214,
+  "mer_beam1": 0.0885,
+  "mer_oracle_of_4": 0.0417,
+  "sentences_misaligned": 1,
+  "structural_wrong_words": 19,
+  "structural_gold_in_other_beam": 10,
+  "structural_share_recoverable": 0.526,
+  "same_structure_wrong_words": 82,
+  "same_structure_gold_in_other_beam": 44,
+  "same_structure_share_recoverable": 0.537
+ },
+ "lez": {
+  "n": 51,
+  "mer_beam1": 0.2724,
+  "mer_oracle_of_4": 0.2213,
+  "sentences_misaligned": 5,
+  "structural_wrong_words": 18,
+  "structural_gold_in_other_beam": 1,
+  "structural_share_recoverable": 0.056,
+  "same_structure_wrong_words": 99,
+  "same_structure_gold_in_other_beam": 13,
+  "same_structure_share_recoverable": 0.131
+ },
+ "ntu": {
+  "n": 99,
+  "mer_beam1": 0.0816,
+  "mer_oracle_of_4": 0.0589,
+  "sentences_misaligned": 4,
+  "structural_wrong_words": 36,
+  "structural_gold_in_other_beam": 9,
+  "structural_share_recoverable": 0.25,
+  "same_structure_wrong_words": 77,
+  "same_structure_gold_in_other_beam": 19,
+  "same_structure_share_recoverable": 0.247
+ },
+ "nyb": {
+  "n": 225,
+  "mer_beam1": 0.1844,
+  "mer_oracle_of_4": 0.1277,
+  "sentences_misaligned": 1,
+  "structural_wrong_words": 19,
+  "structural_gold_in_other_beam": 0,
+  "structural_share_recoverable": 0.0,
+  "same_structure_wrong_words": 198,
+  "same_structure_gold_in_other_beam": 62,
+  "same_structure_share_recoverable": 0.313
+ },
+ "ami": {
+  "n": 10,
+  "mer_beam1": 0.7855,
+  "mer_oracle_of_4": 0.6791,
+  "sentences_misaligned": 1,
+  "structural_wrong_words": 8,
+  "structural_gold_in_other_beam": 0,
+  "structural_share_recoverable": 0.0,
+  "same_structure_wrong_words": 50,
+  "same_structure_gold_in_other_beam": 4,
+  "same_structure_share_recoverable": 0.08
+ },
+ "eve": {
+  "n": 2,
+  "mer_beam1": 0.6291,
+  "mer_oracle_of_4": 0.6291,
+  "sentences_misaligned": 0,
+  "structural_wrong_words": 4,
+  "structural_gold_in_other_beam": 0,
+  "structural_share_recoverable": 0.0,
+  "same_structure_wrong_words": 7,
+  "same_structure_gold_in_other_beam": 0,
+  "same_structure_share_recoverable": 0.0
+ },
+ "jya": {
+  "n": 720,
+  "mer_beam1": 0.1393,
+  "mer_oracle_of_4": 0.1009,
+  "sentences_misaligned": 6,
+  "structural_wrong_words": 126,
+  "structural_gold_in_other_beam": 13,
+  "structural_share_recoverable": 0.103,
+  "same_structure_wrong_words": 854,
+  "same_structure_gold_in_other_beam": 238,
+  "same_structure_share_recoverable": 0.279
+ },
+ "ckb": {
+  "n": 2,
+  "mer_beam1": 0.7333,
+  "mer_oracle_of_4": 0.7333,
+  "sentences_misaligned": 0,
+  "structural_wrong_words": 5,
+  "structural_gold_in_other_beam": 0,
+  "structural_share_recoverable": 0.0,
+  "same_structure_wrong_words": 5,
+  "same_structure_gold_in_other_beam": 0,
+  "same_structure_share_recoverable": 0.0
+ },
+ "tsu": {
+  "n": 18,
+  "mer_beam1": 0.9672,
+  "mer_oracle_of_4": 0.9616,
+  "sentences_misaligned": 4,
+  "structural_wrong_words": 26,
+  "structural_gold_in_other_beam": 0,
+  "structural_share_recoverable": 0.0,
+  "same_structure_wrong_words": 152,
+  "same_structure_gold_in_other_beam": 2,
+  "same_structure_share_recoverable": 0.013
+ }
+}

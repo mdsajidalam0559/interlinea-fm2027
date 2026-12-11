@@ -1,0 +1,506 @@
+{
+ "Arapaho/dev": {
+  "n": 4892,
+  "n_ge4w": 1917,
+  "same_glottocode_all": {
+   "n_choices": 52003,
+   "exact": 100.0,
+   "sim_ge_0_9": 100.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 100.0,
+   "exact_ge4w": 100.0
+  },
+  "same_glottocode_minus_heldout_ids": {
+   "n_choices": 41816,
+   "exact": 12.78,
+   "sim_ge_0_9": 14.08,
+   "near_only": 1.31,
+   "sim_ge_0_9_ge4w": 1.62,
+   "exact_ge4w": 1.46
+  },
+  "same_glottocode_non_sigmorphon": {
+   "n_choices": 2,
+   "exact": 0.0,
+   "sim_ge_0_9": 0.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 0.0,
+   "exact_ge4w": 0.0
+  },
+  "any_language_non_sigmorphon": {
+   "n_choices": 166455,
+   "exact": 0.02,
+   "sim_ge_0_9": 0.02,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 0.0,
+   "exact_ge4w": 0.0
+  }
+ },
+ "Arapaho/test": {
+  "n": 4892,
+  "n_ge4w": 1937,
+  "same_glottocode_all": {
+   "n_choices": 52003,
+   "exact": 100.0,
+   "sim_ge_0_9": 100.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 100.0,
+   "exact_ge4w": 100.0
+  },
+  "same_glottocode_minus_heldout_ids": {
+   "n_choices": 41816,
+   "exact": 12.43,
+   "sim_ge_0_9": 13.7,
+   "near_only": 1.27,
+   "sim_ge_0_9_ge4w": 2.07,
+   "exact_ge4w": 1.55
+  },
+  "same_glottocode_non_sigmorphon": {
+   "n_choices": 2,
+   "exact": 0.0,
+   "sim_ge_0_9": 0.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 0.0,
+   "exact_ge4w": 0.0
+  },
+  "any_language_non_sigmorphon": {
+   "n_choices": 166455,
+   "exact": 0.0,
+   "sim_ge_0_9": 0.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 0.0,
+   "exact_ge4w": 0.0
+  }
+ },
+ "Tsez/dev": {
+  "n": 445,
+  "n_ge4w": 442,
+  "same_glottocode_all": {
+   "n_choices": 8679,
+   "exact": 100.0,
+   "sim_ge_0_9": 100.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 100.0,
+   "exact_ge4w": 100.0
+  },
+  "same_glottocode_minus_heldout_ids": {
+   "n_choices": 6936,
+   "exact": 0.45,
+   "sim_ge_0_9": 0.67,
+   "near_only": 0.22,
+   "sim_ge_0_9_ge4w": 0.68,
+   "exact_ge4w": 0.45
+  },
+  "same_glottocode_non_sigmorphon": {
+   "n_choices": 72,
+   "exact": 0.0,
+   "sim_ge_0_9": 0.22,
+   "near_only": 0.22,
+   "sim_ge_0_9_ge4w": 0.23,
+   "exact_ge4w": 0.0
+  },
+  "any_language_non_sigmorphon": {
+   "n_choices": 166455,
+   "exact": 0.0,
+   "sim_ge_0_9": 0.22,
+   "near_only": 0.22,
+   "sim_ge_0_9_ge4w": 0.23,
+   "exact_ge4w": 0.0
+  }
+ },
+ "Tsez/test": {
+  "n": 445,
+  "n_ge4w": 438,
+  "same_glottocode_all": {
+   "n_choices": 8679,
+   "exact": 100.0,
+   "sim_ge_0_9": 100.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 100.0,
+   "exact_ge4w": 100.0
+  },
+  "same_glottocode_minus_heldout_ids": {
+   "n_choices": 6936,
+   "exact": 0.67,
+   "sim_ge_0_9": 1.12,
+   "near_only": 0.45,
+   "sim_ge_0_9_ge4w": 0.91,
+   "exact_ge4w": 0.46
+  },
+  "same_glottocode_non_sigmorphon": {
+   "n_choices": 72,
+   "exact": 0.0,
+   "sim_ge_0_9": 0.22,
+   "near_only": 0.22,
+   "sim_ge_0_9_ge4w": 0.23,
+   "exact_ge4w": 0.0
+  },
+  "any_language_non_sigmorphon": {
+   "n_choices": 166455,
+   "exact": 0.0,
+   "sim_ge_0_9": 0.22,
+   "near_only": 0.22,
+   "sim_ge_0_9_ge4w": 0.23,
+   "exact_ge4w": 0.0
+  }
+ },
+ "Uspanteko/dev": {
+  "n": 232,
+  "n_ge4w": 124,
+  "same_glottocode_all": {
+   "n_choices": 12481,
+   "exact": 100.0,
+   "sim_ge_0_9": 100.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 100.0,
+   "exact_ge4w": 100.0
+  },
+  "same_glottocode_minus_heldout_ids": {
+   "n_choices": 11574,
+   "exact": 28.88,
+   "sim_ge_0_9": 28.88,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 0.81,
+   "exact_ge4w": 0.81
+  },
+  "same_glottocode_non_sigmorphon": {
+   "n_choices": 0,
+   "exact": 0.0,
+   "sim_ge_0_9": 0.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 0.0,
+   "exact_ge4w": 0.0
+  },
+  "any_language_non_sigmorphon": {
+   "n_choices": 166455,
+   "exact": 0.86,
+   "sim_ge_0_9": 0.86,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 0.0,
+   "exact_ge4w": 0.0
+  }
+ },
+ "Uspanteko/test": {
+  "n": 633,
+  "n_ge4w": 337,
+  "same_glottocode_all": {
+   "n_choices": 12481,
+   "exact": 100.0,
+   "sim_ge_0_9": 100.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 100.0,
+   "exact_ge4w": 100.0
+  },
+  "same_glottocode_minus_heldout_ids": {
+   "n_choices": 11574,
+   "exact": 12.64,
+   "sim_ge_0_9": 13.74,
+   "near_only": 1.11,
+   "sim_ge_0_9_ge4w": 0.0,
+   "exact_ge4w": 0.0
+  },
+  "same_glottocode_non_sigmorphon": {
+   "n_choices": 0,
+   "exact": 0.0,
+   "sim_ge_0_9": 0.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 0.0,
+   "exact_ge4w": 0.0
+  },
+  "any_language_non_sigmorphon": {
+   "n_choices": 166455,
+   "exact": 0.32,
+   "sim_ge_0_9": 0.32,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 0.0,
+   "exact_ge4w": 0.0
+  }
+ },
+ "Gitksan/dev": {
+  "n": 42,
+  "n_ge4w": 41,
+  "same_glottocode_all": {
+   "n_choices": 243,
+   "exact": 100.0,
+   "sim_ge_0_9": 100.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 100.0,
+   "exact_ge4w": 100.0
+  },
+  "same_glottocode_minus_heldout_ids": {
+   "n_choices": 110,
+   "exact": 0.0,
+   "sim_ge_0_9": 0.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 0.0,
+   "exact_ge4w": 0.0
+  },
+  "same_glottocode_non_sigmorphon": {
+   "n_choices": 55,
+   "exact": 0.0,
+   "sim_ge_0_9": 0.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 0.0,
+   "exact_ge4w": 0.0
+  },
+  "any_language_non_sigmorphon": {
+   "n_choices": 166455,
+   "exact": 0.0,
+   "sim_ge_0_9": 0.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 0.0,
+   "exact_ge4w": 0.0
+  }
+ },
+ "Gitksan/test": {
+  "n": 37,
+  "n_ge4w": 31,
+  "same_glottocode_all": {
+   "n_choices": 243,
+   "exact": 100.0,
+   "sim_ge_0_9": 100.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 100.0,
+   "exact_ge4w": 100.0
+  },
+  "same_glottocode_minus_heldout_ids": {
+   "n_choices": 110,
+   "exact": 0.0,
+   "sim_ge_0_9": 0.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 0.0,
+   "exact_ge4w": 0.0
+  },
+  "same_glottocode_non_sigmorphon": {
+   "n_choices": 55,
+   "exact": 0.0,
+   "sim_ge_0_9": 0.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 0.0,
+   "exact_ge4w": 0.0
+  },
+  "any_language_non_sigmorphon": {
+   "n_choices": 166455,
+   "exact": 0.0,
+   "sim_ge_0_9": 0.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 0.0,
+   "exact_ge4w": 0.0
+  }
+ },
+ "Lezgi/dev": {
+  "n": 88,
+  "n_ge4w": 75,
+  "same_glottocode_all": {
+   "n_choices": 1281,
+   "exact": 100.0,
+   "sim_ge_0_9": 100.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 100.0,
+   "exact_ge4w": 100.0
+  },
+  "same_glottocode_minus_heldout_ids": {
+   "n_choices": 1096,
+   "exact": 36.36,
+   "sim_ge_0_9": 36.36,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 37.33,
+   "exact_ge4w": 37.33
+  },
+  "same_glottocode_non_sigmorphon": {
+   "n_choices": 5,
+   "exact": 0.0,
+   "sim_ge_0_9": 0.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 0.0,
+   "exact_ge4w": 0.0
+  },
+  "any_language_non_sigmorphon": {
+   "n_choices": 166455,
+   "exact": 0.0,
+   "sim_ge_0_9": 0.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 0.0,
+   "exact_ge4w": 0.0
+  }
+ },
+ "Lezgi/test": {
+  "n": 87,
+  "n_ge4w": 72,
+  "same_glottocode_all": {
+   "n_choices": 1281,
+   "exact": 100.0,
+   "sim_ge_0_9": 100.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 100.0,
+   "exact_ge4w": 100.0
+  },
+  "same_glottocode_minus_heldout_ids": {
+   "n_choices": 1096,
+   "exact": 37.93,
+   "sim_ge_0_9": 40.23,
+   "near_only": 2.3,
+   "sim_ge_0_9_ge4w": 37.5,
+   "exact_ge4w": 34.72
+  },
+  "same_glottocode_non_sigmorphon": {
+   "n_choices": 5,
+   "exact": 0.0,
+   "sim_ge_0_9": 0.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 0.0,
+   "exact_ge4w": 0.0
+  },
+  "any_language_non_sigmorphon": {
+   "n_choices": 166455,
+   "exact": 0.0,
+   "sim_ge_0_9": 0.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 0.0,
+   "exact_ge4w": 0.0
+  }
+ },
+ "Natugu/dev": {
+  "n": 99,
+  "n_ge4w": 91,
+  "same_glottocode_all": {
+   "n_choices": 1466,
+   "exact": 100.0,
+   "sim_ge_0_9": 100.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 100.0,
+   "exact_ge4w": 100.0
+  },
+  "same_glottocode_minus_heldout_ids": {
+   "n_choices": 1182,
+   "exact": 2.02,
+   "sim_ge_0_9": 2.02,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 0.0,
+   "exact_ge4w": 0.0
+  },
+  "same_glottocode_non_sigmorphon": {
+   "n_choices": 0,
+   "exact": 0.0,
+   "sim_ge_0_9": 0.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 0.0,
+   "exact_ge4w": 0.0
+  },
+  "any_language_non_sigmorphon": {
+   "n_choices": 166455,
+   "exact": 0.0,
+   "sim_ge_0_9": 0.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 0.0,
+   "exact_ge4w": 0.0
+  }
+ },
+ "Natugu/test": {
+  "n": 99,
+  "n_ge4w": 95,
+  "same_glottocode_all": {
+   "n_choices": 1466,
+   "exact": 100.0,
+   "sim_ge_0_9": 100.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 100.0,
+   "exact_ge4w": 100.0
+  },
+  "same_glottocode_minus_heldout_ids": {
+   "n_choices": 1182,
+   "exact": 0.0,
+   "sim_ge_0_9": 1.01,
+   "near_only": 1.01,
+   "sim_ge_0_9_ge4w": 0.0,
+   "exact_ge4w": 0.0
+  },
+  "same_glottocode_non_sigmorphon": {
+   "n_choices": 0,
+   "exact": 0.0,
+   "sim_ge_0_9": 0.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 0.0,
+   "exact_ge4w": 0.0
+  },
+  "any_language_non_sigmorphon": {
+   "n_choices": 166455,
+   "exact": 0.0,
+   "sim_ge_0_9": 0.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 0.0,
+   "exact_ge4w": 0.0
+  }
+ },
+ "Nyangbo/dev": {
+  "n": 263,
+  "n_ge4w": 147,
+  "same_glottocode_all": {
+   "n_choices": 1723,
+   "exact": 100.0,
+   "sim_ge_0_9": 100.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 100.0,
+   "exact_ge4w": 100.0
+  },
+  "same_glottocode_minus_heldout_ids": {
+   "n_choices": 1472,
+   "exact": 55.51,
+   "sim_ge_0_9": 55.89,
+   "near_only": 0.38,
+   "sim_ge_0_9_ge4w": 51.7,
+   "exact_ge4w": 51.02
+  },
+  "same_glottocode_non_sigmorphon": {
+   "n_choices": 0,
+   "exact": 0.0,
+   "sim_ge_0_9": 0.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 0.0,
+   "exact_ge4w": 0.0
+  },
+  "any_language_non_sigmorphon": {
+   "n_choices": 166455,
+   "exact": 0.38,
+   "sim_ge_0_9": 0.38,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 0.0,
+   "exact_ge4w": 0.0
+  }
+ },
+ "Nyangbo/test": {
+  "n": 263,
+  "n_ge4w": 149,
+  "same_glottocode_all": {
+   "n_choices": 1723,
+   "exact": 100.0,
+   "sim_ge_0_9": 100.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 100.0,
+   "exact_ge4w": 100.0
+  },
+  "same_glottocode_minus_heldout_ids": {
+   "n_choices": 1472,
+   "exact": 50.19,
+   "sim_ge_0_9": 52.85,
+   "near_only": 2.66,
+   "sim_ge_0_9_ge4w": 48.32,
+   "exact_ge4w": 45.64
+  },
+  "same_glottocode_non_sigmorphon": {
+   "n_choices": 0,
+   "exact": 0.0,
+   "sim_ge_0_9": 0.0,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 0.0,
+   "exact_ge4w": 0.0
+  },
+  "any_language_non_sigmorphon": {
+   "n_choices": 166455,
+   "exact": 0.38,
+   "sim_ge_0_9": 0.38,
+   "near_only": 0.0,
+   "sim_ge_0_9_ge4w": 0.0,
+   "exact_ge4w": 0.0
+  }
+ }
+}

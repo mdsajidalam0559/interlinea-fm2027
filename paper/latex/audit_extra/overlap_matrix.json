@@ -1,0 +1,1810 @@
+{
+ "matrix": {
+  "Arapaho": {
+   "train": {
+    "n": 39132,
+    "n_ge4w": 15334,
+    "T": 99.99,
+    "M": 99.83,
+    "G": 99.89,
+    "MG": 99.83,
+    "any": 100.0,
+    "T_samelang": 99.99,
+    "T_otherlang": 0.01,
+    "T_residual": 99.99,
+    "M_residual": 99.83,
+    "G_residual": 99.89,
+    "MG_residual": 99.83,
+    "counts": {
+     "T": 39130,
+     "T_samelang": 39130,
+     "T_residual": 39130,
+     "T_residual_ge4w": 15332,
+     "M": 39067,
+     "M_samelang": 39067,
+     "M_residual": 39067,
+     "M_residual_ge4w": 15305,
+     "G": 39090,
+     "G_samelang": 39090,
+     "G_residual": 39090,
+     "G_residual_ge4w": 15322,
+     "MG": 39067,
+     "MG_samelang": 39067,
+     "MG_residual": 39067,
+     "MG_residual_ge4w": 15305,
+     "any": 39132,
+     "G_otherlang": 1236,
+     "T_otherlang": 2,
+     "M_otherlang": 3
+    },
+    "by_source_seg": {
+     "T": {
+      "odin|seg=no": 0.01,
+      "odin|seg=yes": 0.01,
+      "sigmorphon_st|seg=no": 99.99,
+      "sigmorphon_st|seg=yes": 82.7
+     },
+     "M": {
+      "apics|seg=NA": 0.0,
+      "odin|seg=no": 0.01,
+      "odin|seg=yes": 0.01,
+      "sigmorphon_st|seg=no": 15.49,
+      "sigmorphon_st|seg=yes": 99.83
+     },
+     "G": {
+      "apics|seg=NA": 0.64,
+      "apics|seg=no": 0.01,
+      "apics|seg=yes": 0.01,
+      "imtvault|seg=NA": 1.45,
+      "odin|seg=no": 2.21,
+      "odin|seg=yes": 2.21,
+      "sigmorphon_st|seg=no": 99.89,
+      "sigmorphon_st|seg=yes": 99.89,
+      "uratyp|seg=NA": 0.04
+     }
+    },
+    "by_id_class": {
+     "T": {
+      "other": 0.01,
+      "st_dev": 7.29,
+      "st_test": 7.19,
+      "st_train": 99.99
+     },
+     "M": {
+      "other": 0.01,
+      "st_dev": 7.29,
+      "st_test": 7.18,
+      "st_train": 99.83
+     },
+     "G": {
+      "other": 3.02,
+      "st_dev": 7.39,
+      "st_test": 7.38,
+      "st_train": 99.89
+     },
+     "MG": {
+      "st_dev": 7.09,
+      "st_test": 6.98,
+      "st_train": 99.83
+     }
+    }
+   },
+   "dev": {
+    "n": 4892,
+    "n_ge4w": 1917,
+    "T": 100.0,
+    "M": 99.82,
+    "G": 99.84,
+    "MG": 99.82,
+    "any": 100.0,
+    "T_samelang": 100.0,
+    "T_otherlang": 0.02,
+    "T_residual": 12.78,
+    "M_residual": 12.61,
+    "G_residual": 12.59,
+    "MG_residual": 12.18,
+    "counts": {
+     "T": 4892,
+     "T_samelang": 4892,
+     "M": 4883,
+     "M_samelang": 4883,
+     "G": 4884,
+     "G_samelang": 4884,
+     "MG": 4883,
+     "MG_samelang": 4883,
+     "any": 4892,
+     "T_residual": 625,
+     "M_residual": 617,
+     "G_otherlang": 160,
+     "G_residual": 616,
+     "MG_residual": 596,
+     "T_residual_ge4w": 28,
+     "M_residual_ge4w": 24,
+     "G_residual_ge4w": 24,
+     "MG_residual_ge4w": 21,
+     "T_otherlang": 1,
+     "M_otherlang": 1
+    },
+    "by_source_seg": {
+     "T": {
+      "apics|seg=NA": 0.02,
+      "odin|seg=no": 0.02,
+      "odin|seg=yes": 0.02,
+      "sigmorphon_st|seg=no": 100.0,
+      "sigmorphon_st|seg=yes": 82.3
+     },
+     "M": {
+      "apics|seg=NA": 0.02,
+      "odin|seg=no": 0.02,
+      "odin|seg=yes": 0.02,
+      "sigmorphon_st|seg=no": 15.21,
+      "sigmorphon_st|seg=yes": 99.82
+     },
+     "G": {
+      "apics|seg=NA": 0.53,
+      "apics|seg=no": 0.02,
+      "apics|seg=yes": 0.02,
+      "imtvault|seg=NA": 1.53,
+      "odin|seg=no": 2.21,
+      "odin|seg=yes": 2.21,
+      "sigmorphon_st|seg=no": 99.84,
+      "sigmorphon_st|seg=yes": 99.84,
+      "uratyp|seg=NA": 0.02
+     }
+    },
+    "by_id_class": {
+     "T": {
+      "other": 0.02,
+      "st_dev": 100.0,
+      "st_test": 7.26,
+      "st_train": 12.78
+     },
+     "M": {
+      "other": 0.02,
+      "st_dev": 99.82,
+      "st_test": 7.26,
+      "st_train": 12.61
+     },
+     "G": {
+      "other": 3.15,
+      "st_dev": 99.84,
+      "st_test": 7.46,
+      "st_train": 12.61
+     },
+     "MG": {
+      "st_dev": 99.82,
+      "st_test": 7.07,
+      "st_train": 12.18
+     }
+    }
+   },
+   "test": {
+    "n": 4892,
+    "n_ge4w": 1938,
+    "T": 100.0,
+    "M": 99.94,
+    "G": 99.96,
+    "MG": 99.94,
+    "any": 100.0,
+    "T_samelang": 100.0,
+    "T_otherlang": 0.0,
+    "T_residual": 12.43,
+    "M_residual": 12.29,
+    "G_residual": 12.61,
+    "MG_residual": 11.96,
+    "counts": {
+     "T": 4892,
+     "T_samelang": 4892,
+     "M": 4889,
+     "M_samelang": 4889,
+     "G": 4890,
+     "G_samelang": 4890,
+     "MG": 4889,
+     "MG_samelang": 4889,
+     "any": 4892,
+     "T_residual": 608,
+     "M_residual": 601,
+     "G_residual": 617,
+     "MG_residual": 585,
+     "T_residual_ge4w": 30,
+     "M_residual_ge4w": 29,
+     "G_residual_ge4w": 29,
+     "MG_residual_ge4w": 28,
+     "G_otherlang": 166
+    },
+    "by_source_seg": {
+     "T": {
+      "sigmorphon_st|seg=no": 100.0,
+      "sigmorphon_st|seg=yes": 82.36
+     },
+     "M": {
+      "sigmorphon_st|seg=no": 14.66,
+      "sigmorphon_st|seg=yes": 99.94
+     },
+     "G": {
+      "apics|seg=NA": 0.86,
+      "apics|seg=no": 0.02,
+      "apics|seg=yes": 0.02,
+      "imtvault|seg=NA": 1.47,
+      "odin|seg=no": 2.29,
+      "odin|seg=yes": 2.29,
+      "sigmorphon_st|seg=no": 99.96,
+      "sigmorphon_st|seg=yes": 99.96,
+      "uratyp|seg=NA": 0.06
+     }
+    },
+    "by_id_class": {
+     "T": {
+      "st_dev": 7.48,
+      "st_test": 100.0,
+      "st_train": 12.43
+     },
+     "M": {
+      "st_dev": 7.46,
+      "st_test": 99.94,
+      "st_train": 12.29
+     },
+     "G": {
+      "other": 3.27,
+      "st_dev": 7.65,
+      "st_test": 99.96,
+      "st_train": 12.61
+     },
+     "MG": {
+      "st_dev": 7.3,
+      "st_test": 99.94,
+      "st_train": 11.96
+     }
+    }
+   }
+  },
+  "Tsez": {
+   "train": {
+    "n": 3558,
+    "n_ge4w": 3500,
+    "T": 100.0,
+    "M": 100.0,
+    "G": 100.0,
+    "MG": 100.0,
+    "any": 100.0,
+    "T_samelang": 100.0,
+    "T_otherlang": 0.0,
+    "T_residual": 100.0,
+    "M_residual": 100.0,
+    "G_residual": 100.0,
+    "MG_residual": 100.0,
+    "counts": {
+     "T": 3558,
+     "T_samelang": 3558,
+     "T_residual": 3558,
+     "T_residual_ge4w": 3500,
+     "M": 3558,
+     "M_samelang": 3558,
+     "M_residual": 3558,
+     "M_residual_ge4w": 3500,
+     "G": 3558,
+     "G_samelang": 3558,
+     "G_residual": 3558,
+     "G_residual_ge4w": 3500,
+     "MG": 3558,
+     "MG_samelang": 3558,
+     "MG_residual": 3558,
+     "MG_residual_ge4w": 3500,
+     "any": 3558
+    },
+    "by_source_seg": {
+     "T": {
+      "imtvault|seg=no": 0.03,
+      "imtvault|seg=yes": 0.03,
+      "sigmorphon_st|seg=no": 100.0,
+      "sigmorphon_st|seg=yes": 5.99
+     },
+     "M": {
+      "sigmorphon_st|seg=yes": 100.0
+     },
+     "G": {
+      "sigmorphon_st|seg=no": 100.0,
+      "sigmorphon_st|seg=yes": 100.0
+     }
+    },
+    "by_id_class": {
+     "T": {
+      "other": 0.03,
+      "st_dev": 0.39,
+      "st_test": 0.45,
+      "st_train": 100.0
+     },
+     "M": {
+      "st_dev": 0.39,
+      "st_test": 0.45,
+      "st_train": 100.0
+     },
+     "G": {
+      "st_dev": 0.39,
+      "st_test": 0.45,
+      "st_train": 100.0
+     },
+     "MG": {
+      "st_dev": 0.39,
+      "st_test": 0.45,
+      "st_train": 100.0
+     }
+    }
+   },
+   "dev": {
+    "n": 445,
+    "n_ge4w": 442,
+    "T": 100.0,
+    "M": 100.0,
+    "G": 100.0,
+    "MG": 100.0,
+    "any": 100.0,
+    "T_samelang": 100.0,
+    "T_otherlang": 0.0,
+    "T_residual": 0.45,
+    "M_residual": 0.22,
+    "G_residual": 0.22,
+    "MG_residual": 0.22,
+    "counts": {
+     "T": 445,
+     "T_samelang": 445,
+     "M": 445,
+     "M_samelang": 445,
+     "G": 445,
+     "G_samelang": 445,
+     "MG": 445,
+     "MG_samelang": 445,
+     "any": 445,
+     "T_residual": 2,
+     "T_residual_ge4w": 2,
+     "M_residual": 1,
+     "M_residual_ge4w": 1,
+     "G_residual": 1,
+     "G_residual_ge4w": 1,
+     "MG_residual": 1,
+     "MG_residual_ge4w": 1
+    },
+    "by_source_seg": {
+     "T": {
+      "sigmorphon_st|seg=no": 100.0,
+      "sigmorphon_st|seg=yes": 3.37
+     },
+     "M": {
+      "sigmorphon_st|seg=yes": 100.0
+     },
+     "G": {
+      "sigmorphon_st|seg=no": 100.0,
+      "sigmorphon_st|seg=yes": 100.0
+     }
+    },
+    "by_id_class": {
+     "T": {
+      "st_dev": 100.0,
+      "st_test": 0.45,
+      "st_train": 0.45
+     },
+     "M": {
+      "st_dev": 100.0,
+      "st_test": 0.22,
+      "st_train": 0.22
+     },
+     "G": {
+      "st_dev": 100.0,
+      "st_test": 0.22,
+      "st_train": 0.22
+     },
+     "MG": {
+      "st_dev": 100.0,
+      "st_test": 0.22,
+      "st_train": 0.22
+     }
+    }
+   },
+   "test": {
+    "n": 445,
+    "n_ge4w": 438,
+    "T": 100.0,
+    "M": 100.0,
+    "G": 100.0,
+    "MG": 100.0,
+    "any": 100.0,
+    "T_samelang": 100.0,
+    "T_otherlang": 0.0,
+    "T_residual": 0.67,
+    "M_residual": 0.67,
+    "G_residual": 0.67,
+    "MG_residual": 0.67,
+    "counts": {
+     "T": 445,
+     "T_samelang": 445,
+     "M": 445,
+     "M_samelang": 445,
+     "G": 445,
+     "G_samelang": 445,
+     "MG": 445,
+     "MG_samelang": 445,
+     "any": 445,
+     "T_residual": 3,
+     "M_residual": 3,
+     "G_residual": 3,
+     "MG_residual": 3,
+     "T_residual_ge4w": 2,
+     "M_residual_ge4w": 2,
+     "G_residual_ge4w": 2,
+     "MG_residual_ge4w": 2
+    },
+    "by_source_seg": {
+     "T": {
+      "sigmorphon_st|seg=no": 100.0,
+      "sigmorphon_st|seg=yes": 3.82
+     },
+     "M": {
+      "sigmorphon_st|seg=yes": 100.0
+     },
+     "G": {
+      "sigmorphon_st|seg=no": 100.0,
+      "sigmorphon_st|seg=yes": 100.0
+     }
+    },
+    "by_id_class": {
+     "T": {
+      "st_dev": 0.22,
+      "st_test": 100.0,
+      "st_train": 0.67
+     },
+     "M": {
+      "st_dev": 0.22,
+      "st_test": 100.0,
+      "st_train": 0.67
+     },
+     "G": {
+      "st_dev": 0.22,
+      "st_test": 100.0,
+      "st_train": 0.67
+     },
+     "MG": {
+      "st_dev": 0.22,
+      "st_test": 100.0,
+      "st_train": 0.67
+     }
+    }
+   }
+  },
+  "Uspanteko": {
+   "train": {
+    "n": 9774,
+    "n_ge4w": 5799,
+    "T": 100.0,
+    "M": 99.98,
+    "G": 99.98,
+    "MG": 99.98,
+    "any": 100.0,
+    "T_samelang": 100.0,
+    "T_otherlang": 0.16,
+    "T_residual": 100.0,
+    "M_residual": 99.98,
+    "G_residual": 99.98,
+    "MG_residual": 99.98,
+    "counts": {
+     "T": 9774,
+     "T_samelang": 9774,
+     "T_residual": 9774,
+     "T_residual_ge4w": 5799,
+     "M": 9772,
+     "M_samelang": 9772,
+     "M_residual": 9772,
+     "M_residual_ge4w": 5799,
+     "G": 9772,
+     "G_samelang": 9772,
+     "G_residual": 9772,
+     "G_residual_ge4w": 5799,
+     "MG": 9772,
+     "MG_samelang": 9772,
+     "MG_residual": 9772,
+     "MG_residual_ge4w": 5799,
+     "any": 9774,
+     "G_otherlang": 17,
+     "T_otherlang": 16,
+     "M_otherlang": 23
+    },
+    "by_source_seg": {
+     "T": {
+      "apics|seg=NA": 0.12,
+      "imtvault|seg=NA": 0.03,
+      "imtvault|seg=no": 0.01,
+      "imtvault|seg=yes": 0.01,
+      "odin|seg=no": 0.03,
+      "odin|seg=yes": 0.03,
+      "sigmorphon_st|seg=no": 100.0,
+      "sigmorphon_st|seg=yes": 60.5
+     },
+     "M": {
+      "apics|seg=NA": 0.17,
+      "imtvault|seg=NA": 0.05,
+      "imtvault|seg=no": 0.01,
+      "odin|seg=no": 0.05,
+      "odin|seg=yes": 0.03,
+      "sigmorphon_st|seg=no": 20.07,
+      "sigmorphon_st|seg=yes": 99.98
+     },
+     "G": {
+      "apics|seg=NA": 0.06,
+      "imtvault|seg=NA": 0.14,
+      "odin|seg=no": 0.05,
+      "odin|seg=yes": 0.05,
+      "sigmorphon_st|seg=no": 99.98,
+      "sigmorphon_st|seg=yes": 99.98
+     }
+    },
+    "by_id_class": {
+     "T": {
+      "other": 0.15,
+      "st_dev": 6.58,
+      "st_test": 6.76,
+      "st_train": 100.0
+     },
+     "M": {
+      "other": 0.23,
+      "st_dev": 7.34,
+      "st_test": 7.55,
+      "st_train": 99.98
+     },
+     "G": {
+      "other": 0.15,
+      "st_dev": 7.62,
+      "st_test": 7.88,
+      "st_train": 99.98
+     },
+     "MG": {
+      "st_dev": 7.02,
+      "st_test": 7.32,
+      "st_train": 99.98
+     }
+    }
+   },
+   "dev": {
+    "n": 232,
+    "n_ge4w": 124,
+    "T": 100.0,
+    "M": 100.0,
+    "G": 100.0,
+    "MG": 100.0,
+    "any": 100.0,
+    "T_samelang": 100.0,
+    "T_otherlang": 0.86,
+    "T_residual": 28.88,
+    "M_residual": 28.88,
+    "G_residual": 28.88,
+    "MG_residual": 28.02,
+    "counts": {
+     "T": 232,
+     "T_samelang": 232,
+     "M": 232,
+     "M_samelang": 232,
+     "G": 232,
+     "G_samelang": 232,
+     "MG": 232,
+     "MG_samelang": 232,
+     "any": 232,
+     "T_residual": 67,
+     "M_residual": 67,
+     "G_residual": 67,
+     "MG_residual": 65,
+     "T_residual_ge4w": 1,
+     "M_residual_ge4w": 1,
+     "T_otherlang": 2,
+     "M_otherlang": 2,
+     "G_otherlang": 1
+    },
+    "by_source_seg": {
+     "T": {
+      "apics|seg=NA": 0.43,
+      "imtvault|seg=NA": 0.43,
+      "odin|seg=no": 0.43,
+      "odin|seg=yes": 0.43,
+      "sigmorphon_st|seg=no": 100.0,
+      "sigmorphon_st|seg=yes": 85.34
+     },
+     "M": {
+      "apics|seg=NA": 0.43,
+      "imtvault|seg=NA": 0.43,
+      "odin|seg=no": 0.43,
+      "odin|seg=yes": 0.43,
+      "sigmorphon_st|seg=no": 34.48,
+      "sigmorphon_st|seg=yes": 100.0
+     },
+     "G": {
+      "imtvault|seg=NA": 0.43,
+      "sigmorphon_st|seg=no": 100.0,
+      "sigmorphon_st|seg=yes": 100.0
+     }
+    },
+    "by_id_class": {
+     "T": {
+      "other": 0.86,
+      "st_dev": 100.0,
+      "st_test": 24.57,
+      "st_train": 28.88
+     },
+     "M": {
+      "other": 0.86,
+      "st_dev": 100.0,
+      "st_test": 24.57,
+      "st_train": 28.88
+     },
+     "G": {
+      "other": 0.43,
+      "st_dev": 100.0,
+      "st_test": 25.86,
+      "st_train": 28.88
+     },
+     "MG": {
+      "st_dev": 100.0,
+      "st_test": 23.71,
+      "st_train": 28.02
+     }
+    }
+   },
+   "test": {
+    "n": 633,
+    "n_ge4w": 337,
+    "T": 100.0,
+    "M": 100.0,
+    "G": 100.0,
+    "MG": 100.0,
+    "any": 100.0,
+    "T_samelang": 100.0,
+    "T_otherlang": 0.32,
+    "T_residual": 12.64,
+    "M_residual": 12.8,
+    "G_residual": 13.9,
+    "MG_residual": 12.32,
+    "counts": {
+     "T": 633,
+     "T_samelang": 633,
+     "M": 633,
+     "M_samelang": 633,
+     "G": 633,
+     "G_samelang": 633,
+     "MG": 633,
+     "MG_samelang": 633,
+     "any": 633,
+     "T_residual": 80,
+     "M_residual": 81,
+     "G_residual": 88,
+     "MG_residual": 78,
+     "T_otherlang": 2,
+     "M_otherlang": 2,
+     "G_otherlang": 2
+    },
+    "by_source_seg": {
+     "T": {
+      "apics|seg=NA": 0.16,
+      "imtvault|seg=NA": 0.32,
+      "odin|seg=no": 0.16,
+      "odin|seg=yes": 0.16,
+      "sigmorphon_st|seg=no": 100.0,
+      "sigmorphon_st|seg=yes": 68.72
+     },
+     "M": {
+      "apics|seg=NA": 0.16,
+      "imtvault|seg=NA": 0.32,
+      "odin|seg=no": 0.16,
+      "odin|seg=yes": 0.16,
+      "sigmorphon_st|seg=no": 21.01,
+      "sigmorphon_st|seg=yes": 100.0
+     },
+     "G": {
+      "apics|seg=NA": 0.16,
+      "imtvault|seg=NA": 0.16,
+      "sigmorphon_st|seg=no": 100.0,
+      "sigmorphon_st|seg=yes": 100.0
+     }
+    },
+    "by_id_class": {
+     "T": {
+      "other": 0.32,
+      "st_dev": 9.79,
+      "st_test": 100.0,
+      "st_train": 12.64
+     },
+     "M": {
+      "other": 0.32,
+      "st_dev": 9.79,
+      "st_test": 100.0,
+      "st_train": 12.8
+     },
+     "G": {
+      "other": 0.32,
+      "st_dev": 9.79,
+      "st_test": 100.0,
+      "st_train": 13.9
+     },
+     "MG": {
+      "st_dev": 9.16,
+      "st_test": 100.0,
+      "st_train": 12.32
+     }
+    }
+   }
+  },
+  "Gitksan": {
+   "train": {
+    "n": 31,
+    "n_ge4w": 30,
+    "T": 100.0,
+    "M": 100.0,
+    "G": 100.0,
+    "MG": 100.0,
+    "any": 100.0,
+    "T_samelang": 100.0,
+    "T_otherlang": 0.0,
+    "T_residual": 100.0,
+    "M_residual": 100.0,
+    "G_residual": 100.0,
+    "MG_residual": 100.0,
+    "counts": {
+     "T": 31,
+     "T_samelang": 31,
+     "T_residual": 31,
+     "T_residual_ge4w": 30,
+     "M": 31,
+     "M_samelang": 31,
+     "M_residual": 31,
+     "M_residual_ge4w": 30,
+     "G": 31,
+     "G_samelang": 31,
+     "G_residual": 31,
+     "G_residual_ge4w": 30,
+     "MG": 31,
+     "MG_samelang": 31,
+     "MG_residual": 31,
+     "MG_residual_ge4w": 30,
+     "any": 31
+    },
+    "by_source_seg": {
+     "T": {
+      "sigmorphon_st|seg=no": 100.0,
+      "sigmorphon_st|seg=yes": 22.58
+     },
+     "M": {
+      "sigmorphon_st|seg=yes": 100.0
+     },
+     "G": {
+      "sigmorphon_st|seg=no": 100.0,
+      "sigmorphon_st|seg=yes": 100.0
+     }
+    },
+    "by_id_class": {
+     "T": {
+      "st_train": 100.0
+     },
+     "M": {
+      "st_train": 100.0
+     },
+     "G": {
+      "st_train": 100.0
+     },
+     "MG": {
+      "st_train": 100.0
+     }
+    }
+   },
+   "dev": {
+    "n": 42,
+    "n_ge4w": 41,
+    "T": 100.0,
+    "M": 100.0,
+    "G": 100.0,
+    "MG": 100.0,
+    "any": 100.0,
+    "T_samelang": 100.0,
+    "T_otherlang": 0.0,
+    "T_residual": 0.0,
+    "M_residual": 0.0,
+    "G_residual": 0.0,
+    "MG_residual": 0.0,
+    "counts": {
+     "T": 42,
+     "T_samelang": 42,
+     "M": 42,
+     "M_samelang": 42,
+     "G": 42,
+     "G_samelang": 42,
+     "MG": 42,
+     "MG_samelang": 42,
+     "any": 42
+    },
+    "by_source_seg": {
+     "T": {
+      "sigmorphon_st|seg=no": 100.0,
+      "sigmorphon_st|seg=yes": 30.95
+     },
+     "M": {
+      "sigmorphon_st|seg=yes": 100.0
+     },
+     "G": {
+      "sigmorphon_st|seg=no": 100.0,
+      "sigmorphon_st|seg=yes": 100.0
+     }
+    },
+    "by_id_class": {
+     "T": {
+      "st_dev": 100.0
+     },
+     "M": {
+      "st_dev": 100.0
+     },
+     "G": {
+      "st_dev": 100.0
+     },
+     "MG": {
+      "st_dev": 100.0
+     }
+    }
+   },
+   "test": {
+    "n": 37,
+    "n_ge4w": 31,
+    "T": 100.0,
+    "M": 100.0,
+    "G": 100.0,
+    "MG": 100.0,
+    "any": 100.0,
+    "T_samelang": 100.0,
+    "T_otherlang": 0.0,
+    "T_residual": 0.0,
+    "M_residual": 0.0,
+    "G_residual": 0.0,
+    "MG_residual": 0.0,
+    "counts": {
+     "T": 37,
+     "T_samelang": 37,
+     "M": 37,
+     "M_samelang": 37,
+     "G": 37,
+     "G_samelang": 37,
+     "MG": 37,
+     "MG_samelang": 37,
+     "any": 37
+    },
+    "by_source_seg": {
+     "T": {
+      "sigmorphon_st|seg=no": 100.0,
+      "sigmorphon_st|seg=yes": 32.43
+     },
+     "M": {
+      "sigmorphon_st|seg=no": 2.7,
+      "sigmorphon_st|seg=yes": 100.0
+     },
+     "G": {
+      "sigmorphon_st|seg=no": 100.0,
+      "sigmorphon_st|seg=yes": 100.0
+     }
+    },
+    "by_id_class": {
+     "T": {
+      "st_test": 100.0
+     },
+     "M": {
+      "st_test": 100.0
+     },
+     "G": {
+      "st_test": 100.0
+     },
+     "MG": {
+      "st_test": 100.0
+     }
+    }
+   }
+  },
+  "Lezgi": {
+   "train": {
+    "n": 701,
+    "n_ge4w": 656,
+    "T": 100.0,
+    "M": 94.29,
+    "G": 100.0,
+    "MG": 94.29,
+    "any": 100.0,
+    "T_samelang": 100.0,
+    "T_otherlang": 0.0,
+    "T_residual": 100.0,
+    "M_residual": 94.29,
+    "G_residual": 100.0,
+    "MG_residual": 94.29,
+    "counts": {
+     "T": 701,
+     "T_samelang": 701,
+     "T_residual": 701,
+     "T_residual_ge4w": 656,
+     "M": 661,
+     "M_samelang": 661,
+     "M_residual": 661,
+     "M_residual_ge4w": 620,
+     "G": 701,
+     "G_samelang": 701,
+     "G_residual": 701,
+     "G_residual_ge4w": 656,
+     "MG": 661,
+     "MG_samelang": 661,
+     "MG_residual": 661,
+     "MG_residual_ge4w": 620,
+     "any": 701,
+     "G_otherlang": 2
+    },
+    "by_source_seg": {
+     "T": {
+      "sigmorphon_st|seg=no": 100.0,
+      "sigmorphon_st|seg=yes": 15.69
+     },
+     "M": {
+      "sigmorphon_st|seg=no": 3.99,
+      "sigmorphon_st|seg=yes": 94.29
+     },
+     "G": {
+      "apics|seg=NA": 0.14,
+      "imtvault|seg=NA": 0.14,
+      "odin|seg=no": 0.14,
+      "odin|seg=yes": 0.14,
+      "sigmorphon_st|seg=no": 100.0,
+      "sigmorphon_st|seg=yes": 100.0
+     }
+    },
+    "by_id_class": {
+     "T": {
+      "st_dev": 4.56,
+      "st_test": 5.14,
+      "st_train": 100.0
+     },
+     "M": {
+      "st_dev": 4.42,
+      "st_test": 3.99,
+      "st_train": 94.29
+     },
+     "G": {
+      "other": 0.29,
+      "st_dev": 4.71,
+      "st_test": 4.71,
+      "st_train": 100.0
+     },
+     "MG": {
+      "st_dev": 4.42,
+      "st_test": 3.85,
+      "st_train": 94.29
+     }
+    }
+   },
+   "dev": {
+    "n": 88,
+    "n_ge4w": 81,
+    "T": 100.0,
+    "M": 92.05,
+    "G": 100.0,
+    "MG": 92.05,
+    "any": 100.0,
+    "T_samelang": 100.0,
+    "T_otherlang": 0.0,
+    "T_residual": 36.36,
+    "M_residual": 35.23,
+    "G_residual": 36.36,
+    "MG_residual": 35.23,
+    "counts": {
+     "T": 88,
+     "T_samelang": 88,
+     "T_residual": 32,
+     "T_residual_ge4w": 30,
+     "M": 81,
+     "M_samelang": 81,
+     "M_residual": 31,
+     "M_residual_ge4w": 29,
+     "G": 88,
+     "G_samelang": 88,
+     "G_residual": 32,
+     "G_residual_ge4w": 30,
+     "MG": 81,
+     "MG_samelang": 81,
+     "MG_residual": 31,
+     "MG_residual_ge4w": 29,
+     "any": 88,
+     "G_otherlang": 1
+    },
+    "by_source_seg": {
+     "T": {
+      "sigmorphon_st|seg=no": 100.0,
+      "sigmorphon_st|seg=yes": 25.0
+     },
+     "M": {
+      "sigmorphon_st|seg=no": 11.36,
+      "sigmorphon_st|seg=yes": 92.05
+     },
+     "G": {
+      "apics|seg=NA": 1.14,
+      "sigmorphon_st|seg=no": 100.0,
+      "sigmorphon_st|seg=yes": 100.0
+     }
+    },
+    "by_id_class": {
+     "T": {
+      "st_dev": 100.0,
+      "st_test": 3.41,
+      "st_train": 36.36
+     },
+     "M": {
+      "st_dev": 92.05,
+      "st_test": 3.41,
+      "st_train": 35.23
+     },
+     "G": {
+      "other": 1.14,
+      "st_dev": 100.0,
+      "st_test": 3.41,
+      "st_train": 36.36
+     },
+     "MG": {
+      "st_dev": 92.05,
+      "st_test": 3.41,
+      "st_train": 35.23
+     }
+    }
+   },
+   "test": {
+    "n": 87,
+    "n_ge4w": 80,
+    "T": 100.0,
+    "M": 93.1,
+    "G": 100.0,
+    "MG": 93.1,
+    "any": 100.0,
+    "T_samelang": 100.0,
+    "T_otherlang": 0.0,
+    "T_residual": 37.93,
+    "M_residual": 32.18,
+    "G_residual": 36.78,
+    "MG_residual": 31.03,
+    "counts": {
+     "T": 87,
+     "T_samelang": 87,
+     "T_residual": 33,
+     "T_residual_ge4w": 31,
+     "M": 81,
+     "M_samelang": 81,
+     "M_residual": 28,
+     "M_residual_ge4w": 27,
+     "G": 87,
+     "G_samelang": 87,
+     "G_residual": 32,
+     "G_residual_ge4w": 30,
+     "MG": 81,
+     "MG_samelang": 81,
+     "MG_residual": 27,
+     "MG_residual_ge4w": 26,
+     "any": 87
+    },
+    "by_source_seg": {
+     "T": {
+      "sigmorphon_st|seg=no": 100.0,
+      "sigmorphon_st|seg=yes": 17.24
+     },
+     "M": {
+      "sigmorphon_st|seg=no": 5.75,
+      "sigmorphon_st|seg=yes": 93.1
+     },
+     "G": {
+      "sigmorphon_st|seg=no": 100.0,
+      "sigmorphon_st|seg=yes": 100.0
+     }
+    },
+    "by_id_class": {
+     "T": {
+      "st_dev": 3.45,
+      "st_test": 100.0,
+      "st_train": 37.93
+     },
+     "M": {
+      "st_dev": 3.45,
+      "st_test": 93.1,
+      "st_train": 32.18
+     },
+     "G": {
+      "st_dev": 3.45,
+      "st_test": 100.0,
+      "st_train": 36.78
+     },
+     "MG": {
+      "st_dev": 3.45,
+      "st_test": 93.1,
+      "st_train": 31.03
+     }
+    }
+   }
+  },
+  "Natugu": {
+   "train": {
+    "n": 791,
+    "n_ge4w": 771,
+    "T": 100.0,
+    "M": 100.0,
+    "G": 100.0,
+    "MG": 100.0,
+    "any": 100.0,
+    "T_samelang": 100.0,
+    "T_otherlang": 0.0,
+    "T_residual": 100.0,
+    "M_residual": 100.0,
+    "G_residual": 100.0,
+    "MG_residual": 100.0,
+    "counts": {
+     "T": 791,
+     "T_samelang": 791,
+     "T_residual": 791,
+     "T_residual_ge4w": 771,
+     "M": 791,
+     "M_samelang": 791,
+     "M_residual": 791,
+     "M_residual_ge4w": 771,
+     "G": 791,
+     "G_samelang": 791,
+     "G_residual": 791,
+     "G_residual_ge4w": 771,
+     "MG": 791,
+     "MG_samelang": 791,
+     "MG_residual": 791,
+     "MG_residual_ge4w": 771,
+     "any": 791
+    },
+    "by_source_seg": {
+     "T": {
+      "sigmorphon_st|seg=no": 100.0,
+      "sigmorphon_st|seg=yes": 50.19
+     },
+     "M": {
+      "sigmorphon_st|seg=no": 2.91,
+      "sigmorphon_st|seg=yes": 100.0
+     },
+     "G": {
+      "sigmorphon_st|seg=no": 100.0,
+      "sigmorphon_st|seg=yes": 100.0
+     }
+    },
+    "by_id_class": {
+     "T": {
+      "st_dev": 0.25,
+      "st_train": 100.0
+     },
+     "M": {
+      "st_dev": 0.25,
+      "st_train": 100.0
+     },
+     "G": {
+      "st_dev": 0.25,
+      "st_train": 100.0
+     },
+     "MG": {
+      "st_dev": 0.25,
+      "st_train": 100.0
+     }
+    }
+   },
+   "dev": {
+    "n": 99,
+    "n_ge4w": 94,
+    "T": 100.0,
+    "M": 100.0,
+    "G": 100.0,
+    "MG": 100.0,
+    "any": 100.0,
+    "T_samelang": 100.0,
+    "T_otherlang": 0.0,
+    "T_residual": 2.02,
+    "M_residual": 2.02,
+    "G_residual": 2.02,
+    "MG_residual": 2.02,
+    "counts": {
+     "T": 99,
+     "T_samelang": 99,
+     "M": 99,
+     "M_samelang": 99,
+     "G": 99,
+     "G_samelang": 99,
+     "MG": 99,
+     "MG_samelang": 99,
+     "any": 99,
+     "T_residual": 2,
+     "M_residual": 2,
+     "G_residual": 2,
+     "MG_residual": 2
+    },
+    "by_source_seg": {
+     "T": {
+      "sigmorphon_st|seg=no": 100.0,
+      "sigmorphon_st|seg=yes": 54.55
+     },
+     "M": {
+      "sigmorphon_st|seg=no": 3.03,
+      "sigmorphon_st|seg=yes": 100.0
+     },
+     "G": {
+      "sigmorphon_st|seg=no": 100.0,
+      "sigmorphon_st|seg=yes": 100.0
+     }
+    },
+    "by_id_class": {
+     "T": {
+      "st_dev": 100.0,
+      "st_train": 2.02
+     },
+     "M": {
+      "st_dev": 100.0,
+      "st_train": 2.02
+     },
+     "G": {
+      "st_dev": 100.0,
+      "st_train": 2.02
+     },
+     "MG": {
+      "st_dev": 100.0,
+      "st_train": 2.02
+     }
+    }
+   },
+   "test": {
+    "n": 99,
+    "n_ge4w": 96,
+    "T": 100.0,
+    "M": 100.0,
+    "G": 100.0,
+    "MG": 100.0,
+    "any": 100.0,
+    "T_samelang": 100.0,
+    "T_otherlang": 0.0,
+    "T_residual": 0.0,
+    "M_residual": 0.0,
+    "G_residual": 0.0,
+    "MG_residual": 0.0,
+    "counts": {
+     "T": 99,
+     "T_samelang": 99,
+     "M": 99,
+     "M_samelang": 99,
+     "G": 99,
+     "G_samelang": 99,
+     "MG": 99,
+     "MG_samelang": 99,
+     "any": 99
+    },
+    "by_source_seg": {
+     "T": {
+      "sigmorphon_st|seg=no": 100.0,
+      "sigmorphon_st|seg=yes": 55.56
+     },
+     "M": {
+      "sigmorphon_st|seg=no": 1.01,
+      "sigmorphon_st|seg=yes": 100.0
+     },
+     "G": {
+      "sigmorphon_st|seg=no": 100.0,
+      "sigmorphon_st|seg=yes": 100.0
+     }
+    },
+    "by_id_class": {
+     "T": {
+      "st_test": 100.0
+     },
+     "M": {
+      "st_test": 100.0
+     },
+     "G": {
+      "st_test": 100.0
+     },
+     "MG": {
+      "st_test": 100.0
+     }
+    }
+   }
+  },
+  "Nyangbo": {
+   "train": {
+    "n": 2100,
+    "n_ge4w": 1258,
+    "T": 100.0,
+    "M": 99.05,
+    "G": 99.05,
+    "MG": 99.05,
+    "any": 100.0,
+    "T_samelang": 100.0,
+    "T_otherlang": 0.81,
+    "T_residual": 100.0,
+    "M_residual": 99.05,
+    "G_residual": 99.05,
+    "MG_residual": 99.05,
+    "counts": {
+     "T": 2100,
+     "T_samelang": 2100,
+     "T_residual": 2100,
+     "M": 2080,
+     "M_samelang": 2080,
+     "M_residual": 2080,
+     "G": 2080,
+     "G_samelang": 2080,
+     "G_residual": 2080,
+     "MG": 2080,
+     "MG_samelang": 2080,
+     "MG_residual": 2080,
+     "any": 2100,
+     "T_residual_ge4w": 1258,
+     "M_residual_ge4w": 1248,
+     "G_residual_ge4w": 1248,
+     "MG_residual_ge4w": 1248,
+     "T_otherlang": 17,
+     "M_otherlang": 16,
+     "G_otherlang": 60
+    },
+    "by_source_seg": {
+     "T": {
+      "apics|seg=NA": 0.24,
+      "imtvault|seg=NA": 0.05,
+      "odin|seg=no": 0.1,
+      "odin|seg=yes": 0.1,
+      "sigmorphon_st|seg=no": 99.76,
+      "sigmorphon_st|seg=yes": 94.95
+     },
+     "M": {
+      "apics|seg=NA": 0.24,
+      "odin|seg=no": 0.05,
+      "sigmorphon_st|seg=no": 9.14,
+      "sigmorphon_st|seg=yes": 99.05
+     },
+     "G": {
+      "apics|seg=NA": 0.48,
+      "imtvault|seg=NA": 1.9,
+      "odin|seg=no": 0.86,
+      "odin|seg=yes": 0.86,
+      "sigmorphon_st|seg=no": 99.05,
+      "sigmorphon_st|seg=yes": 99.05,
+      "uratyp|seg=NA": 0.29
+     }
+    },
+    "by_id_class": {
+     "T": {
+      "other": 0.33,
+      "st_dev": 13.95,
+      "st_test": 11.9,
+      "st_train": 100.0
+     },
+     "M": {
+      "other": 0.29,
+      "st_dev": 13.9,
+      "st_test": 12.05,
+      "st_train": 99.05
+     },
+     "G": {
+      "other": 2.33,
+      "st_dev": 13.33,
+      "st_test": 12.19,
+      "st_train": 99.05
+     },
+     "MG": {
+      "st_dev": 13.0,
+      "st_test": 11.43,
+      "st_train": 99.05
+     }
+    }
+   },
+   "dev": {
+    "n": 263,
+    "n_ge4w": 147,
+    "T": 100.0,
+    "M": 98.1,
+    "G": 98.1,
+    "MG": 98.1,
+    "any": 100.0,
+    "T_samelang": 100.0,
+    "T_otherlang": 0.76,
+    "T_residual": 55.51,
+    "M_residual": 54.37,
+    "G_residual": 52.09,
+    "MG_residual": 51.71,
+    "counts": {
+     "T": 263,
+     "T_samelang": 263,
+     "T_residual": 146,
+     "M": 258,
+     "M_samelang": 258,
+     "M_residual": 143,
+     "G": 258,
+     "G_samelang": 258,
+     "G_residual": 137,
+     "MG": 258,
+     "MG_samelang": 258,
+     "MG_residual": 136,
+     "any": 263,
+     "T_residual_ge4w": 75,
+     "M_residual_ge4w": 73,
+     "G_residual_ge4w": 71,
+     "MG_residual_ge4w": 71,
+     "G_otherlang": 6,
+     "T_otherlang": 2,
+     "M_otherlang": 2
+    },
+    "by_source_seg": {
+     "T": {
+      "apics|seg=NA": 0.38,
+      "sigmorphon_st|seg=no": 99.62,
+      "sigmorphon_st|seg=yes": 92.78
+     },
+     "M": {
+      "apics|seg=NA": 0.38,
+      "sigmorphon_st|seg=no": 7.98,
+      "sigmorphon_st|seg=yes": 98.1
+     },
+     "G": {
+      "apics|seg=NA": 1.14,
+      "imtvault|seg=NA": 0.76,
+      "odin|seg=no": 0.38,
+      "odin|seg=yes": 0.38,
+      "sigmorphon_st|seg=no": 98.1,
+      "sigmorphon_st|seg=yes": 98.1,
+      "uratyp|seg=NA": 0.38
+     }
+    },
+    "by_id_class": {
+     "T": {
+      "other": 0.38,
+      "st_dev": 100.0,
+      "st_test": 12.17,
+      "st_train": 55.51
+     },
+     "M": {
+      "other": 0.38,
+      "st_dev": 98.1,
+      "st_test": 11.79,
+      "st_train": 54.37
+     },
+     "G": {
+      "other": 1.9,
+      "st_dev": 98.1,
+      "st_test": 10.65,
+      "st_train": 52.09
+     },
+     "MG": {
+      "st_dev": 98.1,
+      "st_test": 10.65,
+      "st_train": 51.71
+     }
+    }
+   },
+   "test": {
+    "n": 263,
+    "n_ge4w": 149,
+    "T": 100.0,
+    "M": 99.62,
+    "G": 99.62,
+    "MG": 99.62,
+    "any": 100.0,
+    "T_samelang": 100.0,
+    "T_otherlang": 0.76,
+    "T_residual": 50.19,
+    "M_residual": 50.19,
+    "G_residual": 49.43,
+    "MG_residual": 48.67,
+    "counts": {
+     "T": 263,
+     "T_samelang": 263,
+     "M": 262,
+     "M_samelang": 262,
+     "G": 262,
+     "G_samelang": 262,
+     "MG": 262,
+     "MG_samelang": 262,
+     "any": 263,
+     "T_residual": 132,
+     "T_residual_ge4w": 68,
+     "M_residual": 132,
+     "M_residual_ge4w": 67,
+     "G_residual": 130,
+     "G_residual_ge4w": 66,
+     "MG_residual": 128,
+     "MG_residual_ge4w": 65,
+     "T_otherlang": 2,
+     "M_otherlang": 2,
+     "G_otherlang": 8
+    },
+    "by_source_seg": {
+     "T": {
+      "odin|seg=no": 0.38,
+      "odin|seg=yes": 0.38,
+      "sigmorphon_st|seg=no": 100.0,
+      "sigmorphon_st|seg=yes": 96.58
+     },
+     "M": {
+      "odin|seg=no": 0.38,
+      "sigmorphon_st|seg=no": 9.89,
+      "sigmorphon_st|seg=yes": 99.62
+     },
+     "G": {
+      "apics|seg=NA": 0.38,
+      "imtvault|seg=NA": 2.66,
+      "odin|seg=no": 0.38,
+      "odin|seg=yes": 0.38,
+      "sigmorphon_st|seg=no": 99.62,
+      "sigmorphon_st|seg=yes": 99.62,
+      "uratyp|seg=NA": 0.38
+     }
+    },
+    "by_id_class": {
+     "T": {
+      "other": 0.38,
+      "st_dev": 13.31,
+      "st_test": 100.0,
+      "st_train": 50.19
+     },
+     "M": {
+      "other": 0.38,
+      "st_dev": 12.93,
+      "st_test": 99.62,
+      "st_train": 50.19
+     },
+     "G": {
+      "other": 2.66,
+      "st_dev": 12.55,
+      "st_test": 99.62,
+      "st_train": 49.43
+     },
+     "MG": {
+      "st_dev": 12.55,
+      "st_test": 99.62,
+      "st_train": 48.67
+     }
+    }
+   }
+  }
+ },
+ "leak_rows": {
+  "Arapaho": {
+   "glottocode": "arap1274",
+   "rows_total": 97836,
+   "rows_by_source": {
+    "sigmorphon_st": 97832,
+    "imtvault": 4
+   },
+   "rows_by_id_class": {
+    "st_train": 78264,
+    "st_dev": 9784,
+    "st_test": 9784,
+    "other": 4
+   },
+   "rows_heldout_by_id": 19568,
+   "rows_heldout_by_content": 26353,
+   "rows_heldout_by_content_not_by_id": 6797,
+   "rows_heldout_by_content_not_by_id_by_source": {
+    "sigmorphon_st": 6797
+   },
+   "rows_heldout_by_id_not_by_content": 12,
+   "pct_rows_heldout": 26.95
+  },
+  "Tsez": {
+   "glottocode": "dido1241",
+   "rows_total": 9101,
+   "rows_by_source": {
+    "sigmorphon_st": 8896,
+    "odin": 136,
+    "imtvault": 69
+   },
+   "rows_by_id_class": {
+    "st_train": 7116,
+    "st_dev": 890,
+    "st_test": 890,
+    "other": 205
+   },
+   "rows_heldout_by_id": 1780,
+   "rows_heldout_by_content": 1812,
+   "rows_heldout_by_content_not_by_id": 32,
+   "rows_heldout_by_content_not_by_id_by_source": {
+    "sigmorphon_st": 32
+   },
+   "rows_heldout_by_id_not_by_content": 0,
+   "pct_rows_heldout": 19.91
+  },
+  "Uspanteko": {
+   "glottocode": "uspa1245",
+   "rows_total": 21278,
+   "rows_by_source": {
+    "sigmorphon_st": 21278
+   },
+   "rows_by_id_class": {
+    "st_train": 19548,
+    "st_test": 1266,
+    "st_dev": 464
+   },
+   "rows_heldout_by_id": 1730,
+   "rows_heldout_by_content": 3204,
+   "rows_heldout_by_content_not_by_id": 1474,
+   "rows_heldout_by_content_not_by_id_by_source": {
+    "sigmorphon_st": 1474
+   },
+   "rows_heldout_by_id_not_by_content": 0,
+   "pct_rows_heldout": 15.06
+  },
+  "Gitksan": {
+   "glottocode": "gitx1241",
+   "rows_total": 321,
+   "rows_by_source": {
+    "sigmorphon_st": 220,
+    "imtvault": 101
+   },
+   "rows_by_id_class": {
+    "other": 101,
+    "st_dev": 84,
+    "st_test": 74,
+    "st_train": 62
+   },
+   "rows_heldout_by_id": 158,
+   "rows_heldout_by_content": 158,
+   "rows_heldout_by_content_not_by_id": 0,
+   "rows_heldout_by_content_not_by_id_by_source": {},
+   "rows_heldout_by_id_not_by_content": 0,
+   "pct_rows_heldout": 49.22
+  },
+  "Lezgi": {
+   "glottocode": "lezg1247",
+   "rows_total": 1761,
+   "rows_by_source": {
+    "sigmorphon_st": 1752,
+    "imtvault": 9
+   },
+   "rows_by_id_class": {
+    "st_train": 1402,
+    "st_dev": 176,
+    "st_test": 174,
+    "other": 9
+   },
+   "rows_heldout_by_id": 350,
+   "rows_heldout_by_content": 466,
+   "rows_heldout_by_content_not_by_id": 129,
+   "rows_heldout_by_content_not_by_id_by_source": {
+    "sigmorphon_st": 129
+   },
+   "rows_heldout_by_id_not_by_content": 13,
+   "pct_rows_heldout": 27.2
+  },
+  "Natugu": {
+   "glottocode": "natu1246",
+   "rows_total": 1978,
+   "rows_by_source": {
+    "sigmorphon_st": 1978
+   },
+   "rows_by_id_class": {
+    "st_train": 1582,
+    "st_dev": 198,
+    "st_test": 198
+   },
+   "rows_heldout_by_id": 396,
+   "rows_heldout_by_content": 400,
+   "rows_heldout_by_content_not_by_id": 4,
+   "rows_heldout_by_content_not_by_id_by_source": {
+    "sigmorphon_st": 4
+   },
+   "rows_heldout_by_id_not_by_content": 0,
+   "pct_rows_heldout": 20.22
+  },
+  "Nyangbo": {
+   "glottocode": "nyan1302",
+   "rows_total": 5252,
+   "rows_by_source": {
+    "sigmorphon_st": 5252
+   },
+   "rows_by_id_class": {
+    "st_train": 4200,
+    "st_dev": 526,
+    "st_test": 526
+   },
+   "rows_heldout_by_id": 1052,
+   "rows_heldout_by_content": 1973,
+   "rows_heldout_by_content_not_by_id": 928,
+   "rows_heldout_by_content_not_by_id_by_source": {
+    "sigmorphon_st": 928
+   },
+   "rows_heldout_by_id_not_by_content": 7,
+   "pct_rows_heldout": 37.7
+  }
+ },
+ "st2027_link": {
+  "Gitksan/dev": {
+   "n": 42,
+   "in_sig_train": 0.0,
+   "in_sig_dev": 100.0,
+   "in_sig_test": 0.0,
+   "in_glosslm_st_train": 0.0,
+   "in_glosslm_st_dev": 100.0,
+   "in_glosslm_st_test": 0.0,
+   "in_glosslm_other": 0.0,
+   "in_glosslm_any": 100.0
+  },
+  "Lezgi/dev": {
+   "n": 51,
+   "in_sig_train": 1.96,
+   "in_sig_dev": 100.0,
+   "in_sig_test": 0.0,
+   "in_glosslm_st_train": 1.96,
+   "in_glosslm_st_dev": 100.0,
+   "in_glosslm_st_test": 0.0,
+   "in_glosslm_other": 0.0,
+   "in_glosslm_any": 100.0
+  },
+  "Natugu/dev": {
+   "n": 99,
+   "in_sig_train": 2.02,
+   "in_sig_dev": 100.0,
+   "in_sig_test": 0.0,
+   "in_glosslm_st_train": 2.02,
+   "in_glosslm_st_dev": 100.0,
+   "in_glosslm_st_test": 0.0,
+   "in_glosslm_other": 0.0,
+   "in_glosslm_any": 100.0
+  },
+  "Nyangbo/dev": {
+   "n": 225,
+   "in_sig_train": 52.89,
+   "in_sig_dev": 100.0,
+   "in_sig_test": 1.78,
+   "in_glosslm_st_train": 53.33,
+   "in_glosslm_st_dev": 100.0,
+   "in_glosslm_st_test": 1.78,
+   "in_glosslm_other": 0.0,
+   "in_glosslm_any": 100.0
+  },
+  "Ainu/dev": {
+   "n": 214,
+   "in_glosslm_any": 0.0
+  },
+  "Gitksan/test": {
+   "n": 37,
+   "in_sig_train": 0.0,
+   "in_sig_dev": 0.0,
+   "in_sig_test": 100.0,
+   "in_glosslm_st_train": 0.0,
+   "in_glosslm_st_dev": 0.0,
+   "in_glosslm_st_test": 100.0,
+   "in_glosslm_other": 0.0,
+   "in_glosslm_any": 100.0
+  },
+  "Lezgi/test": {
+   "n": 53,
+   "in_sig_train": 1.89,
+   "in_sig_dev": 5.66,
+   "in_sig_test": 100.0,
+   "in_glosslm_st_train": 1.89,
+   "in_glosslm_st_dev": 5.66,
+   "in_glosslm_st_test": 100.0,
+   "in_glosslm_other": 0.0,
+   "in_glosslm_any": 100.0
+  },
+  "Natugu/test": {
+   "n": 99,
+   "in_sig_train": 0.0,
+   "in_sig_dev": 0.0,
+   "in_sig_test": 100.0,
+   "in_glosslm_st_train": 0.0,
+   "in_glosslm_st_dev": 0.0,
+   "in_glosslm_st_test": 100.0,
+   "in_glosslm_other": 0.0,
+   "in_glosslm_any": 100.0
+  },
+  "Nyangbo/test": {
+   "n": 248,
+   "in_sig_train": 48.39,
+   "in_sig_dev": 12.9,
+   "in_sig_test": 100.0,
+   "in_glosslm_st_train": 48.39,
+   "in_glosslm_st_dev": 12.9,
+   "in_glosslm_st_test": 100.0,
+   "in_glosslm_other": 0.0,
+   "in_glosslm_any": 100.0
+  },
+  "Ainu/test": {
+   "n": 588,
+   "in_glosslm_any": 0.0
+  }
+ }
+}

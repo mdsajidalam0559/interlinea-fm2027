@@ -1,0 +1,22 @@
+{
+ "lexicon_then_polygloss": {
+  "ami": 0.386,
+  "tsu": 0.427
+ },
+ "lexicon_then_llm_types_then_polygloss": {
+  "ami": 0.315,
+  "tsu": 0.374
+ },
+ "core_zero_shot_draft": {
+  "existing": 0.1177,
+  "new": 0.4487
+ },
+ "core_voted_draft": {
+  "existing": 0.1181,
+  "new": 0.4412
+ },
+ "core_plus_rerank_word": {
+  "existing": 0.12,
+  "new": 0.4512
+ }
+}

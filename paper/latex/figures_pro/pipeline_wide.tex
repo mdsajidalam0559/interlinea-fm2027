@@ -1,0 +1,68 @@
+% pipeline_wide.tex -- system overview, double-column variant (16 cm wide, about 5.9 cm high), left-to-right flow.
+%   \begin{figure*}[t]\centering \input{figures_pro/pipeline_wide} \caption{...}\label{fig:pipeline}\end{figure*}
+% Same content, styles and macros as pipeline.tex (see fmstyle.tex).
+\providecommand{\figprodir}{figures_pro/}%
+\ifdefined\fmstyleloaded\else\input{\figprodir fmstyle}\fi%
+\begin{tikzpicture}[x=1cm, y=1cm]
+  % ------------------------------------------------------------------ Core (x = 5.65 .. 13.8): title, 3 components, fallback
+  \node[font=\footnotesize, text=fmCore, anchor=north west, inner sep=2pt] (coret) at (5.75, 0)
+        {\textbf{Core}: training-free correction layer};
+  \node[fmstep, text width=2.06cm, anchor=north west] (s1) at (5.97, -0.52)
+        {{\fmtitlefont Word lexicon}\\ gated: count$\,{\geq}\,c$,\\ share$\,{\geq}\,s$ (off\pipestar)};
+  \node[fmstep, text width=2.06cm, anchor=north west] (s2) at ([xshift=0.15cm]s1.north east)
+        {{\fmtitlefont Morpheme-\\ level transfer}\\ known segments};
+  \node[fmstep, text width=2.06cm, anchor=north west] (s3) at ([xshift=0.15cm]s2.north east)
+        {{\fmtitlefont Tag mapping}\pipestar\\ draft tags $\rightarrow$\\ reference tags};
+  \node[fmnote, text=fmCore, anchor=north west] (s4) at ([yshift=-0.1cm]s1.south west)
+        {else draft gloss \textbullet\ output hygiene};
+  \begin{scope}[on background layer]
+    \node[fmcore, fit={(5.65,0 |- coret.north) (13.8,0 |- s4.south)}, inner ysep=1.5pt] (corebox) {};
+  \end{scope}
+  \foreach \s/\n in {s1/1, s2/2, s3/3} \node[fmbadge] at (\s.west) {\n};
+
+  % ------------------------------------------------------------------ spine: input, draft, output (centred on Core)
+  \node[fmdraft, text width=2.94cm, anchor=east] (draft) at ([xshift=-0.26cm]corebox.west)
+        {{\fmtitlefont Draft}\\ PolyGloss ByT5 (580M)\\ off the shelf,\\ training prompt\\
+         $\rightarrow$ segmentation, gloss};
+  \node[fmio, text width=1.69cm, anchor=east] (inp) at ([xshift=-0.26cm]draft.west)
+        {{\fmtitlefont Input}\\ transcription\\ + translation};
+  \node[fmio, text width=1.69cm, anchor=west] (out) at ([xshift=0.26cm]corebox.east)
+        {{\fmtitlefont Output}\\ gloss line +\\ segmentation};
+
+  % ------------------------------------------------------------------ reference store, LLM branch, its stores
+  \node[fmdoc, text width=4.3cm, anchor=north] (ref) at ([yshift=-0.5cm]corebox.south)
+        {{\fmtitlefont Reference sentences}\\ same annotator: train + other dev};
+  \node[fmllm, text width=5.7cm, anchor=north] (llm) at ([yshift=-0.62cm]ref.south)
+        {{\fmtitlefont LLM branch}\pipestar\\ Qwen3-32B-AWQ (vLLM) \textbullet\ one line per word\\
+         {\itshape \pipelineLLMstatus}};
+  \node[fmdoc, text width=2.0cm, anchor=east] (card) at ([xshift=-1.2cm, yshift=0.52cm]llm.west) {Language cards};
+  \node[fmdb, aspect=0.12, inner ysep=0.5pt, text width=2.35cm, anchor=east] (dict) at ([xshift=-1.2cm, yshift=-0.36cm]llm.west) {Public dictionaries};
+
+  % ------------------------------------------------------------------ arrows (no crossings)
+  \draw[fmarr] (inp) -- (draft);
+  \draw[fmarr] (draft) -- (draft -| corebox.west);
+  \draw[fmarr] (corebox.east |- out) -- (out);
+  \draw[fmarrdata] (ref.north) -- (ref.north |- corebox.south);
+  \draw[fmarrdata] (ref.south) -- node[fmnote, right=2pt, text=fmGreyD] {+ lexicon evidence} (ref.south |- llm.north);
+  \draw[fmarrllm] (draft.south) |- ([xshift=0.4cm, yshift=-0.28cm]llm.north west |- corebox.south) -- ([xshift=0.4cm]llm.north west);
+  \draw[fmarrdata] (card.east) -- (card.east -| llm.west);
+  \draw[fmarrdata] ([yshift=-0.06cm]dict.east) -- ([yshift=-0.06cm]dict.east -| llm.west);
+  \draw[fmarrllm] (llm.east) -| (out.south);
+
+  % ------------------------------------------------------------------ worked example (real Amis words) and footnote
+  \coordinate (e0) at (0, 0 |- dict.south);
+  \coordinate (e0) at ([yshift=-0.75cm]e0);
+  \foreach \n/\x/\a/\b/\c in {a/0/{\textit{Amis}}/Draft/Core,
+                           b/1.05/{\textit{sao'puen}}/{\texttt{gather-PV}}/{\texttt{gather-\textbf{PF}}},
+                           c/3.45/{\textit{nuya}}/{\texttt{Gen-that}}/{\texttt{\textbf{that.GEN}}},
+                           d/5.85/{\textit{wawa}}/{\texttt{child}}/{\texttt{child}}} {
+    \node[fmex] at ([xshift=\x cm]e0) {\a};
+    \node[fmex] at ([xshift=\x cm, yshift=-0.36cm]e0) {\b};
+    \node[fmex] (ex\n) at ([xshift=\x cm, yshift=-0.72cm]e0) {\c};
+  }
+  \node[fmbadge, right=2.5pt of exb.east, anchor=west, yshift=0.5pt] {3};
+  \node[fmbadge, right=2.5pt of exc.east, anchor=west, yshift=0.5pt] {1};
+  \draw[fmGrey, line width=0.4pt] ([yshift=0.33cm]e0) -- ++(15.95, 0);
+  \node[fmnote, anchor=base east, inner sep=0pt] at ([xshift=15.95cm, yshift=-0.72cm]e0)
+        {\pipestar only for languages without a same-source training split};
+\end{tikzpicture}%

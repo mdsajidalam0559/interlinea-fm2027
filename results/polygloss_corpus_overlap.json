@@ -1,0 +1,1050 @@
+{
+ "revision": "119dc241c6636e5ddee012688e3199c751c98cc0",
+ "corpus_rows_by_file": {
+  "dev": 6148,
+  "dev_ID": 5758,
+  "dev_OOD": 604,
+  "pretrain": 339249,
+  "test": 6867,
+  "test_ID": 6804,
+  "test_OOD": 771,
+  "train": 340251,
+  "train_OOD": 4756,
+  "validation_OOD": 229
+ },
+ "by_split": {
+  "dev": {
+   "ain": {
+    "n": 214,
+    "exact_train_side": 4,
+    "exact_train_side_also_in_official_training_file": 0,
+    "substring_train_side": 0,
+    "shared_5gram_only_train_side": 14,
+    "exact_held_out_side": 214,
+    "exact_by_corpus_file": {
+     "dev_ID": 214,
+     "dev": 214,
+     "pretrain": 4,
+     "train": 4
+    },
+    "train_side_exact_sources": {
+     "wav2gloss": 8
+    },
+    "examples": {
+     "shared_5gram_only_train_side": [
+      [
+       "K7807152KY.051",
+       [
+        "K7908032UP.008",
+        "K7908032UP.008"
+       ]
+      ],
+      [
+       "K7807152KY.061",
+       [
+        "OI000118UP.252",
+        "OI000118UP.252",
+        "OI990302UP.248"
+       ]
+      ],
+      [
+       "K7807152KY.073",
+       [
+        "OI000118UP.001",
+        "OI000118UP.001",
+        "OI990302UP.011"
+       ]
+      ],
+      [
+       "OI980824KY.001",
+       [
+        "OI990508KY.001",
+        "OI990508KY.001"
+       ]
+      ],
+      [
+       "OI980824KY.010",
+       [
+        "OI990302UP.204",
+        "OI990302UP.204"
+       ]
+      ]
+     ],
+     "exact_train_side": [
+      [
+       "K7807152KY.096",
+       "pretrain",
+       "K7908032UP.097"
+      ],
+      [
+       "K7807152KY.098",
+       "pretrain",
+       "K7908032UP.099"
+      ],
+      [
+       "OI980824KY.005",
+       "pretrain",
+       "OI990508KY.006"
+      ],
+      [
+       "OI981225UP.015",
+       "pretrain",
+       "K8303243UP.191"
+      ]
+     ]
+    }
+   },
+   "ami": {
+    "n": 10,
+    "exact_train_side": 0,
+    "exact_train_side_also_in_official_training_file": 0,
+    "substring_train_side": 0,
+    "shared_5gram_only_train_side": 0,
+    "exact_held_out_side": 0,
+    "exact_by_corpus_file": {},
+    "train_side_exact_sources": {},
+    "examples": {}
+   },
+   "ckb": {
+    "n": 2,
+    "exact_train_side": 0,
+    "exact_train_side_also_in_official_training_file": 0,
+    "substring_train_side": 0,
+    "shared_5gram_only_train_side": 0,
+    "exact_held_out_side": 0,
+    "exact_by_corpus_file": {},
+    "train_side_exact_sources": {},
+    "examples": {}
+   },
+   "eve": {
+    "n": 2,
+    "exact_train_side": 0,
+    "exact_train_side_also_in_official_training_file": 0,
+    "substring_train_side": 0,
+    "shared_5gram_only_train_side": 0,
+    "exact_held_out_side": 0,
+    "exact_by_corpus_file": {},
+    "train_side_exact_sources": {},
+    "examples": {}
+   },
+   "git": {
+    "n": 42,
+    "exact_train_side": 0,
+    "exact_train_side_also_in_official_training_file": 0,
+    "substring_train_side": 0,
+    "shared_5gram_only_train_side": 0,
+    "exact_held_out_side": 42,
+    "exact_by_corpus_file": {
+     "dev": 42
+    },
+    "train_side_exact_sources": {},
+    "examples": {}
+   },
+   "jya": {
+    "n": 720,
+    "exact_train_side": 691,
+    "exact_train_side_also_in_official_training_file": 8,
+    "substring_train_side": 1,
+    "shared_5gram_only_train_side": 5,
+    "exact_held_out_side": 0,
+    "exact_by_corpus_file": {
+     "train": 691,
+     "pretrain": 691
+    },
+    "train_side_exact_sources": {
+     "imtvault": 1396
+    },
+    "examples": {
+     "exact_train_side": [
+      [
+       "japhug_dev_sent_000",
+       "pretrain",
+       "imtvault_langsci295-7888292122"
+      ],
+      [
+       "japhug_dev_sent_001",
+       "pretrain",
+       "imtvault_langsci295-8e20c2a9a0"
+      ],
+      [
+       "japhug_dev_sent_002",
+       "pretrain",
+       "imtvault_langsci295-bd9c73eac3"
+      ],
+      [
+       "japhug_dev_sent_003",
+       "pretrain",
+       "imtvault_langsci295-f400cc003c"
+      ],
+      [
+       "japhug_dev_sent_004",
+       "pretrain",
+       "imtvault_langsci295-b77fd91f3b"
+      ]
+     ],
+     "shared_5gram_only_train_side": [
+      [
+       "japhug_dev_sent_184",
+       [
+        "imtvault_langsci295-76aabb66a4",
+        "imtvault_langsci295-76aabb66a4"
+       ]
+      ],
+      [
+       "japhug_dev_sent_268",
+       [
+        "imtvault_langsci295-fdd74bc152",
+        "imtvault_langsci295-fdd74bc152"
+       ]
+      ],
+      [
+       "japhug_dev_sent_512",
+       [
+        "imtvault_langsci295-e45d106197",
+        "imtvault_langsci295-e45d106197"
+       ]
+      ],
+      [
+       "japhug_dev_sent_660",
+       [
+        "imtvault_langsci295-76e5c52f95",
+        "imtvault_langsci295-76e5c52f95"
+       ]
+      ],
+      [
+       "japhug_dev_sent_702",
+       [
+        "imtvault_langsci295-13d45dc993",
+        "imtvault_langsci295-13d45dc993"
+       ]
+      ]
+     ],
+     "substring_train_side": [
+      [
+       "japhug_dev_sent_245",
+       "pretrain",
+       "imtvault_langsci295-ba0c871fac"
+      ]
+     ]
+    }
+   },
+   "lez": {
+    "n": 51,
+    "exact_train_side": 1,
+    "exact_train_side_also_in_official_training_file": 1,
+    "substring_train_side": 0,
+    "shared_5gram_only_train_side": 1,
+    "exact_held_out_side": 51,
+    "exact_by_corpus_file": {
+     "dev": 51,
+     "dev_OOD": 51,
+     "pretrain": 1,
+     "train": 1,
+     "train_OOD": 1
+    },
+    "train_side_exact_sources": {
+     "sigmorphon_st": 3
+    },
+    "examples": {
+     "exact_train_side": [
+      [
+       "sigmorphon_st_lezg1247_30",
+       "pretrain",
+       "sigmorphon_st_lezg1247_312"
+      ]
+     ],
+     "shared_5gram_only_train_side": [
+      [
+       "sigmorphon_st_lezg1247_32",
+       [
+        "sigmorphon_st_lezg1247_216",
+        "sigmorphon_st_lezg1247_216",
+        "sigmorphon_st_lezg1247_216"
+       ]
+      ]
+     ]
+    }
+   },
+   "ntu": {
+    "n": 99,
+    "exact_train_side": 0,
+    "exact_train_side_also_in_official_training_file": 0,
+    "substring_train_side": 0,
+    "shared_5gram_only_train_side": 4,
+    "exact_held_out_side": 99,
+    "exact_by_corpus_file": {
+     "dev": 99,
+     "dev_OOD": 99
+    },
+    "train_side_exact_sources": {},
+    "examples": {
+     "shared_5gram_only_train_side": [
+      [
+       "sigmorphon_st_natu1246_0",
+       [
+        "sigmorphon_st_natu1246_701",
+        "sigmorphon_st_natu1246_701",
+        "sigmorphon_st_natu1246_701"
+       ]
+      ],
+      [
+       "sigmorphon_st_natu1246_12",
+       [
+        "sigmorphon_st_natu1246_619",
+        "sigmorphon_st_natu1246_619",
+        "sigmorphon_st_natu1246_619"
+       ]
+      ],
+      [
+       "sigmorphon_st_natu1246_23",
+       [
+        "sigmorphon_st_natu1246_489",
+        "sigmorphon_st_natu1246_489",
+        "sigmorphon_st_natu1246_489"
+       ]
+      ],
+      [
+       "sigmorphon_st_natu1246_76",
+       [
+        "sigmorphon_st_natu1246_151",
+        "sigmorphon_st_natu1246_151",
+        "sigmorphon_st_natu1246_151"
+       ]
+      ]
+     ]
+    }
+   },
+   "nyb": {
+    "n": 225,
+    "exact_train_side": 18,
+    "exact_train_side_also_in_official_training_file": 18,
+    "substring_train_side": 4,
+    "shared_5gram_only_train_side": 2,
+    "exact_held_out_side": 225,
+    "exact_by_corpus_file": {
+     "dev": 225,
+     "dev_OOD": 225,
+     "test_OOD": 4,
+     "test": 4,
+     "train": 18,
+     "pretrain": 18,
+     "train_OOD": 16
+    },
+    "train_side_exact_sources": {
+     "imtvault": 2,
+     "sigmorphon_st": 59,
+     "apics": 2,
+     "odin": 2,
+     "wav2gloss": 8
+    },
+    "examples": {
+     "exact_train_side": [
+      [
+       "sigmorphon_st_nyan1302_31",
+       "pretrain",
+       "imtvault_langsci291-abe7c6b619"
+      ],
+      [
+       "sigmorphon_st_nyan1302_46",
+       "pretrain",
+       "sigmorphon_st_nyan1302_689"
+      ],
+      [
+       "sigmorphon_st_nyan1302_65",
+       "pretrain",
+       "sigmorphon_st_nyan1302_409"
+      ],
+      [
+       "sigmorphon_st_nyan1302_73",
+       "pretrain",
+       "sigmorphon_st_nyan1302_483"
+      ],
+      [
+       "sigmorphon_st_nyan1302_78",
+       "pretrain",
+       "sigmorphon_st_nyan1302_624"
+      ]
+     ],
+     "shared_5gram_only_train_side": [
+      [
+       "sigmorphon_st_nyan1302_48",
+       [
+        "sigmorphon_st_nyan1302_941",
+        "sigmorphon_st_nyan1302_941",
+        "sigmorphon_st_nyan1302_941"
+       ]
+      ],
+      [
+       "sigmorphon_st_nyan1302_81",
+       [
+        "sigmorphon_st_nyan1302_69",
+        "sigmorphon_st_nyan1302_69",
+        "sigmorphon_st_nyan1302_69"
+       ]
+      ]
+     ],
+     "substring_train_side": [
+      [
+       "sigmorphon_st_nyan1302_105",
+       "pretrain",
+       "sigmorphon_st_nyan1302_244"
+      ],
+      [
+       "sigmorphon_st_nyan1302_133",
+       "pretrain",
+       "sigmorphon_st_nyan1302_1451"
+      ],
+      [
+       "sigmorphon_st_nyan1302_143",
+       "pretrain",
+       "sigmorphon_st_nyan1302_467"
+      ],
+      [
+       "sigmorphon_st_nyan1302_247",
+       "pretrain",
+       "sigmorphon_st_nyan1302_1944"
+      ]
+     ]
+    }
+   },
+   "tsu": {
+    "n": 18,
+    "exact_train_side": 0,
+    "exact_train_side_also_in_official_training_file": 0,
+    "substring_train_side": 0,
+    "shared_5gram_only_train_side": 0,
+    "exact_held_out_side": 0,
+    "exact_by_corpus_file": {},
+    "train_side_exact_sources": {},
+    "examples": {}
+   }
+  },
+  "test": {
+   "ain": {
+    "n": 588,
+    "exact_train_side": 6,
+    "exact_train_side_also_in_official_training_file": 0,
+    "substring_train_side": 13,
+    "shared_5gram_only_train_side": 125,
+    "exact_held_out_side": 588,
+    "exact_by_corpus_file": {
+     "test_ID": 588,
+     "test": 588,
+     "train": 6,
+     "pretrain": 6
+    },
+    "train_side_exact_sources": {
+     "wav2gloss": 22
+    },
+    "examples": {
+     "shared_5gram_only_train_side": [
+      [
+       "K7803231UP.001",
+       [
+        "K7708242UP.127",
+        "K7708242UP.127",
+        "K7803233UP.001"
+       ]
+      ],
+      [
+       "K7803231UP.003",
+       [
+        "K7803233UP.002",
+        "K7803233UP.002"
+       ]
+      ],
+      [
+       "K7803231UP.004",
+       [
+        "K7803233UP.002",
+        "K7803233UP.002",
+        "K7807151UP.002"
+       ]
+      ],
+      [
+       "K7803231UP.013",
+       [
+        "K8010291UP.080",
+        "K8010291UP.080",
+        "K8010291UP.421"
+       ]
+      ],
+      [
+       "K7803231UP.015",
+       [
+        "K7803233UP.148",
+        "K7803233UP.148",
+        "K7803233UP.159"
+       ]
+      ]
+     ],
+     "substring_train_side": [
+      [
+       "K7803231UP.078",
+       "train",
+       "OI000118UP.173"
+      ],
+      [
+       "K7803231UP.152",
+       "train",
+       "K8109193UP.118"
+      ],
+      [
+       "K7803231UP.186",
+       "train",
+       "K8007292UP.124"
+      ],
+      [
+       "K7803231UP.212",
+       "train",
+       "K7908032UP.405"
+      ],
+      [
+       "K7803231UP.233",
+       "train",
+       "K8010281UP.002"
+      ]
+     ],
+     "exact_train_side": [
+      [
+       "K7803231UP.166",
+       "pretrain",
+       "OI000118UP.065"
+      ],
+      [
+       "K7803231UP.207",
+       "pretrain",
+       "K7803233UP.228"
+      ],
+      [
+       "K7803231UP.237",
+       "pretrain",
+       "K8010281UP.243"
+      ],
+      [
+       "K7807151UP.153",
+       "pretrain",
+       "K8303243UP.176"
+      ],
+      [
+       "OI990317UP.008",
+       "pretrain",
+       "OI990310UP.002"
+      ]
+     ]
+    }
+   },
+   "ami": {
+    "n": 174,
+    "exact_train_side": 0,
+    "exact_train_side_also_in_official_training_file": 0,
+    "substring_train_side": 0,
+    "shared_5gram_only_train_side": 0,
+    "exact_held_out_side": 0,
+    "exact_by_corpus_file": {},
+    "train_side_exact_sources": {},
+    "examples": {}
+   },
+   "ckb": {
+    "n": 40,
+    "exact_train_side": 0,
+    "exact_train_side_also_in_official_training_file": 0,
+    "substring_train_side": 0,
+    "shared_5gram_only_train_side": 0,
+    "exact_held_out_side": 0,
+    "exact_by_corpus_file": {},
+    "train_side_exact_sources": {},
+    "examples": {}
+   },
+   "eve": {
+    "n": 102,
+    "exact_train_side": 0,
+    "exact_train_side_also_in_official_training_file": 0,
+    "substring_train_side": 0,
+    "shared_5gram_only_train_side": 0,
+    "exact_held_out_side": 0,
+    "exact_by_corpus_file": {},
+    "train_side_exact_sources": {},
+    "examples": {}
+   },
+   "git": {
+    "n": 37,
+    "exact_train_side": 0,
+    "exact_train_side_also_in_official_training_file": 0,
+    "substring_train_side": 0,
+    "shared_5gram_only_train_side": 0,
+    "exact_held_out_side": 37,
+    "exact_by_corpus_file": {
+     "test": 37
+    },
+    "train_side_exact_sources": {},
+    "examples": {}
+   },
+   "jya": {
+    "n": 271,
+    "exact_train_side": 0,
+    "exact_train_side_also_in_official_training_file": 0,
+    "substring_train_side": 1,
+    "shared_5gram_only_train_side": 5,
+    "exact_held_out_side": 0,
+    "exact_by_corpus_file": {},
+    "train_side_exact_sources": {},
+    "examples": {
+     "shared_5gram_only_train_side": [
+      [
+       "japhug_sent_test_035",
+       [
+        "imtvault_langsci295-1c75650f2f",
+        "imtvault_langsci295-1c75650f2f"
+       ]
+      ],
+      [
+       "japhug_sent_test_045",
+       [
+        "imtvault_langsci295-ffb59733a3",
+        "imtvault_langsci295-ffb59733a3"
+       ]
+      ],
+      [
+       "japhug_sent_test_053",
+       [
+        "imtvault_langsci295-08ed6858eb",
+        "imtvault_langsci295-08ed6858eb"
+       ]
+      ],
+      [
+       "japhug_sent_test_054",
+       [
+        "imtvault_langsci295-08ed6858eb",
+        "imtvault_langsci295-08ed6858eb"
+       ]
+      ],
+      [
+       "japhug_sent_test_101",
+       [
+        "imtvault_langsci295-dab6eeb5b9",
+        "imtvault_langsci295-dab6eeb5b9"
+       ]
+      ]
+     ],
+     "substring_train_side": [
+      [
+       "japhug_sent_test_157",
+       "pretrain",
+       "imtvault_langsci295-b2f410fdaa"
+      ]
+     ]
+    }
+   },
+   "lez": {
+    "n": 53,
+    "exact_train_side": 1,
+    "exact_train_side_also_in_official_training_file": 1,
+    "substring_train_side": 0,
+    "shared_5gram_only_train_side": 0,
+    "exact_held_out_side": 53,
+    "exact_by_corpus_file": {
+     "test": 53,
+     "test_OOD": 53,
+     "pretrain": 1,
+     "train": 1,
+     "train_OOD": 1
+    },
+    "train_side_exact_sources": {
+     "sigmorphon_st": 6
+    },
+    "examples": {
+     "exact_train_side": [
+      [
+       "sigmorphon_st_lezg1247_29",
+       "pretrain",
+       "sigmorphon_st_lezg1247_172"
+      ]
+     ]
+    }
+   },
+   "ntu": {
+    "n": 99,
+    "exact_train_side": 0,
+    "exact_train_side_also_in_official_training_file": 0,
+    "substring_train_side": 0,
+    "shared_5gram_only_train_side": 5,
+    "exact_held_out_side": 99,
+    "exact_by_corpus_file": {
+     "test": 99,
+     "test_OOD": 99
+    },
+    "train_side_exact_sources": {},
+    "examples": {
+     "shared_5gram_only_train_side": [
+      [
+       "sigmorphon_st_natu1246_13",
+       [
+        "sigmorphon_st_natu1246_77",
+        "sigmorphon_st_natu1246_77",
+        "sigmorphon_st_natu1246_77"
+       ]
+      ],
+      [
+       "sigmorphon_st_natu1246_35",
+       [
+        "sigmorphon_st_natu1246_587",
+        "sigmorphon_st_natu1246_587",
+        "sigmorphon_st_natu1246_587"
+       ]
+      ],
+      [
+       "sigmorphon_st_natu1246_61",
+       [
+        "sigmorphon_st_natu1246_497",
+        "sigmorphon_st_natu1246_497",
+        "sigmorphon_st_natu1246_497"
+       ]
+      ],
+      [
+       "sigmorphon_st_natu1246_69",
+       [
+        "sigmorphon_st_natu1246_116",
+        "sigmorphon_st_natu1246_116",
+        "sigmorphon_st_natu1246_116"
+       ]
+      ],
+      [
+       "sigmorphon_st_natu1246_78",
+       [
+        "sigmorphon_st_natu1246_754",
+        "sigmorphon_st_natu1246_754",
+        "sigmorphon_st_natu1246_754"
+       ]
+      ]
+     ]
+    }
+   },
+   "nyb": {
+    "n": 248,
+    "exact_train_side": 24,
+    "exact_train_side_also_in_official_training_file": 23,
+    "substring_train_side": 0,
+    "shared_5gram_only_train_side": 0,
+    "exact_held_out_side": 248,
+    "exact_by_corpus_file": {
+     "test": 248,
+     "test_OOD": 248,
+     "pretrain": 24,
+     "train": 24,
+     "train_OOD": 21,
+     "dev_OOD": 4,
+     "dev": 4
+    },
+    "train_side_exact_sources": {
+     "sigmorphon_st": 68,
+     "odin": 6,
+     "wav2gloss": 10,
+     "imtvault": 4
+    },
+    "examples": {
+     "exact_train_side": [
+      [
+       "sigmorphon_st_nyan1302_1",
+       "pretrain",
+       "sigmorphon_st_nyan1302_1693"
+      ],
+      [
+       "sigmorphon_st_nyan1302_6",
+       "pretrain",
+       "sigmorphon_st_nyan1302_409"
+      ],
+      [
+       "sigmorphon_st_nyan1302_9",
+       "pretrain",
+       "odin_deu_2358"
+      ],
+      [
+       "sigmorphon_st_nyan1302_15",
+       "pretrain",
+       "sigmorphon_st_nyan1302_1766"
+      ],
+      [
+       "sigmorphon_st_nyan1302_40",
+       "pretrain",
+       "sigmorphon_st_nyan1302_128"
+      ]
+     ]
+    }
+   },
+   "tsu": {
+    "n": 194,
+    "exact_train_side": 0,
+    "exact_train_side_also_in_official_training_file": 0,
+    "substring_train_side": 0,
+    "shared_5gram_only_train_side": 0,
+    "exact_held_out_side": 0,
+    "exact_by_corpus_file": {},
+    "train_side_exact_sources": {},
+    "examples": {}
+   }
+  }
+ },
+ "strict": {
+  "dev": {
+   "ain": {
+    "n": 214,
+    "strict_exact_train_side": 4,
+    "strict_exact_train_side_also_in_official_training_file": 0,
+    "strict_exact_train_side_le5_words": 4,
+    "permissive_only_train_side": 0,
+    "permissive_only_candidates": []
+   },
+   "ami": {
+    "n": 10,
+    "strict_exact_train_side": 0,
+    "strict_exact_train_side_also_in_official_training_file": 0,
+    "strict_exact_train_side_le5_words": 0,
+    "permissive_only_train_side": 0,
+    "permissive_only_candidates": []
+   },
+   "ckb": {
+    "n": 2,
+    "strict_exact_train_side": 0,
+    "strict_exact_train_side_also_in_official_training_file": 0,
+    "strict_exact_train_side_le5_words": 0,
+    "permissive_only_train_side": 0,
+    "permissive_only_candidates": []
+   },
+   "eve": {
+    "n": 2,
+    "strict_exact_train_side": 0,
+    "strict_exact_train_side_also_in_official_training_file": 0,
+    "strict_exact_train_side_le5_words": 0,
+    "permissive_only_train_side": 0,
+    "permissive_only_candidates": []
+   },
+   "git": {
+    "n": 42,
+    "strict_exact_train_side": 0,
+    "strict_exact_train_side_also_in_official_training_file": 0,
+    "strict_exact_train_side_le5_words": 0,
+    "permissive_only_train_side": 0,
+    "permissive_only_candidates": []
+   },
+   "jya": {
+    "n": 720,
+    "strict_exact_train_side": 691,
+    "strict_exact_train_side_also_in_official_training_file": 8,
+    "strict_exact_train_side_le5_words": 253,
+    "permissive_only_train_side": 0,
+    "permissive_only_candidates": []
+   },
+   "lez": {
+    "n": 51,
+    "strict_exact_train_side": 1,
+    "strict_exact_train_side_also_in_official_training_file": 1,
+    "strict_exact_train_side_le5_words": 1,
+    "permissive_only_train_side": 0,
+    "permissive_only_candidates": []
+   },
+   "ntu": {
+    "n": 99,
+    "strict_exact_train_side": 0,
+    "strict_exact_train_side_also_in_official_training_file": 0,
+    "strict_exact_train_side_le5_words": 0,
+    "permissive_only_train_side": 0,
+    "permissive_only_candidates": []
+   },
+   "nyb": {
+    "n": 225,
+    "strict_exact_train_side": 15,
+    "strict_exact_train_side_also_in_official_training_file": 15,
+    "strict_exact_train_side_le5_words": 14,
+    "permissive_only_train_side": 3,
+    "permissive_only_candidates": [
+     {
+      "id": "sigmorphon_st_nyan1302_31",
+      "transcription": "bamɔ ,",
+      "matches": [
+       [
+        "imtvault_langsci291-abe7c6b619",
+        "undefined"
+       ]
+      ]
+     },
+     {
+      "id": "sigmorphon_st_nyan1302_65",
+      "transcription": "koɔ ,",
+      "matches": [
+       [
+        "sigmorphon_st_nyan1302_409",
+        "nyan1302"
+       ]
+      ]
+     },
+     {
+      "id": "sigmorphon_st_nyan1302_237",
+      "transcription": "ee",
+      "matches": [
+       [
+        "DoReCo_doreco_goro1270_20150817d_0029",
+        "goro1270"
+       ],
+       [
+        "DoReCo_doreco_goro1270_20150817d_0246",
+        "goro1270"
+       ],
+       [
+        "DoReCo_doreco_goro1270_20150818a_0023",
+        "goro1270"
+       ]
+      ]
+     }
+    ]
+   },
+   "tsu": {
+    "n": 18,
+    "strict_exact_train_side": 0,
+    "strict_exact_train_side_also_in_official_training_file": 0,
+    "strict_exact_train_side_le5_words": 0,
+    "permissive_only_train_side": 0,
+    "permissive_only_candidates": []
+   }
+  },
+  "test": {
+   "ain": {
+    "n": 588,
+    "strict_exact_train_side": 6,
+    "strict_exact_train_side_also_in_official_training_file": 0,
+    "strict_exact_train_side_le5_words": 6,
+    "permissive_only_train_side": 0,
+    "permissive_only_candidates": []
+   },
+   "ami": {
+    "n": 174,
+    "strict_exact_train_side": 0,
+    "strict_exact_train_side_also_in_official_training_file": 0,
+    "strict_exact_train_side_le5_words": 0,
+    "permissive_only_train_side": 0,
+    "permissive_only_candidates": []
+   },
+   "ckb": {
+    "n": 40,
+    "strict_exact_train_side": 0,
+    "strict_exact_train_side_also_in_official_training_file": 0,
+    "strict_exact_train_side_le5_words": 0,
+    "permissive_only_train_side": 0,
+    "permissive_only_candidates": []
+   },
+   "eve": {
+    "n": 102,
+    "strict_exact_train_side": 0,
+    "strict_exact_train_side_also_in_official_training_file": 0,
+    "strict_exact_train_side_le5_words": 0,
+    "permissive_only_train_side": 0,
+    "permissive_only_candidates": []
+   },
+   "git": {
+    "n": 37,
+    "strict_exact_train_side": 0,
+    "strict_exact_train_side_also_in_official_training_file": 0,
+    "strict_exact_train_side_le5_words": 0,
+    "permissive_only_train_side": 0,
+    "permissive_only_candidates": []
+   },
+   "jya": {
+    "n": 271,
+    "strict_exact_train_side": 0,
+    "strict_exact_train_side_also_in_official_training_file": 0,
+    "strict_exact_train_side_le5_words": 0,
+    "permissive_only_train_side": 0,
+    "permissive_only_candidates": []
+   },
+   "lez": {
+    "n": 53,
+    "strict_exact_train_side": 1,
+    "strict_exact_train_side_also_in_official_training_file": 1,
+    "strict_exact_train_side_le5_words": 0,
+    "permissive_only_train_side": 0,
+    "permissive_only_candidates": []
+   },
+   "ntu": {
+    "n": 99,
+    "strict_exact_train_side": 0,
+    "strict_exact_train_side_also_in_official_training_file": 0,
+    "strict_exact_train_side_le5_words": 0,
+    "permissive_only_train_side": 0,
+    "permissive_only_candidates": []
+   },
+   "nyb": {
+    "n": 248,
+    "strict_exact_train_side": 20,
+    "strict_exact_train_side_also_in_official_training_file": 20,
+    "strict_exact_train_side_le5_words": 20,
+    "permissive_only_train_side": 4,
+    "permissive_only_candidates": [
+     {
+      "id": "sigmorphon_st_nyan1302_6",
+      "transcription": "koɔ ,",
+      "matches": [
+       [
+        "sigmorphon_st_nyan1302_409",
+        "nyan1302"
+       ]
+      ]
+     },
+     {
+      "id": "sigmorphon_st_nyan1302_9",
+      "transcription": "ee ,",
+      "matches": [
+       [
+        "DoReCo_doreco_goro1270_20150817d_0029",
+        "goro1270"
+       ],
+       [
+        "DoReCo_doreco_goro1270_20150817d_0246",
+        "goro1270"
+       ],
+       [
+        "DoReCo_doreco_goro1270_20150818a_0023",
+        "goro1270"
+       ]
+      ]
+     },
+     {
+      "id": "sigmorphon_st_nyan1302_56",
+      "transcription": "wu",
+      "matches": [
+       [
+        "imtvault_cldf1-1685",
+        "mang1399"
+       ]
+      ]
+     },
+     {
+      "id": "sigmorphon_st_nyan1302_182",
+      "transcription": "ana ?",
+      "matches": [
+       [
+        "imtvault_cldf1-2992",
+        "kron1241"
+       ],
+       [
+        "kalamang_pitiskiet_0002",
+        "kara1499"
+       ],
+       [
+        "odin_dga_100",
+        "sout2789"
+       ]
+      ]
+     }
+    ]
+   },
+   "tsu": {
+    "n": 194,
+    "strict_exact_train_side": 0,
+    "strict_exact_train_side_also_in_official_training_file": 0,
+    "strict_exact_train_side_le5_words": 0,
+    "permissive_only_train_side": 0,
+    "permissive_only_candidates": []
+   }
+  }
+ }
+}

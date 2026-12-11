@@ -1,0 +1,5 @@
+lang,refs,tokens,covered,exact,format,naming,lexical,segmentation
+tsu,other-annotator (all),215,138,21,24,23,59,11
+tsu,same-annotator (LOO),215,148,131,0,7,6,4
+ami,other-annotator (all),81,15,0,12,1,2,0
+ami,same-annotator (LOO),81,51,50,0,1,0,0

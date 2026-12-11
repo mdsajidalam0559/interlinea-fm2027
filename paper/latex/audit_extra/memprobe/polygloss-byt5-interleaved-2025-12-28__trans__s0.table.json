@@ -1,0 +1,506 @@
+{
+ "arp|all sampled|train": {
+  "n": 250,
+  "em_gloss": 0.568,
+  "ci": [
+   0.504,
+   0.632
+  ],
+  "word_acc": 0.8233901709401708
+ },
+ "arp|all sampled|dev": {
+  "n": 250,
+  "em_gloss": 0.524,
+  "ci": [
+   0.46,
+   0.588
+  ],
+  "word_acc": 0.8129336295283666
+ },
+ "arp|all sampled|test": {
+  "n": 250,
+  "em_gloss": 0.456,
+  "ci": [
+   0.392,
+   0.52
+  ],
+  "word_acc": 0.7643571428571428
+ },
+ "arp|novel|train": {
+  "n": 200,
+  "em_gloss": 0.54,
+  "ci": [
+   0.475,
+   0.61
+  ],
+  "word_acc": 0.8304877136752136
+ },
+ "arp|novel|dev": {
+  "n": 200,
+  "em_gloss": 0.45,
+  "ci": [
+   0.38,
+   0.52
+  ],
+  "word_acc": 0.7817979892914104
+ },
+ "arp|novel|test": {
+  "n": 200,
+  "em_gloss": 0.38,
+  "ci": [
+   0.315,
+   0.445
+  ],
+  "word_acc": 0.7428968253968254
+ },
+ "arp|novel|p_test_vs_train": 0.0013997200559888023,
+ "arp|novel|p_test_vs_dev": 0.1947610477904419,
+ "arp|novel, >=4 words|train": {
+  "n": 94,
+  "em_gloss": 0.4787234042553192,
+  "ci": [
+   0.3829787234042553,
+   0.574468085106383
+  ],
+  "word_acc": 0.8698320149118021
+ },
+ "arp|novel, >=4 words|dev": {
+  "n": 80,
+  "em_gloss": 0.3625,
+  "ci": [
+   0.2625,
+   0.4625
+  ],
+  "word_acc": 0.8378283065618592
+ },
+ "arp|novel, >=4 words|test": {
+  "n": 79,
+  "em_gloss": 0.3670886075949367,
+  "ci": [
+   0.26582278481012656,
+   0.4810126582278481
+  ],
+  "word_acc": 0.8195700221016676
+ },
+ "arp|novel, >=4 words|p_test_vs_train": 0.1749650069986003,
+ "arp|novel, >=4 words|p_test_vs_dev": 1.0,
+ "arp|novel, unseen stem|train": {
+  "n": 200,
+  "em_gloss": 0.54,
+  "ci": [
+   0.47,
+   0.61
+  ],
+  "word_acc": 0.8304877136752136
+ },
+ "arp|novel, unseen stem|dev": {
+  "n": 0,
+  "em_gloss": NaN,
+  "ci": [
+   NaN,
+   NaN
+  ],
+  "word_acc": NaN
+ },
+ "arp|novel, unseen stem|test": {
+  "n": 12,
+  "em_gloss": 0.0,
+  "ci": [
+   0.0,
+   0.0
+  ],
+  "word_acc": 0.6033730158730158
+ },
+ "arp|novel, unseen stem|p_test_vs_train": 0.0001999600079984003,
+ "arp|novel, unseen stem|p_test_vs_dev": NaN,
+ "arp|novel, length-matched|train": {
+  "em_gloss": 0.5624143982194829,
+  "coverage": 1.0
+ },
+ "arp|novel, length-matched|dev": {
+  "em_gloss": 0.46428682323369225,
+  "coverage": 1.0
+ },
+ "arp|novel, length-matched|test": {
+  "em_gloss": 0.38,
+  "coverage": 1.0
+ },
+ "ddo|all sampled|train": {
+  "n": 243,
+  "em_gloss": 0.5308641975308642,
+  "ci": [
+   0.4691358024691358,
+   0.5925925925925926
+  ],
+  "word_acc": 0.9256438303192015
+ },
+ "ddo|all sampled|dev": {
+  "n": 202,
+  "em_gloss": 0.41089108910891087,
+  "ci": [
+   0.3465346534653465,
+   0.4801980198019802
+  ],
+  "word_acc": 0.9017895271548202
+ },
+ "ddo|all sampled|test": {
+  "n": 203,
+  "em_gloss": 0.3497536945812808,
+  "ci": [
+   0.2857142857142857,
+   0.4187192118226601
+  ],
+  "word_acc": 0.8816648971476383
+ },
+ "ddo|novel|train": {
+  "n": 200,
+  "em_gloss": 0.45,
+  "ci": [
+   0.385,
+   0.52
+  ],
+  "word_acc": 0.9144191585997344
+ },
+ "ddo|novel|dev": {
+  "n": 200,
+  "em_gloss": 0.41,
+  "ci": [
+   0.34,
+   0.475
+  ],
+  "word_acc": 0.9016407557597017
+ },
+ "ddo|novel|test": {
+  "n": 200,
+  "em_gloss": 0.34,
+  "ci": [
+   0.27,
+   0.405
+  ],
+  "word_acc": 0.8798898706048529
+ },
+ "ddo|novel|p_test_vs_train": 0.027194561087782444,
+ "ddo|novel|p_test_vs_dev": 0.1821635672865427,
+ "ddo|novel, >=4 words|train": {
+  "n": 198,
+  "em_gloss": 0.4444444444444444,
+  "ci": [
+   0.37373737373737376,
+   0.5151515151515151
+  ],
+  "word_acc": 0.9135547056562975
+ },
+ "ddo|novel, >=4 words|dev": {
+  "n": 199,
+  "em_gloss": 0.40703517587939697,
+  "ci": [
+   0.33668341708542715,
+   0.47738693467336685
+  ],
+  "word_acc": 0.9011464882007053
+ },
+ "ddo|novel, >=4 words|test": {
+  "n": 196,
+  "em_gloss": 0.32653061224489793,
+  "ci": [
+   0.2602040816326531,
+   0.39285714285714285
+  ],
+  "word_acc": 0.8774386434743396
+ },
+ "ddo|novel, >=4 words|p_test_vs_train": 0.01899620075984803,
+ "ddo|novel, >=4 words|p_test_vs_dev": 0.12377524495100979,
+ "ddo|novel, unseen stem|train": {
+  "n": 200,
+  "em_gloss": 0.45,
+  "ci": [
+   0.385,
+   0.515
+  ],
+  "word_acc": 0.9144191585997344
+ },
+ "ddo|novel, unseen stem|dev": {
+  "n": 0,
+  "em_gloss": NaN,
+  "ci": [
+   NaN,
+   NaN
+  ],
+  "word_acc": NaN
+ },
+ "ddo|novel, unseen stem|test": {
+  "n": 0,
+  "em_gloss": NaN,
+  "ci": [
+   NaN,
+   NaN
+  ],
+  "word_acc": NaN
+ },
+ "ddo|novel, unseen stem|p_test_vs_train": NaN,
+ "ddo|novel, unseen stem|p_test_vs_dev": NaN,
+ "ddo|novel, length-matched|train": {
+  "em_gloss": 0.44669252118092767,
+  "coverage": 0.995
+ },
+ "ddo|novel, length-matched|dev": {
+  "em_gloss": 0.40101615812275715,
+  "coverage": 0.985
+ },
+ "ddo|novel, length-matched|test": {
+  "em_gloss": 0.34,
+  "coverage": 1.0
+ },
+ "usp|all sampled|train": {
+  "n": 250,
+  "em_gloss": 0.512,
+  "ci": [
+   0.452,
+   0.572
+  ],
+  "word_acc": 0.8140251082251085
+ },
+ "usp|all sampled|dev": {
+  "n": 210,
+  "em_gloss": 0.6190476190476191,
+  "ci": [
+   0.5523809523809524,
+   0.6857142857142857
+  ],
+  "word_acc": 0.8446993746993747
+ },
+ "usp|all sampled|test": {
+  "n": 250,
+  "em_gloss": 0.408,
+  "ci": [
+   0.348,
+   0.468
+  ],
+  "word_acc": 0.7665571428571426
+ },
+ "usp|novel|train": {
+  "n": 200,
+  "em_gloss": 0.495,
+  "ci": [
+   0.425,
+   0.565
+  ],
+  "word_acc": 0.8184897186147186
+ },
+ "usp|novel|dev": {
+  "n": 160,
+  "em_gloss": 0.63125,
+  "ci": [
+   0.55625,
+   0.7
+  ],
+  "word_acc": 0.9045012626262625
+ },
+ "usp|novel|test": {
+  "n": 200,
+  "em_gloss": 0.43,
+  "ci": [
+   0.36,
+   0.5
+  ],
+  "word_acc": 0.7998630952380951
+ },
+ "usp|novel|p_test_vs_train": 0.22715456908618276,
+ "usp|novel|p_test_vs_dev": 0.0003999200159968006,
+ "usp|novel, >=4 words|train": {
+  "n": 130,
+  "em_gloss": 0.4307692307692308,
+  "ci": [
+   0.34615384615384615,
+   0.5153846153846153
+  ],
+  "word_acc": 0.8361380286380284
+ },
+ "usp|novel, >=4 words|dev": {
+  "n": 120,
+  "em_gloss": 0.5833333333333334,
+  "ci": [
+   0.5,
+   0.675
+  ],
+  "word_acc": 0.9046127946127942
+ },
+ "usp|novel, >=4 words|test": {
+  "n": 128,
+  "em_gloss": 0.34375,
+  "ci": [
+   0.265625,
+   0.4296875
+  ],
+  "word_acc": 0.805775669642857
+ },
+ "usp|novel, >=4 words|p_test_vs_train": 0.15516896620675866,
+ "usp|novel, >=4 words|p_test_vs_dev": 0.0003999200159968006,
+ "usp|novel, unseen stem|train": {
+  "n": 200,
+  "em_gloss": 0.495,
+  "ci": [
+   0.425,
+   0.565
+  ],
+  "word_acc": 0.8184897186147186
+ },
+ "usp|novel, unseen stem|dev": {
+  "n": 0,
+  "em_gloss": NaN,
+  "ci": [
+   NaN,
+   NaN
+  ],
+  "word_acc": NaN
+ },
+ "usp|novel, unseen stem|test": {
+  "n": 9,
+  "em_gloss": 0.3333333333333333,
+  "ci": [
+   0.1111111111111111,
+   0.6666666666666666
+  ],
+  "word_acc": 0.7657407407407407
+ },
+ "usp|novel, unseen stem|p_test_vs_train": 0.5038992201559688,
+ "usp|novel, unseen stem|p_test_vs_dev": NaN,
+ "usp|novel, length-matched|train": {
+  "em_gloss": 0.512265143666869,
+  "coverage": 1.0
+ },
+ "usp|novel, length-matched|dev": {
+  "em_gloss": 0.6582529220779222,
+  "coverage": 1.0
+ },
+ "usp|novel, length-matched|test": {
+  "em_gloss": 0.43,
+  "coverage": 1.0
+ },
+ "ALL|all sampled|train": {
+  "n": 743,
+  "em_gloss": 0.5370121130551817,
+  "ci": [
+   0.5020188425302826,
+   0.5733512786002691
+  ],
+  "word_acc": 0.8536813870240723
+ },
+ "ALL|all sampled|dev": {
+  "n": 662,
+  "em_gloss": 0.5196374622356495,
+  "ci": [
+   0.48036253776435045,
+   0.5558912386706949
+  ],
+  "word_acc": 0.8501235053689337
+ },
+ "ALL|all sampled|test": {
+  "n": 703,
+  "em_gloss": 0.40825035561877665,
+  "ci": [
+   0.3712660028449502,
+   0.4438122332859175
+  ],
+  "word_acc": 0.7990135783066024
+ },
+ "ALL|novel|train": {
+  "n": 600,
+  "em_gloss": 0.495,
+  "ci": [
+   0.45666666666666667,
+   0.5333333333333333
+  ],
+  "word_acc": 0.8544655302965563
+ },
+ "ALL|novel|dev": {
+  "n": 560,
+  "em_gloss": 0.4875,
+  "ci": [
+   0.4446428571428571,
+   0.5303571428571429
+  ],
+  "word_acc": 0.8596570554114724
+ },
+ "ALL|novel|test": {
+  "n": 600,
+  "em_gloss": 0.38333333333333336,
+  "ci": [
+   0.3433333333333333,
+   0.42333333333333334
+  ],
+  "word_acc": 0.8075499304132578
+ },
+ "ALL|novel|p_test_vs_train": 0.0001999600079984003,
+ "ALL|novel|p_test_vs_dev": 0.0007998400319936012,
+ "ALL|novel, >=4 words|train": {
+  "n": 422,
+  "em_gloss": 0.44786729857819907,
+  "ci": [
+   0.4004739336492891,
+   0.495260663507109
+  ],
+  "word_acc": 0.8799667887312802
+ },
+ "ALL|novel, >=4 words|dev": {
+  "n": 399,
+  "em_gloss": 0.45112781954887216,
+  "ci": [
+   0.40350877192982454,
+   0.49624060150375937
+  ],
+  "word_acc": 0.8894936116050739
+ },
+ "ALL|novel, >=4 words|test": {
+  "n": 403,
+  "em_gloss": 0.3399503722084367,
+  "ci": [
+   0.29528535980148884,
+   0.3870967741935484
+  ],
+  "word_acc": 0.8433332297302436
+ },
+ "ALL|novel, >=4 words|p_test_vs_train": 0.001799640071985603,
+ "ALL|novel, >=4 words|p_test_vs_dev": 0.001999600079984003,
+ "ALL|novel, unseen stem|train": {
+  "n": 600,
+  "em_gloss": 0.495,
+  "ci": [
+   0.45666666666666667,
+   0.5333333333333333
+  ],
+  "word_acc": 0.8544655302965563
+ },
+ "ALL|novel, unseen stem|dev": {
+  "n": 0,
+  "em_gloss": NaN,
+  "ci": [
+   NaN,
+   NaN
+  ],
+  "word_acc": NaN
+ },
+ "ALL|novel, unseen stem|test": {
+  "n": 21,
+  "em_gloss": 0.14285714285714285,
+  "ci": [
+   0.0,
+   0.2857142857142857
+  ],
+  "word_acc": 0.6729591836734693
+ },
+ "ALL|novel, unseen stem|p_test_vs_train": 0.002599480103979204,
+ "ALL|novel, unseen stem|p_test_vs_dev": NaN,
+ "ALL|novel, length-matched|train": {
+  "em_gloss": 0.5047053636995699,
+  "coverage": 1.0
+ },
+ "ALL|novel, length-matched|dev": {
+  "em_gloss": 0.4979914898539636,
+  "coverage": 1.0
+ },
+ "ALL|novel, length-matched|test": {
+  "em_gloss": 0.38333333333333336,
+  "coverage": 1.0
+ }
+}

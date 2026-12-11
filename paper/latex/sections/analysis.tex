@@ -1,0 +1,50 @@
+\section{Whose Sentences Help, and When}
+\label{sec:analysis}
+
+\paragraph{The source, not the language.}
+We glossed each Tsou development sentence with Core from $k$ sentences only:
+$k$ other development sentences (same source) or $k$ GlossLM Tsou sentences from other
+sources (Appendix~\ref{app:extra}). With no references (normalisation only) it scores 0.858.
+Same-source sentences take it to 0.747 with one and 0.389 with 17;
+other-source sentences make it \emph{worse} (0.927 with 17, 0.915 with all 177)
+($p<.001$ at every $k$). It is not coverage: the 177 sentences cover as many word
+tokens (64\%) as 10--17 same-source sentences, but only 15\% of their lexicon hits
+carry the gold gloss, against 89\%. Amis is similar (Table~\ref{tab:same-other}). ``Source'' bundles annotator, story and genre,
+inseparable here.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures_pro/learning_curve_pro.pdf}
+\caption{Development MER of Core relative to the draft, by number $k$ of same-source reference
+sentences (symlog axis). Solid: no same-source training split, each development sentence
+glossed from $k$ others (mean of 20 draws); dashed: $k$ sentences from the training split (3
+draws; direct-release rows, no GlossLM copies: 31, 594, 788, 1,410, 2,859). Bands: $\pm$1 s.d.}
+\label{fig:lc}
+\end{figure}
+
+\paragraph{How many sentences?}
+Where the draft model has not seen the annotator's conventions (Figure~\ref{fig:lc}),
+MER falls from the first sentence on.
+Where it was trained on them, a small lexicon \emph{hurts}: a word seen once overrides
+a context-sensitive draft (Nyangbo 0.185 at $k{=}0$, 0.252 at $k{=}5$); the break-even lies between about 100 (Lezgi) and 2{,}000
+(Japhug) sentences.
+
+\paragraph{Naming versus structure.}
+We rewrote the references and gold of Lezgi and Natugu into synthetic conventions and left
+the draft untouched (Figure~\ref{fig:synthetic-shift}).
+For each setting of Eq.~\ref{eq:rule}, the penalty is the gap to its own unshifted curve, relative to
+that at $k{=}0$. When every tag is renamed, the first sentence already helps and
+ten sentences remove 79\% (Lezgi) and 86\% (Natugu) of the penalty (gated setting: 61\%, 72\%). When runs of grammatical
+suffixes are fused into one morpheme, up to 50 sentences remove at most 10\% of it in either setting,
+and all 644 and 886 available sentences only a quarter. The same
+holds on the real data: a consistent tag renaming accounts for 28\% (Amis) and 19\% (Tsou) of
+the draft's errors, and different morpheme or word counts for 37\% and 41\%
+(Appendix~\ref{app:significance}). So a handful of same-source sentences fixes naming; structure is repaired only for
+recurring word forms.
+
+\paragraph{What it means for the linguist.}
+Glossing a story in order with Core (gold added after each sentence) removes about half the morpheme edits of glossing from scratch (Amis 51\%,
+Tsou 47\%; draft alone: 17\% and none; reading and checking not counted). Which words to check depends on whether conventions are known. With known
+conventions system confidence is informative: reviewing the least confident 30\% of the
+words catches 77\% of the errors (AUROC 0.87; gold-aligned sentences, macro average). With unseen conventions the model's
+confidence is at chance; only reference-lexicon support is informative. Without translations, the greedy draft's MER doubles (0.169 to 0.337, four \existing{} languages), almost all in stems.

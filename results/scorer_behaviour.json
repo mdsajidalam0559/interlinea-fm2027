@@ -1,0 +1,8 @@
+{
+ "correct": 0.0,
+ "one_empty": 2.5,
+ "one_punct_only": 2.5,
+ "one_placeholder": 0.5,
+ "all_empty": "ERROR ZeroDivisionError: division by zero",
+ "note": "MER is averaged per sentence and clamped at 1 for non-empty predictions; an empty prediction contributes len(gold)"
+}

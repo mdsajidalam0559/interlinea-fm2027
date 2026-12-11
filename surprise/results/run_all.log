@@ -1,0 +1,130 @@
++ cd ./fm
++ export DEBIAN_FRONTEND=noninteractive
++ DEBIAN_FRONTEND=noninteractive
++ apt-get update -qq
+W: GPG error: https://linux.mellanox.com/public/repo/mlnx_ofed/24.10-5.1.6.1/ubuntu22.04/amd64 ./ InRelease: The following signatures couldn't be verified because the public key is not available: NO_PUBKEY DC726C5E41B9CC50
++ apt-get install -y -qq python3-pip python3-venv
++ python3 -m venv .venv
++ . .venv/bin/activate
+++ deactivate nondestructive
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ '[' -n /bin/bash -o -n '' ']'
+++ hash -r
+++ '[' -n '' ']'
+++ unset VIRTUAL_ENV
+++ unset VIRTUAL_ENV_PROMPT
+++ '[' '!' nondestructive = nondestructive ']'
+++ VIRTUAL_ENV=.venv
+++ export VIRTUAL_ENV
+++ _OLD_VIRTUAL_PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+++ PATH=.venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+++ export PATH
+++ '[' -n '' ']'
+++ '[' -z '' ']'
+++ _OLD_VIRTUAL_PS1=
+++ PS1='(venv) '
+++ export PS1
+++ VIRTUAL_ENV_PROMPT='(venv) '
+++ export VIRTUAL_ENV_PROMPT
+++ '[' -n /bin/bash -o -n '' ']'
+++ hash -r
++ pip install -q -U pip
++ pip install -q vllm glossing regex scikit-learn pandas
++ python -c 'import torch;print(torch.__version__, torch.cuda.device_count())'
+2.13.0+cu130 2
++ python run_surprise.py draft
++ grep -v it/s
++ tail -20
+56/194  3.7 min  eta 9.1 min
+64/194  3.9 min  eta 8.0 min
+72/194  4.1 min  eta 7.0 min
+80/194  4.3 min  eta 6.1 min
+88/194  4.5 min  eta 5.4 min
+96/194  4.7 min  eta 4.8 min
+104/194  4.9 min  eta 4.2 min
+112/194  5.0 min  eta 3.7 min
+120/194  5.1 min  eta 3.2 min
+128/194  5.3 min  eta 2.7 min
+136/194  5.4 min  eta 2.3 min
+144/194  5.5 min  eta 1.9 min
+152/194  5.6 min  eta 1.6 min
+160/194  6.3 min  eta 1.3 min
+168/194  6.4 min  eta 1.0 min
+176/194  6.5 min  eta 0.7 min
+184/194  6.5 min  eta 0.4 min
+192/194  6.6 min  eta 0.1 min
+194/194  6.6 min  eta 0.0 min
+wrote ./preds/pg_zs_b4_test.jsonl
++ python run_surprise.py core
++ tail -12
+sources: {'sah': {'draft': 13, 'transfer': 2}, 'sgh': {'draft': 22, 'transfer': 1, 'misaligned_aligned': 1, 'morph': 1}}
+group                     MER  m_acc  w_acc stemF1 gramF1     n
+sah                     0.881  0.000  0.267  0.000  0.133     2
+sgh                     0.930  0.000  0.083  0.000  0.156     2
+sources: {'sah': {'draft': 337, 'transfer': 36, 'lex': 25, 'misaligned_keep': 1}, 'sgh': {'draft': 1771, 'lex': 128, 'transfer': 218, 'misaligned_aligned': 5, 'unk': 6, 'misaligned_keep': 1}}
+wrote preds/core_{dev,test}.jsonl
++ python run_surprise.py llm --tp 2
++ grep -v it/s
++ grep -vi warn
++ tail -30
+(Worker_TP0 pid=4208) INFO 12-09 10:23:06 [auto_awq.py:451] Using MarlinLinearKernel for AutoAWQMarlinLinearMethod
+(Worker_TP0 pid=4208) INFO 12-09 10:23:06 [cuda.py:526] Using FLASH_ATTN attention backend out of potential backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION'].
+(Worker_TP0 pid=4208) INFO 12-09 10:23:06 [flash_attn.py:1167] Using FlashAttention version 2
+(Worker_TP1 pid=4209) INFO 12-09 10:23:20 [weight_utils.py:523] Time spent downloading weights for Qwen/Qwen3-32B-AWQ: 13.960776 seconds
+(Worker_TP0 pid=4208) INFO 12-09 10:23:20 [weight_utils.py:1063] Filesystem type for checkpoints: EXT4. Checkpoint size: 18.00 GiB. Available RAM: 113.06 GiB.
+(Worker_TP0 pid=4208) INFO 12-09 10:23:20 [weight_utils.py:1086] Auto-prefetch is disabled because the filesystem (EXT4) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.
+
+(Worker_TP0 pid=4208) INFO 12-09 10:23:24 [default_loader.py:484] Loading weights took 3.30 seconds
+(Worker_TP1 pid=4209) INFO 12-09 10:23:29 [model_runner.py:407] Model loading took 9.15 GiB memory and 23.244424 seconds
+(Worker_TP0 pid=4208) INFO 12-09 10:23:29 [model_runner.py:407] Model loading took 9.15 GiB memory and 23.646339 seconds
+(Worker_TP0 pid=4208) INFO 12-09 10:23:29 [torch_utils.py:286] Reducing Torch threads from 6 to 1 for serving. Set OMP_NUM_THREADS in the external environment to override.
+(EngineCore pid=4196) INFO 12-09 10:23:29 [torch_utils.py:286] Reducing Torch threads from 6 to 1 for serving. Set OMP_NUM_THREADS in the external environment to override.
+(EngineCore pid=4196) INFO 12-09 10:23:29 [utils.py:343] Using LBNHC KV cache layout.
+(Worker_TP0 pid=4208) INFO 12-09 10:23:53 [gpu_worker.py:692] Available KV cache memory: 3.32 GiB
+(EngineCore pid=4196) INFO 12-09 10:23:53 [kv_cache_utils.py:2464] GPU KV cache size: 27,200 tokens, Maximum concurrency for 8,192 tokens per request: 3.32x
+(Worker_TP0 pid=4208) INFO 12-09 10:23:53 [gpu_worker.py:955] Free memory on device (14.46/14.61 GiB) on startup. Desired GPU memory utilization is (0.94, 13.74 GiB). Actual usage is 9.45 GiB for consumed memory (weights + non-torch), 0.97 GiB for peak activation, and 0.0 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=3408891392` (3.17 GiB) to fit into requested memory, or `--kv-cache-memory=4186672640` (3.9 GiB) to fully utilize gpu memory. Current kv cache memory in use is 3.32 GiB.
+(Worker_TP1 pid=4209) INFO 12-09 10:23:53 [gpu_worker.py:955] Free memory on device (14.46/14.61 GiB) on startup. Desired GPU memory utilization is (0.94, 13.74 GiB). Actual usage is 9.45 GiB for consumed memory (weights + non-torch), 0.97 GiB for peak activation, and 0.0 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=3408891392` (3.17 GiB) to fit into requested memory, or `--kv-cache-memory=4186672640` (3.9 GiB) to fully utilize gpu memory. Current kv cache memory in use is 3.32 GiB.
+(EngineCore pid=4196) INFO 12-09 10:23:53 [core.py:380] init engine (profile, create kv cache, warmup model) took 24.25 s
+(EngineCore pid=4196) INFO 12-09 10:23:54 [kernel.py:408] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'], gelu_and_mul_sparse=['triton', 'native'])
+(MainProcess pid=4054) INFO 12-09 10:23:55 [hf.py:646] Detected the chat template content format to be 'string'. You can set `--chat-template-content-format` to override this.
+retries 2
+status {('dev', 'valid'): 4, ('test', 'valid'): 192, ('test', 'retry_valid'): 2}
+(MainProcess pid=4054) INFO 12-09 10:32:50 [utils.py:638] [shutdown] Process manager: send sigterm to process EngineCore
+(EngineCore pid=4196) INFO 12-09 10:32:50 [core.py:1409] [shutdown] EngineCore: trigger received signal=SIGTERM
+(EngineCore pid=4196) INFO 12-09 10:32:50 [core.py:1558] [shutdown] EngineCore: start mode=abort timeout=0s
+(EngineCore pid=4196) INFO 12-09 10:32:50 [core.py:1589] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=4196) INFO 12-09 10:32:50 [core.py:1422] [shutdown] EngineCore: exiting busy loop
+(EngineCore pid=4196) INFO 12-09 10:32:50 [multiproc_executor.py:474] [shutdown] Executor: waiting for worker exit count=2
+(Worker_TP0 pid=4208) INFO 12-09 10:32:50 [multiproc_executor.py:838] Parent process exited, terminating worker queues
+(EngineCore pid=4196) INFO 12-09 10:32:51 [multiproc_executor.py:481] [shutdown] Executor: all workers exited gracefully
++ python run_surprise.py hybrid
++ tail -40
+{('sah', 'misaligned_llm'): 1, ('sah', 'w_core'): 25, ('sah', 'w_llm'): 373, ('sgh', 'misaligned_llm'): 1, ('sgh', 'w_core'): 128, ('sgh', 'w_llm'): 1995}
+== core
+group                     MER  m_acc  w_acc stemF1 gramF1     n
+sah                     0.881  0.000  0.267  0.000  0.133     2
+sgh                     0.930  0.000  0.083  0.000  0.156     2
+== llm
+group                     MER  m_acc  w_acc stemF1 gramF1     n
+sah                     0.881  0.000  0.267  0.000  0.213     2
+sgh                     0.923  0.067  0.042  0.118  0.323     2
+== hybrid
+group                     MER  m_acc  w_acc stemF1 gramF1     n
+sah                     0.881  0.000  0.267  0.000  0.213     2
+sgh                     0.923  0.067  0.042  0.118  0.323     2
++ ls -la preds
+total 1188
+drwxr-xr-x 2 root root    4096 Dec  9 10:32 .
+drwxr-xr-x 5  501 staff   4096 Dec  9 10:12 ..
+-rw-r--r-- 1 root root    1049 Dec  9 10:22 core_dev.jsonl
+-rw-r--r-- 1 root root   59295 Dec  9 10:22 core_test.jsonl
+-rw-r--r-- 1 root root     623 Dec  9 10:32 hybrid_dev.jsonl
+-rw-r--r-- 1 root root   31566 Dec  9 10:32 hybrid_test.jsonl
+-rw-r--r-- 1 root root    2246 Dec  9 10:32 llm_dev_R.jsonl
+-rw-r--r-- 1 root root  117546 Dec  9 10:32 llm_test_R.jsonl
+-rw-r--r-- 1 root root  477670 Dec  9 10:22 pg_zs_b4_test.jsonl
+-rw-r--r-- 1 root root  477670 Dec  9 10:22 pg_zs_b4_test.jsonl.partial
+-rw-r--r-- 1 root root    8281 Dec  9 10:16 pg_zs_dev.jsonl
+-rw-r--r-- 1 root root    8281 Dec  9 10:16 pg_zs_dev.jsonl.partial
++ touch ./ALL_DONE

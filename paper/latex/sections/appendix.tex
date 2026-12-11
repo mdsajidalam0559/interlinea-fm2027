@@ -1,0 +1,674 @@
+\setcounter{table}{0}\setcounter{figure}{0}
+\renewcommand{\thetable}{A\arabic{table}}
+\renewcommand{\thefigure}{A\arabic{figure}}
+
+\section{Data Sources and Licences}
+\label{app:licences}
+
+Table~\ref{tab:licences} lists every external dataset and model we use; the middle block is
+non-glossed lexical material, of which only headword--gloss pairs were used. Hugging Face Hub identifiers:
+\code{lecslab/glosslm-corpus},
+\code{lecslab/polygloss-byt5-}\allowbreak\code{interleaved-2025-12-28} and
+\code{Qwen/Qwen3-32B-AWQ}.
+
+\begin{table*}[tb]
+\centering
+\caption{External resources and their licences.}
+\label{tab:licences}\vspace{2pt}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{5.0cm}>{\raggedright\arraybackslash}p{5.4cm}>{\raggedright\arraybackslash}p{4.4cm}@{}}
+\toprule
+Resource & Use in our system & Licence \\
+\midrule
+SIGMORPHON 2023 Gitksan \citep{ginn-etal-2023-findings} & training rows, lexicons & CC BY-NC-ND 4.0 \\
+SIGMORPHON 2023 Lezgi, Nyangbo & training rows, lexicons & CC BY-NC 4.0 \\
+SIGMORPHON 2023 Natugu & training rows, lexicons & none stated in the distributed files \\
+NINJAL Ainu Folklore \citep{nakagawa-etal-2016-ainu}, stand-alone release & audit only (outside the permitted training data) & CC BY-SA 4.0 \\
+GlossLM corpus \citep{ginn-etal-2024-glosslm} & rows of the target languages (ODIN, IMTVault and SIGMORPHON portions), filtered & Apache-2.0 \\
+PolyGloss code repository \citep{ginn-etal-2026-massively} & source of the SIGMORPHON files & none stated in the repository \\
+PolyGloss corpus \citep{ginn-etal-2026-massively} (gated) & audit of the draft model's training data only (P3), obtained after the system was frozen & none stated on the dataset card; access conditions accepted \\
+Shared-task data (development sets, Japhug training file, test inputs) & references, training rows, test inputs & none stated; used as distributed by the organisers \\
+\midrule
+\citet{fey-1986-amis}, \emph{Amis Dictionary} (digitised) & dictionary evidence in LLM prompts, Amis & CC BY-NC 3.0 \\
+ILRDF (Indigenous Languages Research and Development Foundation) online dictionaries, Amis and Tsou & dictionary evidence in LLM prompts & non-commercial research and education \\
+Wiktionary extracts (kaikki.org): Amis, Even, Central Kurdish & dictionary evidence in LLM prompts & CC BY-SA 4.0 / GFDL \\
+Lexibank CLDF word lists (Austronesian Basic Vocabulary Database, Austronesian Comparative Dictionary, oskolskayatungusic) & dictionary evidence: Amis, Tsou, Even, Japhug & CC BY 4.0 \\
+Thackston, Sorani Kurdish--English vocabulary \citep{thackston-2006-sorani} & dictionary evidence, Mukri Kurdish & no explicit licence; freely distributed by the author \\
+Jacques, Japhug dictionary (HimalCo Toolbox source) & collected; not used by a submitted system & open access; no licence text in the repository \\
+\midrule
+PolyGloss interleaved ByT5 checkpoint (2025-12-28) & draft model, off the shelf & none stated on the model card \\
+Qwen3-32B, AWQ-quantised \citep{qwen3} & LLM experiments (open weights) & Apache-2.0 \\
+Closed commercial LLM (API) & language cards, card vocabulary, synthetic sentences (not used by a submitted run); no predictions & commercial API terms \\
+\bottomrule
+\end{tabular}
+
+\end{table*}
+
+\section{Audit Details}
+\label{app:audit}
+
+Figure~\ref{fig:pitfalls} and Table~\ref{tab:leak-audit} give the counts behind
+\S\ref{sec:audit}.
+\textbf{P1.} In \code{lecslab/glosslm-corpus} the original split is recoverable from the
+identifier prefixes \code{st\_train\_}, \code{st\_dev\_} and \code{st\_test\_}; the split
+release is \code{lecslab/glosslm-corpus-split}.
+\textbf{P3.} Our development MER of the draft is far below the published PolyGloss test MER \citep{ginn-etal-2026-massively}, as P3 predicts (test/development): Gitksan
+0.597/0.239, Lezgi 0.357/0.272, Natugu 0.142/0.082, Nyangbo 0.222/0.184, Ainu 0.095/0.088. The
+train+dev pooling and 90/10 re-split (\code{train\_test\_split}, seed 0) are in \code{src/dataset/prepare\_dataset.py} of the PolyGloss
+repository (commit \code{5eef132}), which loads \code{lecslab/polygloss-corpus}. We obtained this gated corpus
+(revision \code{119dc241}) after our system was frozen and used it only for this audit. Replaying the re-split with
+the pinned \code{datasets} 3.5.0 places in the reconstructed training split 38 of the 42 Gitksan development sentences, Lezgi
+46/51, Natugu 85/99, Nyangbo 208/225, Ainu 192/214 and Japhug 629/720; the rest fall in the reconstructed validation
+split, a random tenth, except 29 Japhug sentences absent from the corpus. Draft MER, training split against
+validation split: Gitksan 0.224/0.388 ($p=.02$), Lezgi 0.267/0.327, Natugu 0.077/0.111, Nyangbo 0.174/0.309
+($p=.009$), Japhug 0.130/0.173 ($p=.01$; the 29 absent sentences, not a random draw: 0.267), Ainu 0.089/0.087;
+jointly for all six languages $p=.006$ (one-sided permutation tests, stratified by language; without Ainu, as a
+sensitivity check, $p=.004$; \nolinkurl{results/polygloss_resplit.json}). This is consistent with the released
+checkpoint having been trained this way, but the replay cannot confirm its corpus revision, order or configuration,
+and its training data are not released. The probe: on Arapaho, Tsez and Uspanteko (SIGMORPHON 2023 languages outside this task), for sentences
+unique to their split, the checkpoint reproduces the gold gloss line exactly for 49.5\% of training, 48.8\% of
+development and 38.3\% of test sentences (test against development $p<.001$; unchanged after length matching;
+clearest for Uspanteko, not significant for the other two alone). For Japhug, 692 of the 720 development
+transcriptions also occur in GlossLM, where the draft has MER 0.134 against 0.275 on the other 28. Test inputs
+against the corpus (\nolinkurl{results/polygloss_corpus_overlap.json}): every \existing{} test sentence is in its
+test split. In its training files, matching within the same language and keeping word boundaries, occur only six
+Ainu formulae of 3--5 words, 20 Nyangbo sentences of at most five words and one Lezgi sentence, all 21 also in the
+official training files. Looser matching (any language, boundaries and diacritics dropped) adds four one- or two-word
+Nyangbo candidates, matched to other languages or to a different tone
+spelling, not duplicates.
+\textbf{\newset{} test stories.} Every \newset{} test input was compared with all GlossLM rows, raw
+ODIN, our references and the dictionary examples (exact, substring, shared word 5-gram): no match for
+Amis, Tsou, Even or Mukri Kurdish, and the Fieldwork collection has none of the five languages. Five
+IMTVault examples from \citet{jacques-2021-grammar} quote parts of six Japhug test sentences (matching ignores
+accents); the four among our references are dropped, changing no output. The same five examples are in the PolyGloss corpus's
+training files, so the draft model has probably seen them; the corpus has no Amis, Tsou, Even or Mukri Kurdish
+sentence at all. Three such quotations in the official Japhug training file are kept.
+\textbf{Japhug notation.} IMTVault rows, and after them the draft, write person markers with arrows (\code{3$\rightarrow$3'}, \code{1$\rightarrow$2}); the shared-task files, and per the organisers the test gold, use raw \LaTeX{} (\code{3\textbackslash flobv\{\}}, \code{1\$\textbackslash to\$2}). We convert both the IMTVault rows and Core's Japhug output to the raw-\LaTeX{} notation.
+\textbf{Scorer.} For an empty or punctuation-only prediction the official scorer charges the
+sentence its number of gold morphemes, unclamped: with one such line for a five-morpheme sentence in a two-sentence set
+the MER is 2.5, where a placeholder gloss gives 0.5; an all-empty set raises an error.
+
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\columnwidth]{robustness_extra/exp1_shift.pdf}
+\caption{Synthetic convention shift: development MER of Core by number $k$ of reference
+sentences when references and gold keep the original convention or follow one the draft model
+has never seen (tags renamed, suffix runs fused, or both); Lezgi left, Natugu right. Top: Core's setting without a same-source split
+(no gate, tag mapping); bottom: the gated setting without mapping; each row includes its own unshifted curve.
+Ticks at the left: the draft alone.
+Mean $\pm$ s.d.\ over 10 draws.}
+\label{fig:synthetic-shift}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\columnwidth]{figures_pro/fig_pitfalls_pro.pdf}
+\caption{Held-out sentences that a participant meets, with gold glosses, in the data released for or linked from the task.
+P1: share of shared-task test inputs in the unsplit GlossLM file, and the share still present
+after dropping rows whose identifier marks them as development or test. P2: shared-task Ainu
+test identifiers in the training split of the stand-alone NINJAL release (since ruled outside the permitted data). P3: Japhug
+development transcriptions found in GlossLM.}
+\label{fig:pitfalls}
+\end{figure}
+
+\input{generated/audit_table}
+
+\section{Formal Definitions}
+\label{app:formal}
+
+Notation is that of \S\ref{sec:task} and \S\ref{sec:lexicon}. $R_\ell$ is the set of glossed
+sentences $(x,y)$ available for language $\ell$, each with a weight $\alpha$.
+
+\paragraph{Word lexicon.}
+Let $\kappa$ lower-case a word and strip discourse-transcription marks, and let
+$n_{x,y}(w,g)=|\{j:\kappa(x_j)=\kappa(w),\ y_j=g\}|$ for a sentence whose two lines have equally
+many words (0 otherwise). The lexicon is the weighted count
+\begin{equation}
+\label{eq:lex}
+N_\ell(w,g)=\sum_{(x,y,\alpha)\in R_\ell}\alpha\; n_{x,y}(w,g),
+\end{equation}
+with $G(w)=\{g: N_\ell(w,g)>0\}$, $g^\ast(w)=\arg\max_g N_\ell(w,g)$, count
+$c(w)=N_\ell(w,g^\ast)$ and share $s(w)=c(w)/\sum_g N_\ell(w,g)$. A known word is trusted if
+$c(w)\ge c_{\min}$ and $s(w)\ge s_{\min}$; a known but untrusted word overrides the draft if
+$d_j\notin G(w)$ (second case of Eq.~\ref{eq:compose}), which the main Ainu setting switches off; if the draft has no gloss for some word of the
+sentence, every known word is trusted, and a word with neither a lexicon entry nor a draft
+gloss receives the placeholder \code{???}.
+
+\paragraph{Morpheme-level transfer $\tau_\ell$.}
+The draft's gloss word is $d_j=a_{j1}\cdots a_{jK}$ with segments $m_{j1}\cdots m_{jK}$. Each
+morpheme is assigned a slot $\pi_k$: prefix (before the first lexical, i.e.\ non-tag, gloss), stem
+(that gloss) or suffix (after it). Let $M_\ell(\pi,m,a)$ be the weighted number of reference morphemes with form
+$m$ in slot $\pi$ glossed $a$, $a^\ast=\arg\max_a M_\ell(\pi_k,m_{jk},a)$ and $t$ its share.
+Then
+\begin{equation}
+\label{eq:transfer}
+\begin{aligned}
+a_{jk}\leftarrow a^\ast \iff{} & M_\ell(\pi_k,m_{jk},a^\ast)\ge 1,\ \ t\ge 0.6,\\
+ & M_\ell(\pi_k,m_{jk},a_{jk})=0 .
+\end{aligned}
+\end{equation}
+Segmentation and separators are left as drafted.
+
+\paragraph{Tag mapping.}
+Let $I_\ell$ be the tags occurring in the reference sentences and $\nu$ the format
+normalisation of \S\ref{sec:convention}, which also upper-cases any capitalised tag of at most
+four letters. For reference sentences whose normalised draft and gold agree in word count, and
+words that agree in morpheme count, let $C_\ell(u,v)$ count the positions where draft morpheme
+$u$ faces gold morpheme $v$ and at least one of them is a tag, and let
+$v^\ast(u)=\arg\max_v C_\ell(u,v)$. The mapping is
+\begin{equation}
+\label{eq:map}
+\rho_\ell(u)=
+\begin{cases}
+v^\ast(u) & \text{if } u\notin I_\ell,\ v^\ast(u)\neq u \text{ and}\\
+          & C_\ell(u,v^\ast)\ge 0.6\sum_v C_\ell(u,v),\\
+u & \text{otherwise,}
+\end{cases}
+\end{equation}
+and every draft morpheme is rewritten as $\rho_\ell(\nu(a_{jk}))$ before
+Eq.~\ref{eq:compose} is applied.
+
+\paragraph{Evaluation protocol.}
+Let $f(x;R,\rho)$ be the system. For a development sentence $(x_i,y_i)\in D_\ell$ we report
+\begin{equation}
+\label{eq:loo}
+\hat y_i=f\bigl(x_i;\ R^{\mathrm{tr}}_\ell\cup(D_\ell\setminus\{(x_i,y_i)\}),\ \rho_\ell^{(-i)}\bigr),
+\end{equation}
+where $R^{\mathrm{tr}}_\ell$ are the training rows of $\ell$ and $\rho_\ell^{(-i)}$ is fitted
+on $D_\ell\setminus\{(x_i,y_i)\}$. Leave-one-out does not hold out (a) the hand-written cards, written with all of $D_\ell$ in view,
+or (b) sentences in the draft model's own training data (P3). The test
+system is $f(x;\,R^{\mathrm{tr}}_\ell\cup D_\ell,\ \rho_\ell)$.
+
+\section{Settings}
+\label{app:config}
+
+Table~\ref{tab:config} lists the settings that Eq.~\ref{eq:rule} assigns, the Ainu exception of
+the main run (Appendix~\ref{app:tuning}) and the per-language variant of Table~\ref{tab:main}. Figure~\ref{fig:main-results} shows the development scores of
+Core under these settings, with per-language intervals.
+
+\begin{figure*}[tb]
+\centering
+\includegraphics[width=\textwidth]{figures_pro/fig_main_results_pro.pdf}
+\caption{Development MER per language and track (lower is better), leave-one-sentence-out. Teal:
+draft; blue: Core under the one rule; hatched orange: the LLM branch with generic language cards
+(only for the four languages without a same-source training split, marked $^\circ$; the track
+average takes the Core value for Japhug). On Ainu, Core under the one rule is worse than the draft (not significant); the main Ainu setting scores 0.075 (Appendix~\ref{app:tuning}). Error bars:
+95\% bootstrap intervals over sentences (10{,}000 resamples); none is drawn for Even and Mukri
+Kurdish, which rest on two sentences each.}
+\label{fig:main-results}
+\end{figure*}
+
+
+\begin{table}[!htbp]
+\centering
+\caption{Settings of Core. Transfer uses count $\geq 1$ and share $\geq 0.6$. Training rows have weight~1,
+or 0.2 for ami, eve, tsu (all other-source; ckb has none); development references have weight~1. Ovr.: lexicon override, the second case of
+Eq.~\ref{eq:compose}. In all \existing{} and Japhug settings a draft line whose word count differs from the transcription's is
+kept whole (the per-language variant of Table~\ref{tab:main}, $\dagger$, re-aligns it, except for Ainu).}
+\label{tab:config}\vspace{2pt}
+\small
+\setlength{\tabcolsep}{2.2pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Languages & $c_{\min}$ & $s_{\min}$ & Transf. & Ovr. & Map \\
+\midrule
+git, lez, ntu, nyb, jya & 1 & 0.9 & yes & yes & no \\
+ain, main run & 1 & 0.9 & no & no & no \\
+ami, tsu, eve, ckb & \multicolumn{2}{c}{all trusted} & yes & -- & yes \\
+\midrule
+ain, variant$^\dagger$ & 1 & 0.6 & no & no & no \\
+\bottomrule
+\end{tabular}
+
+\end{table}
+
+\section{Prompts and Language Cards}
+\label{app:llmprompt}
+
+\paragraph{Draft model.} The training template of the PolyGloss interleaved model, which we
+reproduce exactly (\code{\{...\}} are slots; a missing translation is written as \code{None};
+the first three lines below are one line in the template):
+
+{\scriptsize
+\begin{verbatim}
+Predict the glosses and morphological
+segmentation (in parentheses) for the
+following text in {language}.
+
+Text in {language}: {transcription}
+Translation in {metalanguage}: {translation}
+
+Output:
+\end{verbatim}
+}
+
+\paragraph{LLM, system message.} ``You are an expert field linguist. You produce
+morpheme-by-morpheme interlinear glosses following the Leipzig Glossing Rules and, above all, the
+exact conventions of the reference corpus you are shown.''
+
+\paragraph{LLM, user message.}
+(1)~\emph{Language notes}: the language card, if any;
+(2)~\emph{Reference examples}, introduced as gold annotations from the same corpus and annotator,
+each as text, translation and a word--segmentation--gloss table;
+(3)~\emph{Additional examples} from other sources, with the note that their tag names may differ
+and that the reference corpus takes precedence;
+(4)~the \emph{Task}: text, translation, the numbered words, the attested analyses of each word
+form with counts, public dictionary entries for unattested words (``dictionary English, not
+gloss conventions''), the draft as a table (``often right about morpheme boundaries and
+meanings, but may use wrong tag names''), and the instruction to output exactly one
+tab-separated line per word with no explanation. At most 1{,}024 new tokens are generated.
+The dictionary block was present in every reported run except the hand-written-card development run (Table~\ref{tab:main}, last row) and the 40-sentence subset comparison (Appendix~\ref{app:repro}), whose prompts predate the dictionary integration; the leak-free, split-half and test runs all include it.
+
+\paragraph{Language cards.}
+A hand-written full card has a part attested in the development gold and a part marked
+``grammar, unattested in dev''; the generic card is the second part only, minus three statements found to derive from development sentences (removed before the final runs) and without any word that occurs only in the test inputs. The automatic part
+of the main system's card lists, from the reference sentences of the fold, up to 40 function
+words and 40 lexical items with their most frequent gloss, and the tag inventory. The grammar-derived parts were summarised
+by the closed LLM, for Even from \citet{malchukov-1995-even} and \citet{pakendorf-aralova-2020-even}, and for Mukri
+Kurdish from \citet{asadpour-etal-2025-practical}, \citet{opengin-2016-mukri} and \citet{thackston-2006-sorani}. The hand-written Amis and Tsou cards were written from the development gold, the public dictionaries listed in Table~\ref{tab:licences} (Fey's Amis--English dictionary and the ILRDF e-dictionaries) and general descriptions of Formosan voice systems; no grammar example sentences were copied. A Japhug
+card exists, written from \citet{jacques-2021-grammar}, but is used by no submitted system. Excerpt of the
+hand-written Amis card:
+
+{\scriptsize
+\begin{verbatim}
+Glossing conventions (dev gold; follow exactly):
+- Voice: mi- = AF (mi-nukay AF-go.home);
+  <um> = <AF> (r<um>akat = <AF>walk);
+  -en = PF (dakaw-en ride-PF).
+Function words attested in dev (word = gloss):
+ku = NOM | nu = GEN | tu = OBL | i = LOC | ...
+Grammar-derived, NOT attested in dev:
+- Pronouns (grammar, unattested in dev):
+  kaku 1SG.NOM, aku / maku 1SG.GEN, ...
+\end{verbatim}
+}
+
+\section{Examples}
+\label{app:examples}
+
+Figure~\ref{fig:igt} shows the task format, and Table~\ref{tab:examples-systems} compares the
+draft and Core with the gold glosses on one development sentence per low-resource language.
+
+\begin{figure}[!htbp]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lll@{}}
+\toprule
+\multicolumn{3}{@{}l}{Input: transcription}\\
+\multicolumn{3}{@{}l}{\textit{Zbz sc tqwaipele tqnginipenge kraesz'mz}}\\
+\midrule
+Word & Segmentation & Gloss (target)\\
+\textit{Zbz} & \textit{zbz} & so.then \\
+\textit{sc} & \textit{sc} & \gl{PFV} \\
+\textit{tqwaipele} & \textit{tq-wai-pe-le} & \gl{RL}-do-\gl{COS}-\gl{3MINIA} \\
+\textit{tqnginipenge} & \textit{tq-ngini-pe-nge} & \gl{RL}-become-\gl{COS}-\gl{1MINII} \\
+\textit{kraesz'mz} & \textit{kraesz'mz} & sixth \\
+\midrule
+\multicolumn{3}{@{}l}{Translation (given for some sentences)}\\
+\multicolumn{3}{@{}l}{`So then that's how I became the sixth.'}\\
+\bottomrule
+\end{tabular}
+\caption{A Natugu IGT from the task description. Systems receive the transcription (and
+sometimes the translation) and predict the gloss line; segmentation is optional. In the examples of this appendix
+grammatical labels are in small capitals; in running text we print tags in typewriter where
+the literal string matters.}
+\label{fig:igt}
+\end{figure}
+
+\input{generated/examples}
+
+\section{Statistics, Error Decomposition and Learning Curves}
+\label{app:significance}
+
+Table~\ref{tab:significance} gives the paired bootstrap behind \S\ref{sec:experiments},
+Table~\ref{tab:error-decomposition} and Figure~\ref{fig:error-decomposition} the error
+decomposition of \S\ref{sec:analysis}, and Figure~\ref{fig:learning-curve} the per-language
+learning curves. In Table~\ref{tab:significance}, ``Lex+PG'' is the word lexicon plus draft
+with one global gate ($c_{\min}{=}1$, $s_{\min}{=}0.6$), which differs from the per-language
+row of Table~\ref{tab:main} (0.131 / 0.456). Against that row Core lowers MER by 0.014 on \existing{} ($p=.002$) and
+by 0.008 on \newset{} ($p<.001$) at track level, and by 0.016 on Ainu ($p<.001$).
+
+\input{generated/significance_table}
+
+
+\input{generated/error_table}
+
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\columnwidth]{figures_pro/fig_error_decomposition_pro.pdf}
+\caption{What the draft gets wrong on the \newset{} development sets: share of missed gold
+morphemes per category. Here hue encodes the error family, not the system component.
+\emph{Consistent rename} is an oracle upper bound, fitted on the evaluated sentences; hatched
+categories are structural. Japhug is split into development sentences found in GlossLM
+and the rest. Rows with $n{=}2$ are anecdotal.}
+\label{fig:error-decomposition}
+\end{figure}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\columnwidth,height=0.78\textheight,keepaspectratio]{figures_pro/learning_curve_panels_pro.pdf}
+\caption{Development MER against the number $k$ of same-source reference sentences, per language
+(mean $\pm 1$ s.d.\ over draws). Solid: Core (lexicon and draft); dashed with squares: the
+lexicon alone; dashed horizontal line: the draft. In the Tsou panel Core and the lexicon-only curve coincide.
+Japhug is split into development sentences found in GlossLM and the rest. The Ainu panel has no curve: Ainu has no
+same-source training rows in the permitted data. Same-source pools are the rows of the direct SIGMORPHON release (Gitksan 31,
+Lezgi 594, Natugu 788, Nyangbo 1,410) and the Japhug training file, without the GlossLM copies counted in Table~\ref{tab:data}.}
+\label{fig:learning-curve}
+\end{figure}
+
+\paragraph{What each component corrects and damages.} Adding Core's components one at a time (leave-one-out), we
+count the words, in sentences where both lines and the gold have equally many words, that a component corrects (wrong
+before, right after) or damages (right before, wrong after). The word lexicon does most of the work: corrected /
+damaged Gitksan 61/3, Nyangbo 89/15, Japhug 199/114, Amis 34/0, Tsou 108/1. Morpheme-level transfer adds less and is
+mixed where the conventions are known (Natugu 19/3, Japhug 33/42; Amis 4/0, Tsou 1/0). In leave-one-out, tag mapping corrects no
+whole word but fixes morphemes inside words (Tsou 0.404 to 0.395, Amis unchanged); on Even, glossed from one reference
+sentence, it undoes the lexicon's gain (0.591 back to 0.629), and on Mukri Kurdish no component changes a gloss. On
+random held-out halves the lexicon corrects 90 and damages 3 words on Amis, 287 and 4 on Tsou. Re-segmenting unknown
+words from the morpheme lexicon of the references, which Core does not do, damages far more than it corrects where the
+draft model knows the conventions (Japhug 47/565, Nyangbo 10/103, Natugu 6/53, Ainu 7/50) and changes almost nothing
+on Amis and Tsou (Tsou 1/0): segmentation is repaired by recurring word forms, not by a lexicon of their parts
+(\nolinkurl{results/component_effects.json}).
+
+\paragraph{Beam oracle.} Choosing the best of the draft's four beams with the gold lowers MER by half on Ainu (0.089
+to 0.042) and by a quarter on Japhug (0.139 to 0.101), where the model knows the conventions, but by 14\% on Amis
+(0.786 to 0.679) and hardly on Tsou (0.967 to 0.962); Even and Mukri Kurdish are unchanged. For words that beam~1 gets wrong with a different number of
+morphemes than the gold, another beam has the gold gloss for none on Amis, Tsou, Even and Mukri Kurdish, 0--10\% on
+Gitksan, Lezgi, Nyangbo and Japhug, 25\% on Natugu and 53\% on Ainu; for the other wrong words, 0--8\% on the four
+low-resource languages and 13--54\% elsewhere. For the structural errors measured on the four low-resource languages
+(43 words in aligned sentences: Amis 8, Tsou 26, Even 4, Mukri Kurdish 5), no other beam contains the exact gold
+gloss; this does not exclude beams whose segmentation would become correct after convention mapping
+(\nolinkurl{results/beam_oracle.json}).
+
+\section{Annotator Control, LLM Cards and Split-Half Test, Reviewing Aids}
+\label{app:extra}
+
+\paragraph{Annotator control.} Table~\ref{tab:same-other} gives the scores behind
+\S\ref{sec:analysis}; in these runs the references are the $k$ sentences only ($k{=}0$: no references, format
+normalisation only, hence below the draft's MER). For Core's wrong stems, the gold stem occurs in the
+translation for 29--67\% per language and the wrong stem for 16--70\%.
+
+\input{generated/annotator_table}
+
+\paragraph{LLM cards and split-half test.} Figure~\ref{fig:llm-cards} shows the leave-one-out
+card ablation. In the split-half test (three random splits and one blocked split, two folds
+each) the lexicons, the tag mapping, the prompt references and the automatic card come from one
+half of the development sentences and the other half is scored. Random halves (blocked in
+parentheses), LLM with generic card only: Amis 0.486 (0.561), Tsou 0.417 (0.490); with the
+automatic card added: Amis 0.455 (0.475), Tsou 0.427 (0.446); Core: Amis 0.427 (0.492), Tsou 0.493
+(0.566). The cards contain no word that occurs only in the test inputs and no statement derived
+from development sentences. Earlier versions, automatic-card LLM: with test-only words, Amis 0.433
+(0.463), Tsou 0.370 (0.413); with three development-derived statements (the run after which the
+hybrid was defined), Amis 0.457 (0.504), Tsou 0.377 (0.417), hybrid 0.410 (0.434) and 0.415
+(0.489). On that run, a rule fixed in advance (the LLM replaces Core if at least as good on both blocked splits)
+failed on Amis (0.504 against 0.492) and held on Tsou; Core glossed attested Amis words better, which led to the
+hybrid. Hybrid against Core, mean difference with sentence-level bootstrap interval, blocked:
+Amis $-$0.049 [$-$0.107, 0.010], Tsou $-$0.068 [$-$0.118, $-$0.016]; random: Amis $-$0.004
+[$-$0.061, 0.063], Tsou $-$0.052 [$-$0.090, $-$0.018]. Word accuracy on attested words, Core
+against LLM: Amis 95\% against 86\% (81\% with the earlier cards), Tsou 82\% against 84\%. Even and Mukri
+Kurdish have one reference sentence per half and are not interpreted. Few-shot LoRA on the draft
+model (rank 16, three epochs, learning rate $5\times10^{-4}$, fold references repeated six times plus
+25 rows per other language, trained before the Ainu ruling) scored Amis 0.513 and Tsou 0.521 on one random 2-fold split
+(seed 0), against the draft's 0.786 and 0.967.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures_pro/fig_llm_cards_pro.pdf}
+\caption{Language-card ablation for the LLM branch, development MER, leave-one-sentence-out.
+Hatched: cards written by hand from all development sentences, hence optimistic. Error bars:
+95\% bootstrap intervals over sentences.}
+\label{fig:llm-cards}
+\end{figure}
+
+\paragraph{Reviewing aids.} In the in-order simulation, sentence $i$ is glossed from sentences
+$1,\dots,i-1$ and its gold gloss is then added. With the sentences of the story alone Core's MER is 0.458
+(Amis) and 0.485 (Tsou); adding the other-source training rows, as in the submitted
+configuration, gives 0.472 and 0.525. For word-level flagging on languages with known
+conventions (leave-one-out), the more confident half of the words is 99\% correct (85\% overall). On Amis and
+Tsou (in-order simulation) the draft model's score and beam agreement have AUROC 0.51 and 0.52; ranking by lexicon
+support gives 0.87, with 83\% precision on the better-supported half and chance level beyond
+it. These analyses rest on 28 sentences of two stories. The confidence score of \S\ref{sec:analysis} is the unweighted mean,
+fixed in advance, of four signals: the word's support in the reference lexicon, agreement of Core with the draft,
+agreement of the four beams, and the draft's sentence score. Words are scored only in sentences whose Core and gold
+lines have equally many words: 57\% of the gold words for Ainu, 81\% for Tsou, 95--100\% for the other languages;
+the 77\% and AUROC 0.87 are macro averages over the known-convention languages. The condition uses the gold, so these
+results are conditional on gold-aligned sentences, not an inference-time review rule: the observable check (Core
+keeps the draft's line whole) misses three excluded Tsou, one Ainu and four Japhug sentences.
+
+\paragraph{Hybrid fallback.} Where the LLM's or Core's line is not word-aligned with the transcription, the
+hybrid keeps the whole LLM line: on the test set for 4 Amis, 8 Tsou and 1 Even sentence (main run; without
+candidate analyses 3 Amis); on the blocked
+split-half evaluation for 3 of the 18 Tsou sentences (none for Amis), which account for 0.021 of the hybrid's
+0.068 gain over Core there.
+
+\paragraph{Candidate analyses of unattested words.}\label{app:evidence}
+Even and Mukri Kurdish weigh 40\% of the \newset{} average, yet almost none of their test words occur in the
+references, so their glosses come from the LLM's handling of unseen forms. We therefore tested, under a rule fixed
+before the GPU run (\code{fm27/tuning/EVIDENCE\_RULE.md}), adding candidate analyses of each unattested word to the
+prompt: up to three suffixes and two prefixes attested in segmented glossed rows (references first, other-source rows
+marked as such) are stripped from the word, and an analysis is shown only if the remaining stem has a gloss in the
+references, failing that in other-source glossed rows (labelled ``other sources'' in the prompt), or failing both an
+entry in the public dictionary (\code{fm27/morph\_hints.py}; one procedure for all languages, nothing
+hand-written). Because Even and Mukri Kurdish have two development sentences each, the decision was taken on
+two-reference episodes of Amis and Tsou: the references are two development sentences (six random pairs and the first
+two of the story), the targets all others, and card, lexicon, Core and routing are rebuilt from the two references.
+The analyses fired in 41 of 56 Amis target prompts and in no Tsou prompt (Tsou's other-source rows are unsegmented),
+so the rule, amended before the run, required both the hybrid and the LLM alone to improve on Amis. Both did: hybrid
+0.512 to 0.486, LLM alone 0.549 to 0.519 (Core 0.553). Without dictionary entries the hybrid scores 0.566 on Amis and
+0.688 on Tsou (with them: 0.512, 0.669). The Amis gain is fragile: the hybrid improves in five of the seven episodes
+and worsens in two (with minus without: first two sentences $+$0.025; random pairs $-$0.044, $-$0.017, $-$0.015,
+$-$0.080, $+$0.005, $-$0.055), among them the episode with the first two sentences of the story as references (0.463 to 0.488;
+LLM alone 0.513 to 0.553); one sentence (\code{amis\_sent\_004}) gives 62\% of the net gain; averaging each target
+sentence's difference over its episodes and resampling the ten sentences gives $-$0.025, 95\% interval
+[$-$0.057, $+$0.001] (\nolinkurl{results/episode_sensitivity.json}). On the original split halves, under a second rule
+fixed before the run (\code{fm27/tuning/HALVES\_HINTS\_RULE.md}), both prompt versions were re-run in one session
+with the same settings (Table~\ref{tab:halves-hints}). This paired re-run is not the earlier run of
+Table~\ref{tab:main}: without analyses it reproduces that run's LLM output on 109 of 112 lines (Amis 39/40, Tsou
+70/72; inference is not bit-identical across sessions), hence Tsou blocked 0.503 here against 0.499 there. The LLM
+alone improves on Amis from 0.455 to 0.411 (random) and from 0.475 to 0.463 (blocked); on Tsou 4 of 72 prompts
+change. The 40 Amis target evaluations cover ten distinct sentences: 14 improve, 9 worsen, two sentences give 84\% of
+the net gain, and the Amis objective (mean of random and blocked) changes by $-$0.036, 95\% interval [$-$0.081,
+$+$0.005] (each sentence's differences averaged within each scheme, schemes weighted equally, bootstrap over the ten
+sentences; \nolinkurl{results/halves_hints.json}). The result supports keeping the analyses under the stated rule;
+it does not establish a reliable gain on new stories. This is evidence from one story.
+
+\begin{table}[!htbp]
+\centering
+\caption{Hybrid MER on the original split halves, paired re-run in one session with identical settings: without (C0)
+and with (C1) candidate analyses in the LLM prompt.}
+\label{tab:halves-hints}\vspace{2pt}
+\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+ & C0 & C1 \\
+\midrule
+Amis, random halves & 0.423 & 0.363 \\
+Amis, blocked halves & 0.443 & 0.432 \\
+Tsou, random halves & 0.440 & 0.439 \\
+Tsou, blocked halves & 0.503 & 0.503 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+ We adopted the analyses for the \newset{} main run; on the test set they change
+225 of 510 prompts (Amis 144, Tsou 19, Even 33, Mukri Kurdish 29) and 187 gloss lines of the earlier main run (119, 13,
+26, 29), and the earlier main run is submitted as a
+contrastive run. The basis is weak (ten distinct Amis sentences, one language), the analyses deployed for Tsou, Even
+and Mukri Kurdish could not be validated, and the split-half rows of Table~\ref{tab:main} are without them
+(\nolinkurl{results/episodes.json}).
+
+\paragraph{Format repair (main run).}
+\label{app:repair}
+Three of the 510 test outputs of \code{v8\_main} were malformed (a missing row, explanations inside gloss cells,
+\texttt{...} as glosses), and the parser dropped valid answers that used a literal \texttt{<TAB>} as separator. A rule
+fixed before the run (\code{fm27/tuning/REPAIR\_RULE.md}) reads such separators, validates each output (one row per
+word, in order, one gloss token per word), retries an invalid output once with the problems listed, and otherwise
+fills unusable cells with the draft's gloss; no gloss is written by hand. It was to be adopted if not worse than
+\code{v8\_main} in any of six development cells (Amis and Tsou: random halves, blocked halves, episodes). It was better
+or equal in all six (Amis random halves 0.363 to 0.360, Tsou random halves 0.439 to 0.434, Tsou episodes 0.669 to
+0.666; the rest unchanged), so \code{v9\_main} is the main run and \code{v8\_main} a contrastive run. On the test set it
+changes two \newset{} lines (one Amis, one Tsou) and leaves \existing{} unchanged. Both development retries remained
+invalid; observed development gains came from parser recovery and fallback, while two test retries produced valid
+outputs. A second pass registered with it, in
+which the LLM revises each word not attested in the references given the current analysis, improved Amis random halves
+(0.360 to 0.339) but worsened both blocked cells (Amis 0.432 to 0.438, Tsou 0.503 to 0.511) and the Tsou objective,
+and was not adopted (\nolinkurl{results/repair_correct.json}).
+
+\paragraph{Optional surprise track (Sakha, Shughni).}\label{app:surprise}
+On 8 December the organisers released two surprise languages, Sakha (44 test sentences, English translations) and
+Shughni (150, Russian translations; glosses in English), with two development sentences each. We submitted the \newset{}
+main system unchanged: both languages lack a same-source training split, so they fall under the low-resource branch of
+the one rule (Core with the lexicon gate off and tag mapping on, the LLM with candidate analyses and format repair, the
+word-level hybrid). Nothing was tuned for them, and neither occurs in our training data. PolyGloss was prompted with
+the Glottolog names (Yakut, Shughni) and with the actual translation language (``Translation in Russian'' for
+Shughni). The generic cards were drafted for this track with a closed LLM from general knowledge of the published
+descriptions \citep{stachowski-menz-1998-yakut,edelman-dodykhudoeva-2009-shughni}, not checked line by line against
+them. A recorded audit (\nolinkurl{surprise/card_audit.py}) confirms that no card contains a word occurring only in the
+test inputs (two suffix fragments excepted), a tag name from the development glosses other than the generic Leipzig
+label \gtag{3SG}, or a mixed-script token; token checks cannot establish semantic independence. The automatic card part
+and the references are the two development sentences; no public dictionary was used. One of the 194 LLM outputs needed
+the corrective retry and was then valid; none used the fallback. The run used two 16\,GB A16 GPUs instead of T4s. Two
+development sentences per language allow only a sanity check (leave-one-out MER, draft / Core / hybrid: Sakha
+1.000 / 0.881 / 0.881, Shughni 0.907 / 0.930 / 0.923), not model selection (\nolinkurl{surprise/results_v2/}).
+
+\section{Selection of the Final Settings}
+\label{app:tuning}
+
+After the Ainu training split was ruled out, we scored 89 settings of Core (lexicon gate, handling of misaligned
+draft lines, transfer on or off and its thresholds, morph table, morph-lexicon fallback) by leave-one-out on the
+development sentences of the six languages that use Core alone (\code{fm27/tuning/}). A language moves from the
+one-rule setting to its best setting only if (1)~choosing on one half of its development sentences and scoring
+on the other, over 20 random 2-fold splits and one blocked one (not the three-split protocol of Appendix~\ref{app:extra}), beats the one-rule setting, and (2)~the best setting
+beats it in a paired bootstrap ($p<.05$). The rule was fixed before the first 25 settings were scored; the other
+64, variants of the transfer settings, were added afterwards and judged by the same rule. Only Ainu passes: transfer off and the
+draft kept for untrusted words, 0.104 to 0.075 (condition~1: $-0.028$ MER; condition~2: $p<.001$). Condition~1 splits a fixed
+matrix of leave-one-out scores, so each half was glossed with the other half among its references; it checks that
+the choice is stable, not that it holds on unseen sentences, and the bootstrap of condition~2 is conditional on a
+setting chosen on all development sentences. In an isolated re-check, with its rule written before it ran
+(\code{fm27/tuning/ISOLATED\_RULE.md}), the setting is chosen on one half from that half's references alone and the
+other half is glossed from them: selection beats the one rule by 0.021 MER (blocked split 0.039; 41 of 42 splits).
+The setting chosen on a half is the draft alone in 28 splits and our Ainu setting in 10; all chosen settings have
+transfer off, so the evidence supports switching transfer off for Ainu rather than this exact setting. Lezgi's best (0.207,
+re-aligned draft lines) fails ($p=.36$); no other language gains more than 0.0013. Adding the excluded Fieldwork Ainu training split would not change
+the choice: Core then scores 0.076 in this setting and 0.084 under the one rule. Ainu stays
+in the first case of Eq.~\ref{eq:rule}, where it was when the rule was fixed; the second case (no gate, tag mapping) gives 0.157.
+
+Three further candidates failed rules fixed before their runs. The LLM in Qwen3's thinking mode (temperature 0.6,
+seed 0) improves the hybrid on random halves (Amis 0.423 to 0.393, Tsou 0.440 to 0.428) but not on blocked halves
+(0.443 to 0.484, 0.499 to 0.536), and the blocked split is the one that resembles an unseen story. A consistency
+vote (each word form takes the gloss its drafts receive in at least 80\% of at least five occurrences across all
+development and test inputs) lowers Even's two-sentence score (0.629 to 0.591) but raises Nyangbo (0.114 to 0.116)
+and Japhug (0.125 to 0.126). Glossing each unattested word form once from a concordance of all development and test
+inputs, with the clean cards (generic and automatic parts only), also helps random halves of Amis (0.423 to 0.402) but loses on blocked halves of both
+languages (0.443 to 0.511, 0.499 to 0.548); its earlier promise (0.315 and 0.374 on Amis and Tsou with leave-one-out)
+came with the hand-written cards.
+
+One candidate passed its rule but changes no submitted output. On the blocked Tsou halves, where Core and the LLM
+disagree on a word attested in the reference half, the LLM was right in 10 of 11 cases: the down-weighted
+other-source rows outvoted a few references (\code{mo}: \gtag{AUX.AF} twice against \gtag{AV-Rea} 16 times at
+weight 0.2). Letting the references decide for every word form they attest, a rule we defined from this diagnosis
+on the same sentences, leaves Amis unchanged and improves the Tsou hybrid from 0.440 to 0.402 (random halves) and
+from 0.499 to 0.452 (blocked; Core alone 0.566 to 0.500). With all development sentences as references no attested
+word is outvoted, and the test output is identical in all 510 sentences; the split-half comparisons of
+Table~\ref{tab:main} understate Core and the hybrid on Tsou accordingly.
+Dropping the four languages' other-source training rows altogether, an analysis rather than a candidate, does about
+as well (Tsou leave-one-out 0.389, against 0.395 pooled and 0.387 with precedence; Tsou hybrid halves 0.402 / 0.451;
+Core on Amis halves 0.422 / 0.485 against 0.427 / 0.492); Amis, Even and Mukri Kurdish leave-one-out are unchanged by
+either. The other-source rows thus help none of the four languages; dropping them would change 1 of the 510 test
+sentences of the main run and 123 of Core alone (\nolinkurl{results/evidence_sources.json}).
+
+\begin{table*}[t]
+\centering
+\caption{Where each main result comes from. LOO: leave-one-sentence-out over the development set; halves: the
+split-half protocol (references, lexicon, tag mapping and automatic card from one half). All drafts are PolyGloss
+beam~4 unless noted; paths are relative to the repository.}
+\label{tab:manifest}\vspace{2pt}
+\footnotesize\urlstyle{tt}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.2\textwidth}>{\raggedright\arraybackslash}p{0.27\textwidth}>{\raggedright\arraybackslash}p{0.17\textwidth}>{\raggedright\arraybackslash}p{0.31\textwidth}@{}}
+\toprule
+Result & Predictions & References / scoring & Command $\rightarrow$ record \\
+\midrule
+Draft (Table~\ref{tab:main}) & \nolinkurl{preds/pg_zs_dev.jsonl} & none / all dev & \nolinkurl{fm27/evaluate.py} \\
+Core, one rule and v7 (Table~\ref{tab:main}) & \nolinkurl{preds/uniform_dev.jsonl}, \nolinkurl{preds/v7_dev.jsonl} & train + other dev / LOO & \nolinkurl{morph_compose.py}~\texttt{-{}-preset uniform|v7} \\
+Core, per-language ($\dagger$) & \nolinkurl{preds/core_best_dev.jsonl} & train + other dev / LOO & \nolinkurl{morph_compose.py}~\texttt{-{}-preset best} \\
+Core, train-only ($\ddagger$) & -- & train / all dev & \nolinkurl{robustness/exp34_significance.py} $\rightarrow$ \nolinkurl{robustness_extra/exp4_train_only.csv} \\
+LLM rows (LOO) & \nolinkurl{preds/llm_sent_dev_*.jsonl} & other dev / LOO & Kaggle kernels; \nolinkurl{make_results.py} $\rightarrow$ \nolinkurl{llm_new_languages.json} \\
+Core, LLM, hybrid on halves & \nolinkurl{preds/splithalf_*.jsonl} & one half / other half & \nolinkurl{splithalf.py}, \nolinkurl{hybrid_splithalf.py} $\rightarrow$ \nolinkurl{hybrid_splithalf.json} \\
+Ainu selection & per-setting LOO scores & train + other dev / LOO; isolated halves & \nolinkurl{tuning/grid.py}, \nolinkurl{select_settings.py}, \nolinkurl{isolated.py} \\
+Significance (Table~\ref{tab:significance}) & \nolinkurl{paper/analysis_extra/preds_v7_dev.jsonl} & LOO, paired bootstrap & \nolinkurl{analysis/significance.py} \\
+Learning curves, synthetic shift & \nolinkurl{paper/*_extra/} & $k$ same-source rows / all dev & \nolinkurl{analysis/learning_curve.py}, \nolinkurl{robustness/exp1_shift.py} \\
+Reviewing aids, effort proxy & \nolinkurl{paper/linguist_extra/} & in story order or LOO & \nolinkurl{linguist/exp1_sequential.py}, \nolinkurl{exp3_confidence.py} \\
+Translation ablation & \nolinkurl{preds/pg_zs_dev_greedy.jsonl}, \nolinkurl{_notrans}, \nolinkurl{_shuftrans} & none / dev with translation & \nolinkurl{analysis/translation_ablation.py} \\
+Precedence, evidence sources & \nolinkurl{preds/splithalf_core_srcprec.jsonl} & as halves and LOO & \nolinkurl{tuning/precedence.py}, \nolinkurl{analysis/evidence_sources.py} \\
+Component effects, beam oracle & \nolinkurl{preds/pg_zs_dev.jsonl} (4 beams) & train + other dev / LOO; halves & \nolinkurl{analysis/component_effects.py}, \nolinkurl{beam_oracle.py} \\
+Candidate analyses (episodes, halves, main run) & \nolinkurl{preds/episodes_llm_C*.jsonl}, \nolinkurl{preds/halves_llm_C*.jsonl}, \nolinkurl{preds/llm_test_c1_b4.jsonl} & 2 dev sentences / other dev; halves & \nolinkurl{episodes.py}, \nolinkurl{apply_evidence.sh}, \nolinkurl{analysis/episode_sensitivity.py}, \nolinkurl{tuning/halves_hints.py} $\rightarrow$ \nolinkurl{episodes.json}, \nolinkurl{episode_sensitivity.json}, \nolinkurl{halves_hints.json} \\
+Reliability-gated routing & \nolinkurl{preds/splithalf_core.jsonl}, \nolinkurl{splithalf_llm_generic_auto.jsonl} & halves; episodes & \nolinkurl{tuning/reliability.py} $\rightarrow$ \nolinkurl{reliability.json} \\
+Selection among corrected beams & \nolinkurl{preds/pg_zs_dev.jsonl} (4 beams) & train + other dev / LOO; leave one language out & \nolinkurl{tuning/beamsel.py} $\rightarrow$ \nolinkurl{beamsel.json} \\
+Format repair, correction pass & \nolinkurl{preds/repair_retries.jsonl}, \nolinkurl{correct_outputs.jsonl} & halves; episodes & \nolinkurl{tuning/repair_correct.py}, \nolinkurl{llm_repair.py} $\rightarrow$ \nolinkurl{repair_correct.json} \\
+PolyGloss corpus audit (P3) & \nolinkurl{preds/pg_zs_dev.jsonl}; corpus (gated, not distributed) & replayed 90/10 re-split / dev & \nolinkurl{audit/polygloss_resplit.py}, \nolinkurl{polygloss_corpus_overlap.py} \\
+Submissions & \nolinkurl{submissions/*/} & train + all dev / test & \nolinkurl{build_submission.sh}, \nolinkurl{make_codabench.sh} \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\paragraph{Reliability-gated routing.} The hybrid takes Core's gloss for every word form attested in the references,
+even once and even when the references disagree. Under a rule fixed before the run
+(\code{fm27/tuning/RELIABILITY\_RULE.md}) we searched 96 routings that keep Core's gloss only if the word's reference
+count and top-gloss share reach thresholds, optionally only if Core's gloss is one the references give, letting the
+LLM choose among competing reference glosses, or keeping Core's gloss when the draft agrees. A setting was to be adopted
+only if the one chosen on Amis did not hurt Tsou and vice versa. The two languages preferred different parts: on Amis,
+letting the LLM choose among competing glosses (random halves 0.423 to 0.414), which worsened blocked Tsou halves
+(0.499 to 0.503); on Tsou, requiring Core's gloss to be a reference gloss (0.440 / 0.499 to 0.399 / 0.442), which
+changed nothing on Amis. The combination is better on the pooled halves and on two-reference Tsou episodes (0.669 to
+0.580), but it was not adopted; it would have changed 13 of the 510 test sentences
+(\nolinkurl{results/reliability.json}).
+
+\paragraph{Selecting among corrected beams.} Applying Core to each of the draft's four beams and choosing the best
+corrected beam with the gold would lower \existing{} development MER from 0.117 to 0.091 (Ainu 0.075 to 0.031,
+Nyangbo 0.114 to 0.079). Under a rule fixed before the run (\code{fm27/tuning/BEAMSEL\_RULE.md}) we trained a ridge
+regression on observable differences between corrected beams (beam rank and score, extent of Core's corrections,
+reference support and conflict, whole-line fallback, morpheme-count deviation, agreement with the other beams),
+evaluated leave-one-language-out, to be adopted only if it improved the macro average by 0.005 without hurting any
+language by more than 0.003. It made the average worse (0.121 against 0.117) and four of the five languages worse,
+and it chose a different beam for 75 sentences, changing 57 gloss outputs; sentence MER decreased on 15 and increased
+on 27. Better corrected beams exist, but these signals
+do not find them across languages (\nolinkurl{results/beamsel.json}).
+
+Before any test score was released we fixed five directional predictions from this development evidence
+(\code{fm27/tuning/TEST\_PREDICTIONS.md}, checked by \code{fm27/test\_scores.py}). P1--P4 were registered for the earlier main run \code{v7\_main} and
+remain about it: on test, (P1)~\code{v7\_main} beats Core under the one rule (\code{v6\_main\_core}) on Ainu;
+(P2)~it beats Core alone (\code{v7\_main\_core}) on Amis and Tsou; (P3)~it beats the LLM alone
+(\code{v6\_contrastive\_llm}) on Amis, and the LLM alone beats it on Tsou; (P4)~the thinking-mode hybrid
+(\code{v7\_contrastive\_think}) is worse than \code{v7\_main} on Amis and Tsou. P5, added with the main-run change:
+\code{v8\_main} beats \code{v7\_main} on Amis.
+\iftestscores
+\tbd[Outcomes after the test scores, including test results per component (\S\ref{sec:analysis}).]
+\else
+Their outcomes will be reported once the organisers release per-language test scores.
+\fi
+
+\section{Reproducibility and Further Ablations}
+\label{app:repro}
+
+{\raggedright Numbers quoted without a table are stored as JSON files in the \code{results/}
+directory of our repository \tbd[(URL)], most written by \code{fm27/make\_results.py}, the selection
+and candidate checks by \code{fm27/tuning/} and \code{fm27/splithalf.py}. Per-sentence and per-draw records of the analyses (learning curves,
+significance, error decomposition, annotator control, synthetic shift, confidence, robustness
+checks) are in \code{paper/*\_extra/}.\par}
+
+The translation ablation of \S\ref{sec:analysis} uses greedy drafts and the development sentences with a translation:
+Gitksan 42, Ainu 214, Lezgi 48 of 51 and Natugu 99 (Nyangbo has none); its 0.169 is therefore not the 0.173 of
+Table~\ref{tab:main}. With the translations shuffled across sentences the MER is 0.374 (\nolinkurl{results/translation_ablation.json}).
+
+Further ablations (development MER, \existing{} / \newset{}): under the one rule, without morpheme-level transfer, Core
+scores 0.126 / 0.456 (with it: 0.123 / 0.449); Core with the consistency vote 0.118 / 0.441 and with word-level 4-best reranking 0.120 / 0.451, both on the per-language-settings
+variant (0.118 / 0.449). Core on a draft model fine-tuned on the training rows (before the Ainu ruling, so with the NINJAL rows): 0.130 / 0.455
+(on the released draft: 0.123 / 0.449; the fine-tuned draft alone: 0.173 / 0.671). A morph-lexicon segmenter in place of the draft is worse on every
+language the draft model was trained on. LLM against Core (LLM/Core) on 40-sentence subsets (eight TF--IDF-retrieved reference sentences; no card, except for
+Japhug): Gitksan 0.252/0.124, Ainu 0.236/0.092, Lezgi 0.258/0.191, Natugu
+0.087/0.045, Nyangbo 0.126/0.113, Japhug 0.120/0.084.
+
+

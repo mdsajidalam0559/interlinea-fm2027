@@ -1,0 +1,13 @@
+{
+ "note": "Ainu dev MER (leave-one-out) with the wav2gloss/fieldwork Ainu train split added (6,725 rows, no ST2027 dev/test id); measured 2 Dec 2026 while the organisers' permission is pending. Not used by any submission.",
+ "with_fieldwork": {
+  "uniform": 0.0841,
+  "v7": 0.0756,
+  "best": 0.0801
+ },
+ "without (v7 data)": {
+  "uniform": 0.1039,
+  "v7": 0.0749,
+  "best": 0.0911
+ }
+}
