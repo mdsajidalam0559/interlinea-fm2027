@@ -30,17 +30,18 @@ No model is trained or fine-tuned. The main submission in both tracks is `v9_mai
 
 | Path | Contents |
 |---|---|
-| `fm27/` | All code: data building, PolyGloss inference, Core, LLM branch, hybrid, evaluation, submission building |
+| `fm27/` | All code: data building, PolyGloss inference, Core, LLM branch, hybrid, evaluation, submission building (code map: [`fm27/README.md`](fm27/README.md)) |
 | `fm27/tuning/` | Selection and adoption rules, each written before its run, and the registered test predictions |
 | `fm27/analysis/`, `fm27/audit/`, `fm27/linguist/`, `fm27/robustness/` | Scripts behind the paper's analyses and data audits |
 | `fm27/cards_generic/` | Generic language cards used by the submitted runs (`cards*/` other than this: earlier, hand-written cards, used by no submitted run) |
-| `kaggle_kernels/` | GPU jobs as run on Kaggle (2x T4) |
+| `kaggle_kernels/` | GPU jobs as run on Kaggle (2x T4); which job produced which file: [`kaggle_kernels/README.md`](kaggle_kernels/README.md) |
 | `preds/` | Prediction files: drafts, Core, LLM runs, hybrids (dev and test) |
 | `results/` | Summary JSON files behind every number in the paper |
 | `submissions/` | Submitted CSVs per run and the Codabench upload ZIPs (`submissions/codabench/MANIFEST.md`) |
 | `surprise/` | Optional surprise track: driver, card audit, outputs (`results_v2/` = submitted run; `results/` = superseded first run) |
 | `paper/` | `main.pdf`, LaTeX sources and per-sentence analysis records (`paper/latex/*_extra/`) |
 | `docs/` | System summary and reproduction guide |
+| `tests/` | `check_release.py`: verifies every upload ZIP against the manifest (CPU, seconds) |
 | `data/` | Empty: see [`data/README.md`](data/README.md) |
 
 ## Quick start (CPU)
@@ -53,7 +54,7 @@ python fm27/morph_compose.py --split dev --draft preds/pg_zs_dev.jsonl --preset 
 # expected averages: 0.117 (existing_set) and 0.449 (new_set)
 ```
 
-Full instructions: [`docs/REPRODUCE.md`](docs/REPRODUCE.md).
+Check the release files: `python tests/check_release.py`. Full instructions: [`docs/REPRODUCE.md`](docs/REPRODUCE.md).
 
 ## Data and licences
 

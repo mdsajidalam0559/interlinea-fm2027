@@ -1,11 +1,14 @@
+# CPU pipeline (Core, hybrid, evaluation, submission building, analyses). Versions as used for the paper.
 glossing==1.0.9
-regex
-pandas
-pyarrow
-scikit-learn
-torch
-transformers
-huggingface_hub
-peft
-# GPU steps only:
+regex==2026.12.8
+pandas==3.1.2
+pyarrow==26.0.1
+scikit-learn==1.9.1
+# PolyGloss drafts (GPU recommended)
+torch==2.15.0
+transformers==5.27.0
+huggingface_hub==2.6.0
+# Optional: only for the fine-tuning / LoRA ablations (Appendix), used by no submitted run
+# peft
+# Optional: LLM branch (GPU, Linux)
 # vllm

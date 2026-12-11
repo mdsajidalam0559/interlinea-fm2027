@@ -1,6 +1,6 @@
 # Codabench upload files (built by fm27/make_codabench.sh; each ZIP holds only predictions.csv)
 
-| ZIP | sha256 | CSV | how the run was built (HANDOFF.md, section "Submission building") |
+| ZIP | sha256 | CSV | how the run was built (see docs/REPRODUCE.md) |
 |---|---|---|---|
 | `existing_set/1_v9_main.zip` | `0139a95c687891ba…` | `submissions/v9_main/existing_set_test.csv` | preset v7 (byte-identical to `v8_main` and `v7_main`) |
 | `existing_set/2_v6_main_core.zip` | `bdd9a671dcebe747…` | `submissions/v6_main_core/existing_set_test.csv` | preset uniform |

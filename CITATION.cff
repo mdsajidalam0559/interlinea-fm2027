@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Interlinea at the Field Matters 2027 Shared Task"
+type: software
+repository-code: "https://github.com/mdsajidalam0559/interlinea-fm2027"
+authors:
+  - family-names: Alam
+    given-names: Md Sajid
+  - family-names: Ahmad
+    given-names: Tamim
+  - family-names: Warsi
+    given-names: Nematullah
+preferred-citation:
+  type: conference-paper
+  title: "Interlinea at the Field Matters 2027 Shared Task: Training-Free Annotator Adaptation of a Pretrained Multilingual Glosser"
+  authors:
+    - family-names: Alam
+      given-names: Md Sajid
+    - family-names: Ahmad
+      given-names: Tamim
+    - family-names: Warsi
+      given-names: Nematullah
+  collection-title: "Proceedings of the Field Matters Workshop"
+  year: 2027

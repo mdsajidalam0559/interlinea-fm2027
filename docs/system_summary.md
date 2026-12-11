@@ -36,7 +36,8 @@ Short version (as submitted in the organisers' form, 11 Dec):
 Team Interlinea corrects the output of the released PolyGloss ByT5 model (interleaved checkpoint, off the shelf, beam
 search) with Core, a training-free layer built from glossed sentences of the test set's source: a gated word lexicon,
 morpheme-level gloss transfer, and a learned mapping of tags to the annotator's conventions, configured by one rule that
-depends only on whether a language has a same-source training split. In the new_set track, words of Amis, Tsou, Even
+depends only on whether a language has a same-source training split (plus one pre-registered adjustment for Ainu). In
+the new_set track, words of Amis, Tsou, Even
 and Mukri Kurdish that do not occur in the reference sentences are glossed by an open-weight LLM (Qwen3-32B, 4-bit
 AWQ), prompted with a language card, the reference sentences, lexicon and dictionary evidence, candidate analyses of
 unseen words, the translation and the PolyGloss draft. Labelled data: SIGMORPHON 2023 training files, the shared task's
