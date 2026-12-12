@@ -63,6 +63,10 @@ redistributed here**: several licences are non-commercial or forbid derivatives.
 unified files from the original sources, with all dev/test sentences filtered out of training. Public dictionaries
 used as LLM evidence are also not redistributed. Licences of all sources are listed in the paper's Appendix A.
 
+## Licence
+
+Code and documentation: MIT ([`LICENSE`](LICENSE)). Data and dictionaries keep their original licences (see above).
+
 ## Citation
 
 ```bibtex
