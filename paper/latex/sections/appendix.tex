@@ -462,9 +462,8 @@ and worsens in two (with minus without: first two sentences $+$0.025; random pai
 $-$0.080, $+$0.005, $-$0.055), among them the episode with the first two sentences of the story as references (0.463 to 0.488;
 LLM alone 0.513 to 0.553); one sentence gives 62\% of the net gain; averaging each target
 sentence's difference over its episodes and resampling the ten sentences gives $-$0.025, 95\% interval
-[$-$0.057, $+$0.001] (\nolinkurl{results/episode_sensitivity.json}). On the original split halves, under a second rule
-fixed before the run (\code{fm27/tuning/HALVES\_HINTS\_RULE.md}), both prompt versions were re-run in one session
-with the same settings (Table~\ref{tab:halves-hints}). This paired re-run is not the earlier run of
+[$-$0.057, $+$0.001] (\nolinkurl{results/episode_sensitivity.json}). Both prompt versions were then re-run on the original split halves in one session with the same settings, under a second rule
+fixed before the run (Table~\ref{tab:halves-hints}). This paired re-run is not the earlier run of
 Table~\ref{tab:main}: without analyses it reproduces that run's LLM output on 109 of 112 lines (Amis 39/40, Tsou
 70/72; inference is not bit-identical across sessions), hence Tsou blocked 0.503 here against 0.499 there. The LLM
 alone improves on Amis from 0.455 to 0.411 (random) and from 0.475 to 0.463 (blocked); on Tsou 4 of 72 prompts
@@ -477,7 +476,7 @@ it does not establish a reliable gain on new stories. This is evidence from one 
 \begin{table}[!htbp]
 \centering
 \caption{Hybrid MER on the original split halves, paired re-run in one session with identical settings: without (C0)
-and with (C1) candidate analyses in the LLM prompt.}
+and with (C1) candidate analyses in the LLM prompt. Rule: \code{fm27/tuning/HALVES\_HINTS\_RULE.md}.}
 \label{tab:halves-hints}\vspace{2pt}
 \small
 \begin{tabular}{@{}lrr@{}}
@@ -637,6 +636,8 @@ and it chose a different beam for 75 sentences, changing 57 gloss outputs; sente
 on 27. Better corrected beams exist, but these signals
 do not find them across languages (\nolinkurl{results/beamsel.json}).
 
+Runs and Codabench submission IDs: main run \code{v9\_main} (1086750 \existing{}, 1086792 \newset{}); contrastive runs, \existing{}: Core under the one rule \code{v6\_main\_core} (1086780); \newset{}: \code{v8\_main} (1086795), \code{v7\_main} (1086802), Core alone \code{v7\_main\_core} (1086799), the LLM alone \code{v6\_contrastive\_llm} (1086801) and the thinking-mode hybrid \code{v7\_contrastive\_think}; surprise track: 1099697.
+
 Before any test score was released we fixed five directional predictions from this development evidence
 (\code{fm27/tuning/TEST\_PREDICTIONS.md}, checked by \code{fm27/test\_scores.py}). P1--P4 were written for the earlier main run \code{v7\_main} and
 remain about it: on test, (P1)~\code{v7\_main} beats Core under the one rule (\code{v6\_main\_core}) on Ainu;
@@ -663,7 +664,7 @@ The translation ablation of \S\ref{sec:analysis} uses greedy drafts and the deve
 Gitksan 42, Ainu 214, Lezgi 48 of 51 and Natugu 99 (Nyangbo has none); its 0.169 is therefore not the 0.173 of
 Table~\ref{tab:main}. With the translations shuffled across sentences the MER is 0.374 (\nolinkurl{results/translation_ablation.json}).
 
-Further ablations (development MER, \existing{} / \newset{}): under the one rule, without morpheme-level transfer, Core
+Further ablations, given as development MER for \existing{} / \newset{}. Under the one rule, without morpheme-level transfer, Core
 scores 0.126 / 0.456 (with it: 0.123 / 0.449); Core with the consistency vote 0.118 / 0.441 and with word-level 4-best reranking 0.120 / 0.451, both on the per-language-settings
 variant (0.118 / 0.449). Core on a draft model fine-tuned on the training rows (before the Ainu ruling, so with the NINJAL rows): 0.130 / 0.455
 (on the released draft: 0.123 / 0.449; the fine-tuned draft alone: 0.173 / 0.671). A morph-lexicon segmenter in place of the draft is worse on every

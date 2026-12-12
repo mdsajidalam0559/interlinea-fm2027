@@ -31,7 +31,7 @@ We use
 (i)~the SIGMORPHON 2023 training files of Gitksan, Lezgi, Natugu and Nyangbo;
 (ii)~no Ainu training split (the stand-alone NINJAL release is not permitted);
 (iii)~the Japhug training file of the shared task; and
-(iv)~the GlossLM rows of the ten languages. The access-gated PolyGloss corpus served only the audit (P3).
+(iv)~the GlossLM rows of the ten languages. The access-gated PolyGloss corpus served only the audit (\S\ref{sec:audit}, P3).
 All sources pass the filters of \S\ref{sec:audit} (sizes: Table~\ref{tab:data};
 licences: Appendix~\ref{app:licences}).
 
@@ -78,6 +78,4 @@ Unless stated otherwise, development scores of our systems, for all ten language
 \textbf{leave-one-sentence-out} (LOO): to gloss development sentence $i$, the lexicons hold the
 training rows and the \emph{other} development sentences, the tag mapping is fitted on the
 other development sentences, and LLM prompts list only those. This mirrors the test system, in
-which the whole development set joins the references, but it is optimistic; in
-\S\ref{sec:experiments} we therefore also report scores with training-only references, in
-story order, and on held-out story halves.
+which the whole development set joins the references, but it is optimistic; \S\ref{sec:experiments} therefore also reports training-only references, story order and held-out story halves.

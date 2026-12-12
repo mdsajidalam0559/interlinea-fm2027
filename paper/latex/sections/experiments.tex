@@ -3,9 +3,9 @@
 
 \begin{table*}[t]
 \centering
-\caption{Development MER (lower is better), single runs; upper blocks leave-one-sentence-out.
-Tinted: main systems (Core; for the four low-resource languages the hybrid with candidate analyses and format repair, on episodes;
-halves rows: an earlier run without them, paired halves in Table~\ref{tab:halves-hints}). Bold: best value per column in the upper blocks,
+\caption{Development MER (lower is better), single runs. Upper blocks: leave-one-sentence-out; episodes: two reference sentences
+per sentence. Tinted: main systems, Core and, for the four low-resource languages, the hybrid with candidate analyses and format repair
+(run v9; halves rows: earlier run v7 without them, Table~\ref{tab:halves-hints}; run names: \S\ref{sec:submissions}). Bold: best value per column in the upper blocks,
 except columns that rest on two sentences (eve, ckb, \newset{}
 average). $^\dagger$Settings chosen per language on the evaluated data (Table~\ref{tab:config}). $^\ddagger$No
 development sentence among the references; per-language settings. $^\ast$Ainu setting of Table~\ref{tab:config}, chosen by a rule fixed in advance (Appendix~\ref{app:tuning}). Halves: lexicons, tag
@@ -72,8 +72,8 @@ for the rest, and kept it after a re-run with a leak-free card because it was ag
 blocked splits (Amis 0.443 against 0.492, Tsou 0.499 against 0.566; significant for Tsou only). It ties the LLM alone
 on the mean of the four half-split cells. The main run adds candidate analyses of unattested words (\S\ref{sec:llm}), adopted
 on two-reference episodes by a rule fixed in advance. The Amis gain is fragile (95\% interval up to $+$0.001, 62\%
-from one sentence) but held on the original halves (blocked 0.443 to 0.432); Tsou is barely exercised
-(Appendix~\ref{app:evidence}).
+from one sentence) but held on the original halves (blocked 0.443 to 0.432); Tsou is barely used
+(App.~\ref{app:evidence}).
 
 \paragraph{Submissions.}
 \label{sec:submissions}

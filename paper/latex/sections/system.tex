@@ -12,7 +12,7 @@ Appendix~\ref{app:formal}).
 word with a trusted entry in the gated word lexicon~\pipenum{1} takes its gloss; otherwise the
 draft is kept, with known segments' glosses replaced~\pipenum{2} and, where marked, tags mapped~\pipenum{3}.
 Dashed: the LLM branch, which glosses unattested words for the marked languages. Bottom: three
-Amis words; circled numbers: the component behind each change.}
+Amis words (\gtag{PV}, \gtag{PF}: two labels for patient voice); circled numbers: the component behind each change.}
 \label{fig:pipeline}
 \end{figure}
 
@@ -65,7 +65,7 @@ conventions. We normalise letter case and person--number shorthands
 substitutions by aligning the draft with the gold glosses of the reference sentences, position
 by position in words with equal morpheme counts: $x \rightarrow y$ is kept if $y$ is aligned with $x$ in
 $\geq$60\% of its occurrences and $x$ is not a reference tag
-(\gtag{AV}~$\rightarrow$~\gtag{AF}).
+(Amis \gtag{AV}~$\rightarrow$~\gtag{AF}, two labels for actor voice).
 
 \subsection{One Rule for All Languages}
 \label{sec:compose}
@@ -81,7 +81,7 @@ throughout (Appendix~\ref{app:config}). The gate thresholds are
 (0,\ 0) & \text{without,}
 \end{cases}
 \end{equation}
-Ainu (its training split ruled out, P2) keeps the first case without transfer and without the second case of Eq.~\ref{eq:compose}, as selected by a rule fixed in advance (Appendix~\ref{app:tuning}).
+Ainu (its training split ruled out, P2) keeps the first case without transfer and without the second case of Eq.~\ref{eq:compose}, by a rule fixed in advance (Appendix~\ref{app:tuning}).
 
 \subsection{LLM Branch}
 \label{sec:llm}
