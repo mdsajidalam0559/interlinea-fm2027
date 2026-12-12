@@ -51,8 +51,8 @@ draft glosses the lexicon never saw.
 Words left to the draft keep its segmentation, but their morpheme glosses are checked against a
 morpheme lexicon built from the segmented references. If a draft segment is known in the same slot
 (prefix, stem or suffix) with a dominant gloss (share $\geq 0.6$) and the draft's gloss was
-\emph{never} seen for that segment, the lexicon's gloss is substituted (the draft's
-\emph{arrive} where the annotator has \emph{come}). Two token rules mimic corpus practice: a bare
+\emph{never} seen for that segment, the lexicon's gloss is substituted (e.g.\ the draft writes
+\emph{arrive} where the annotator writes \emph{come}). Two token rules mimic corpus practice: a bare
 \code{?} is glossed \code{?} where the training data do so, and unglossed transcriber tokens
 (\code{XX}) are dropped.
 
@@ -64,7 +64,7 @@ conventions. We normalise letter case and person--number shorthands
 (\gtag{Gen}~$\rightarrow$~\gtag{GEN}, \gtag{3S}~$\rightarrow$~\gtag{3SG}) and learn
 substitutions by aligning the draft with the gold glosses of the reference sentences, position
 by position in words with equal morpheme counts: $x \rightarrow y$ is kept if $y$ is aligned with $x$ in
-$\geq$60\% of its occurrences and $x$ is no reference tag
+$\geq$60\% of its occurrences and $x$ is not a reference tag
 (\gtag{AV}~$\rightarrow$~\gtag{AF}).
 
 \subsection{One Rule for All Languages}

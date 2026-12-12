@@ -63,8 +63,8 @@ development sentences also occur in the training rows; on the other 103 the gain
 
 \paragraph{LLM and hybrid.}
 With hand-written cards the LLM looked far better than Core under LOO (Amis 0.247, Tsou
-0.299), but these cards were written from the sentences being glossed and overstate the gain by
-up to 0.220 MER (Appendix~\ref{app:extra}); with a generic card or none the difference is not
+0.299), but these cards were written from the sentences being glossed and overstate the gain (Amis 0.247 against 0.467 with a generic
+card, Table~\ref{tab:main}); with a generic card or none the difference is not
 significant ($p\geq.05$). We therefore build references and automatic card from one half of a story
 and score the other half. A rule fixed in advance for replacing Core by the LLM failed on Amis
 (Appendix~\ref{app:extra}); we then defined the \textbf{hybrid}, Core's gloss for attested words and the LLM's
@@ -79,4 +79,4 @@ from one sentence) but held on the original halves (blocked 0.443 to 0.432); Tso
 \label{sec:submissions}
 Main run \code{v9\_main} (Figure~\ref{fig:pipeline}): \textbf{Core} (Ainu adjusted) for \existing{}; for \newset{}, Core for Japhug and
 the hybrid with candidate analyses and format repair (Appendix~\ref{app:repair}) for the four low-resource languages. At test time the development sets
-join the references. Contrastive runs: the main run without format repair (\code{v8\_main}), Core alone, Core under the one rule, the LLM alone, the hybrid without candidate analyses (\code{v7\_main}), and the hybrid with the LLM in thinking mode. Surprise track: App.~\ref{app:surprise}.
+join the references. Contrastive runs: the main run without format repair (\code{v8\_main}), Core alone, Core under the one rule, the LLM alone, the hybrid without candidate analyses (\code{v7\_main}), and the hybrid with the LLM in thinking mode. Surprise track: Appendix~\ref{app:surprise}.

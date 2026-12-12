@@ -411,7 +411,7 @@ against LLM: Amis 95\% against 86\% (81\% with the earlier cards), Tsou 82\% aga
 Kurdish have one reference sentence per half and are not interpreted. Few-shot LoRA on the draft
 model (rank 16, three epochs, learning rate $5\times10^{-4}$, fold references repeated six times plus
 25 rows per other language, trained before the Ainu ruling) scored Amis 0.513 and Tsou 0.521 on one random 2-fold split
-(seed 0), against the draft's 0.786 and 0.967.
+(seed 0), against the draft's 0.786 and 0.967; Core scores 0.443 and 0.511 on random halves, so LoRA is worse than Core.
 
 \begin{figure}[t]
 \centering
@@ -438,8 +438,8 @@ results are conditional on gold-aligned sentences, not an inference-time review 
 keeps the draft's line whole) misses three excluded Tsou, one Ainu and four Japhug sentences.
 
 \paragraph{Hybrid fallback.} Where the LLM's or Core's line is not word-aligned with the transcription, the
-hybrid keeps the whole LLM line: on the test set for 4 Amis, 8 Tsou and 1 Even sentence (main run; without
-candidate analyses 3 Amis); on the blocked
+hybrid keeps the whole LLM line: on the test set for 3 Amis, 7 Tsou and 1 Even sentence in the main run \code{v9\_main} (11 of 510;
+before format repair 4, 8 and 1; without candidate analyses 3, 8 and 1); on the blocked
 split-half evaluation for 3 of the 18 Tsou sentences (none for Amis), which account for 0.021 of the hybrid's
 0.068 gain over Core there.
 
@@ -460,7 +460,7 @@ so the rule, amended before the run, required both the hybrid and the LLM alone 
 0.688 on Tsou (with them: 0.512, 0.669). The Amis gain is fragile: the hybrid improves in five of the seven episodes
 and worsens in two (with minus without: first two sentences $+$0.025; random pairs $-$0.044, $-$0.017, $-$0.015,
 $-$0.080, $+$0.005, $-$0.055), among them the episode with the first two sentences of the story as references (0.463 to 0.488;
-LLM alone 0.513 to 0.553); one sentence (\code{amis\_sent\_004}) gives 62\% of the net gain; averaging each target
+LLM alone 0.513 to 0.553); one sentence gives 62\% of the net gain; averaging each target
 sentence's difference over its episodes and resampling the ten sentences gives $-$0.025, 95\% interval
 [$-$0.057, $+$0.001] (\nolinkurl{results/episode_sensitivity.json}). On the original split halves, under a second rule
 fixed before the run (\code{fm27/tuning/HALVES\_HINTS\_RULE.md}), both prompt versions were re-run in one session
@@ -509,9 +509,9 @@ fills unusable cells with the draft's gloss; no gloss is written by hand. It was
 \code{v8\_main} in any of six development cells (Amis and Tsou: random halves, blocked halves, episodes). It was better
 or equal in all six (Amis random halves 0.363 to 0.360, Tsou random halves 0.439 to 0.434, Tsou episodes 0.669 to
 0.666; the rest unchanged), so \code{v9\_main} is the main run and \code{v8\_main} a contrastive run. On the test set it
-changes two \newset{} lines (one Amis, one Tsou) and leaves \existing{} unchanged. Both development retries remained
+changes three LLM lines and two submitted \newset{} lines (one Amis, one Tsou) and leaves \existing{} unchanged. Both development retries remained
 invalid; observed development gains came from parser recovery and fallback, while two test retries produced valid
-outputs. A second pass registered with it, in
+outputs. A second pass, fixed with it, in
 which the LLM revises each word not attested in the references given the current analysis, improved Amis random halves
 (0.360 to 0.339) but worsened both blocked cells (Amis 0.432 to 0.438, Tsou 0.503 to 0.511) and the Tsou objective,
 and was not adopted (\nolinkurl{results/repair_correct.json}).
@@ -529,7 +529,7 @@ them. A recorded audit (\nolinkurl{surprise/card_audit.py}) confirms that no car
 test inputs (two suffix fragments excepted), a tag name from the development glosses other than the generic Leipzig
 label \gtag{3SG}, or a mixed-script token; token checks cannot establish semantic independence. The automatic card part
 and the references are the two development sentences; no public dictionary was used. One of the 194 LLM outputs needed
-the corrective retry and was then valid; none used the fallback. The run used two 16\,GB A16 GPUs instead of T4s. Two
+the corrective retry and was then valid; none needed the draft fallback of the repair rule (the hybrid kept one Sakha LLM line whole). The run used two 16\,GB A16 GPUs instead of T4s. Two
 development sentences per language allow only a sanity check (leave-one-out MER, draft / Core / hybrid: Sakha
 1.000 / 0.881 / 0.881, Shughni 0.907 / 0.930 / 0.923), not model selection (\nolinkurl{surprise/results_v2/}).
 
@@ -638,7 +638,7 @@ on 27. Better corrected beams exist, but these signals
 do not find them across languages (\nolinkurl{results/beamsel.json}).
 
 Before any test score was released we fixed five directional predictions from this development evidence
-(\code{fm27/tuning/TEST\_PREDICTIONS.md}, checked by \code{fm27/test\_scores.py}). P1--P4 were registered for the earlier main run \code{v7\_main} and
+(\code{fm27/tuning/TEST\_PREDICTIONS.md}, checked by \code{fm27/test\_scores.py}). P1--P4 were written for the earlier main run \code{v7\_main} and
 remain about it: on test, (P1)~\code{v7\_main} beats Core under the one rule (\code{v6\_main\_core}) on Ainu;
 (P2)~it beats Core alone (\code{v7\_main\_core}) on Amis and Tsou; (P3)~it beats the LLM alone
 (\code{v6\_contrastive\_llm}) on Amis, and the LLM alone beats it on Tsou; (P4)~the thinking-mode hybrid
@@ -647,7 +647,7 @@ remain about it: on test, (P1)~\code{v7\_main} beats Core under the one rule (\c
 \iftestscores
 \tbd[Outcomes after the test scores, including test results per component (\S\ref{sec:analysis}).]
 \else
-Their outcomes will be reported once the organisers release per-language test scores; the prediction files of all five runs are fixed in the repository (hashes in \nolinkurl{submissions/codabench/MANIFEST.md}).
+Their outcomes will be reported once the organisers release per-language test scores; the prediction files of all five runs are fixed in the repository (hashes in \nolinkurl{submissions/codabench/MANIFEST.md}). The public repository was created after the submission deadline, so its history does not timestamp these rule and prediction files; what anchors them externally are the Codabench submission times (7 December 2026 for the main and contrastive uploads) and the fact that no test score had been released when this paper was submitted.
 \fi
 
 \section{Reproducibility and Further Ablations}

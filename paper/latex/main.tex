@@ -69,9 +69,9 @@ leave-one-out development morpheme error rate (MER) from 0.173 to 0.117 (\existi
 from other sources raise it to 0.915. Same-source sentences repair tag naming, but segmentation only for recurring word forms;
 lexicon support flags words to check. For the four languages with
 almost no annotated data, a hybrid takes Core's gloss for words attested in the references and an
-open-weight LLM's for the rest; it beats Core on held-out halves of an Amis and a Tsou story (0.443 against 0.492,
-0.499 against 0.566). Our main run adds candidate analyses of unattested words to the LLM prompt, a small, unstable gain
-on Amis (0.512 to 0.486). We also document data pitfalls.\iftestscores{} Test MER: \tbd[0.XXX] (\existing{}) and \tbd[0.XXX] (\newset{}).\fi
+open-weight LLM's for the rest; on blocked halves of one Amis and one Tsou story, the split on which it was chosen, it beats Core (0.443 against 0.492,
+not significant; 0.499 against 0.566). Our main run adds candidate analyses of unattested words to the LLM prompt, a small, unstable gain
+on Amis two-reference episodes (0.512 to 0.486). We also document data pitfalls.\iftestscores{} Test MER: \tbd[0.XXX] (\existing{}) and \tbd[0.XXX] (\newset{}).\fi
 \end{abstract}
 
 \input{sections/intro}
