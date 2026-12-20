@@ -1,0 +1,83 @@
+{
+ "source": "https://github.com/field-matters/ST2027 results/full_ranking_results_*.csv (organisers, 17-19 Dec 2026)",
+ "not_uploaded": [
+  "v7_contrastive_think"
+ ],
+ "tracks": {
+  "existing_set": {
+   "1086750": {
+    "run": "v9_main (= v8_main = v7_main)",
+    "Lezgian": 0.2561,
+    "Nyangbo": 0.1236,
+    "Hokkaido Ainu": 0.1002,
+    "Gitxsan": 0.4708,
+    "Natügu": 0.0987,
+    "avg_MER": 0.2099
+   },
+   "1086780": {
+    "run": "v6_main_core",
+    "Lezgian": 0.2561,
+    "Nyangbo": 0.1236,
+    "Hokkaido Ainu": 0.1141,
+    "Gitxsan": 0.4708,
+    "Natügu": 0.0987,
+    "avg_MER": 0.2127
+   }
+  },
+  "new_set": {
+   "1086802": {
+    "run": "v7_main",
+    "Even": 0.6428,
+    "Japhug": 0.2041,
+    "Mukri Kurdish": 0.6712,
+    "Amis": 0.4579,
+    "Tsou": 0.3906,
+    "avg_MER": 0.4733
+   },
+   "1086801": {
+    "run": "v6_contrastive_llm",
+    "Even": 0.6452,
+    "Japhug": 0.2041,
+    "Mukri Kurdish": 0.6737,
+    "Amis": 0.466,
+    "Tsou": 0.3978,
+    "avg_MER": 0.4774
+   },
+   "1086792": {
+    "run": "v9_main",
+    "Even": 0.6439,
+    "Japhug": 0.2041,
+    "Mukri Kurdish": 0.7124,
+    "Amis": 0.4396,
+    "Tsou": 0.3883,
+    "avg_MER": 0.4777
+   },
+   "1086795": {
+    "run": "v8_main",
+    "Even": 0.6439,
+    "Japhug": 0.2041,
+    "Mukri Kurdish": 0.7124,
+    "Amis": 0.4414,
+    "Tsou": 0.3883,
+    "avg_MER": 0.478
+   },
+   "1086799": {
+    "run": "v7_main_core",
+    "Even": 0.683,
+    "Japhug": 0.2041,
+    "Mukri Kurdish": 0.7091,
+    "Amis": 0.5031,
+    "Tsou": 0.4729,
+    "avg_MER": 0.5144
+   }
+  },
+  "surprise": {
+   "1099697": {
+    "run": "surprise_v9_main",
+    "Shughni": 0.7717,
+    "Sakha": 0.7698,
+    "avg_MER": 0.7707
+   }
+  }
+ }
+}

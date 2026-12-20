@@ -8,7 +8,7 @@
 | `new_set/2_v8_main.zip` | `03915684119c422e…` | `submissions/v8_main/new_set_test.csv` | the main run before format repair: preset v7, hybrid (Core + preds/llm_test_c1_b4.jsonl: candidate analyses of unattested words, fm27/tuning/EVIDENCE_RULE.md) for ami/tsu/eve/ckb |
 | `new_set/3_v7_main_core.zip` | `ad9d8105954bf219…` | `submissions/v7_main_core/new_set_test.csv` | preset v7 |
 | `new_set/4_v6_contrastive_llm.zip` | `9acfd61679ab9aa6…` | `submissions/v6_contrastive_llm/new_set_test.csv` | preset uniform, LLM sentences (preds/llm_test_clean2_b4.jsonl) for ami/tsu/eve/ckb |
-| `new_set/5_v7_contrastive_think.zip` | `354728940febb4cc…` | `submissions/v7_contrastive_think/new_set_test.csv` | preset v7, hybrid with preds/llm_test_think_b4.jsonl for ami/tsu/eve/ckb |
+| `new_set/5_v7_contrastive_think.zip` | `354728940febb4cc…` | `submissions/v7_contrastive_think/new_set_test.csv` | preset v7, hybrid with preds/llm_test_think_b4.jsonl for ami/tsu/eve/ckb. **Prepared but not uploaded to Codabench.** |
 | `new_set/6_v7_main.zip` | `9da7719b01c4f576…` | `submissions/v7_main/new_set_test.csv` | preset v7, hybrid (Core + preds/llm_test_clean2_b4.jsonl); the earlier main run, kept so that the test predictions P1-P4 and the effect of the hints are checkable |
 
 Draft for every run: preds/pg_zs_b4_test.jsonl (PolyGloss interleaved, beam 4). Main run in both tracks: v9_main (`fm27/tuning/repair_correct.py eval`, then fm27/hybrid.py and fm27/build_submission.sh); v8_main was rebuilt by fm27/apply_evidence.sh.
@@ -45,3 +45,7 @@ Automatic card parts are rebuilt from the reference sentences by `fm27/splithalf
 | ZIP | sha256 | CSV | how the run was built |
 |---|---|---|---|
 | `surprise/1_surprise_v9_main.zip` | `5e543ee12e0aa2d9…` | `submissions/surprise_v9_main/surprise_test.csv` | new_set main system unchanged (Core low-resource settings + LLM C1 + repair R + hybrid), `surprise/run_surprise.py` (v2 run, `surprise/results_v2/`), `surprise/make_surprise_submission.py surprise/results_v2`; Sakha rows then Shughni rows |
+
+## Official test scores
+
+The organisers' per-language test scores for every uploaded run are in `results/test_scores_official.json` (from https://github.com/field-matters/ST2027, `results/`).

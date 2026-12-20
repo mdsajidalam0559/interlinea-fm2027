@@ -26,6 +26,9 @@ PolyGloss ByT5 draft (off the shelf, beam 4)  ->  Core  ->  [languages without a
 
 No model is trained or fine-tuned. The main submission in both tracks is `v9_main`.
 
+**Official test MER (main run):** existing_set 0.210 (5th of 12 teams; organisers' baseline 0.288), new_set 0.478
+(8th of 13; baseline 0.683), surprise 0.771. Per-run, per-language scores: [`results/test_scores_official.json`](results/test_scores_official.json).
+
 ## Repository layout
 
 | Path | Contents |

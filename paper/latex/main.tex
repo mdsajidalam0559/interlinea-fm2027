@@ -27,7 +27,7 @@
 \newcommand{\tbd}[1][TBD]{\textcolor{red}{\textbf{#1}}}
 % Official test scores: keep \testscoresfalse until the organisers' final per-language scores are inserted
 % (abstract, Conclusion, Appendix I); then set \testscorestrue and replace the \tbd values.
-\newif\iftestscores \testscoresfalse
+\newif\iftestscores \testscorestrue
 \newcommand{\gl}[1]{\textsc{\MakeLowercase{#1}}}  % gloss abbreviation in small caps (Leipzig style), for examples
 % Status of the LLM branch in Figure 1.
 \newcommand{\LLMstatus}{for unattested words}
@@ -55,7 +55,6 @@ Training-Free Annotator Adaptation of a Pretrained Multilingual Glosser}
 
 \AtBeginDocument{\hypersetup{pdftitle={Interlinea at the Field Matters 2027 Shared Task: Training-Free Annotator Adaptation of a Pretrained Multilingual Glosser},
   pdfauthor={Md Sajid Alam, Tamim Ahmad, Nematullah Warsi}}}
-\Urlmuskip=0mu plus 1mu  % lets long file paths break, avoiding stretched lines
 \raggedbottom  % avoids stretched inter-paragraph space in columns that end before a heading or float
 \begin{document}
 \maketitle
@@ -72,7 +71,7 @@ lexicon support flags words to check. For the four languages with
 almost no annotated data, a hybrid takes Core's gloss for words attested in the references and an
 open-weight LLM's for the rest; on blocked halves of one Amis and one Tsou story, the split on which it was chosen, it beats Core (0.443 against 0.492,
 not significant; 0.499 against 0.566). Our main run adds candidate analyses of unattested words to the LLM prompt, a small, unstable gain
-on Amis two-reference episodes (0.512 to 0.486). We also document data pitfalls.\iftestscores{} Test MER: \tbd[0.XXX] (\existing{}) and \tbd[0.XXX] (\newset{}).\fi
+on Amis two-reference episodes (0.512 to 0.486). We also document data pitfalls.\iftestscores{} Test MER: 0.210 (\existing{}) and 0.478 (\newset{}), against 0.288 and 0.683 for the organisers' baseline.\fi
 \end{abstract}
 
 \input{sections/intro}

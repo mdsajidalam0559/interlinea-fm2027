@@ -636,7 +636,7 @@ and it chose a different beam for 75 sentences, changing 57 gloss outputs; sente
 on 27. Better corrected beams exist, but these signals
 do not find them across languages (\nolinkurl{results/beamsel.json}).
 
-Runs and Codabench submission IDs: main run \code{v9\_main} (1086750 \existing{}, 1086792 \newset{}); contrastive runs, \existing{}: Core under the one rule \code{v6\_main\_core} (1086780); \newset{}: \code{v8\_main} (1086795), \code{v7\_main} (1086802), Core alone \code{v7\_main\_core} (1086799), the LLM alone \code{v6\_contrastive\_llm} (1086801) and the thinking-mode hybrid \code{v7\_contrastive\_think}; surprise track: 1099697.
+\paragraph{Runs and predictions.}{\raggedright Codabench submission IDs: main run \code{v9\_main} (1086750 \existing{}, 1086792 \newset{}); contrastive runs, \existing{}: Core under the one rule \code{v6\_main\_core} (1086780); \newset{}: \code{v8\_main} (1086795), \code{v7\_main} (1086802), Core alone \code{v7\_main\_core} (1086799), the LLM alone \code{v6\_contrastive\_llm} (1086801) a thinking-mode hybrid, \code{v7\_contrastive\_think}, was prepared but not uploaded; surprise track: 1099697.
 
 Before any test score was released we fixed five directional predictions from this development evidence
 (\code{fm27/tuning/TEST\_PREDICTIONS.md}, checked by \code{fm27/test\_scores.py}). P1--P4 were written for the earlier main run \code{v7\_main} and
@@ -644,9 +644,19 @@ remain about it: on test, (P1)~\code{v7\_main} beats Core under the one rule (\c
 (P2)~it beats Core alone (\code{v7\_main\_core}) on Amis and Tsou; (P3)~it beats the LLM alone
 (\code{v6\_contrastive\_llm}) on Amis, and the LLM alone beats it on Tsou; (P4)~the thinking-mode hybrid
 (\code{v7\_contrastive\_think}) is worse than \code{v7\_main} on Amis and Tsou. P5, added with the main-run change:
-\code{v8\_main} beats \code{v7\_main} on Amis.
+\code{v8\_main} beats \code{v7\_main} on Amis.\par}
 \iftestscores
-\tbd[Outcomes after the test scores, including test results per component (\S\ref{sec:analysis}).]
+\paragraph{Official test results.} Main run \code{v9\_main} (organisers' scores): \existing{} 0.210 (Lezgi 0.256, Nyangbo 0.124,
+Ainu 0.100, Gitksan 0.471, Natugu 0.099; 5th of 12 teams; baseline 0.288); \newset{} 0.478 (Even 0.644, Japhug 0.204,
+Mukri Kurdish 0.712, Amis 0.440, Tsou 0.388; 8th of 13; baseline 0.683); surprise 0.771 (Shughni 0.772, Sakha 0.770;
+8th of 9). Outcomes of the predictions: P1 held (Ainu 0.100 against 0.114); P2 held (Amis 0.458 against 0.503, Tsou
+0.391 against 0.473); P3 held for Amis (0.458 against 0.466) but not for Tsou, where \code{v7\_main} beat the LLM alone
+(0.391 against 0.398); P4 could not be checked, because \code{v7\_contrastive\_think} was not uploaded; P5 held (Amis
+0.441 against 0.458). The hybrid beat Core alone in all four low-resource languages (also Even 0.643 against 0.683,
+Mukri Kurdish 0.671 against 0.709). Candidate analyses hurt Mukri Kurdish (0.671 to 0.712, two development
+sentences), so \code{v7\_main} has our best \newset{} average (0.473); format repair changed Amis by 0.002. Leave-one-out
+development scores were mostly optimistic, most for Gitksan (0.122 against 0.471; Limitations). Test scores come from the organisers' result files; per-run values are in
+\nolinkurl{results/test_scores_official.json}. The prediction files were fixed before release (hashes in \nolinkurl{submissions/codabench/MANIFEST.md}); the public repository was created after the submission deadline, so its history does not timestamp the rule and prediction files, and what anchors them externally are the Codabench submission times (7 December 2026).
 \else
 Their outcomes will be reported once the organisers release per-language test scores; the prediction files of all five runs are fixed in the repository (hashes in \nolinkurl{submissions/codabench/MANIFEST.md}). The public repository was created after the submission deadline, so its history does not timestamp these rule and prediction files; what anchors them externally are the Codabench submission times (7 December 2026 for the main and contrastive uploads) and the fact that no test score had been released when this paper was submitted.
 \fi
