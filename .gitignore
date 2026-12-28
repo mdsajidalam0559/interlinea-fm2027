@@ -11,3 +11,4 @@ paper/latex/*.log
 paper/latex/*.out
 paper/latex/*.blg
 paper/*_extra
+surprise/data/*.jsonl

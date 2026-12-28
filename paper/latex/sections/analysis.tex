@@ -6,8 +6,8 @@ We glossed each Tsou development sentence with Core from $k$ sentences only:
 $k$ other development sentences (same source) or $k$ GlossLM Tsou sentences from other
 sources (Appendix~\ref{app:extra}). With no references (normalisation only) it scores 0.858.
 Same-source sentences take it to 0.747 with one and 0.389 with 17;
-other-source sentences make it \emph{worse} (0.927 with 17, 0.915 with all 177)
-($p<.001$ at every $k$). It is not coverage: the 177 sentences cover as many word
+other-source sentences make it \emph{worse} (0.927 with 17, 0.915 with all 177;
+$p<.001$ for $k\leq17$). It is not coverage: the 177 sentences cover as many word
 tokens (64\%) as 10--17 same-source sentences, but only 15\% of their lexicon hits
 carry the gold gloss, against 89\%. Amis is similar (Table~\ref{tab:same-other}). ``Source'' bundles annotator, story and genre,
 inseparable here.
@@ -39,7 +39,7 @@ suffixes are fused into one morpheme, up to 50 sentences remove at most 10\% of 
 and all 644 and 886 available sentences (training plus other development) only a quarter. The same
 holds on the real data: a consistent tag renaming accounts for 28\% (Amis) and 19\% (Tsou) of
 the draft's errors, and different morpheme or word counts for 37\% and 41\%
-(Appendix~\ref{app:significance}). A few same-source sentences fix naming; structure, only for recurring word forms.
+(Appendix~\ref{app:significance}).
 
 \paragraph{What it means for the linguist.}
 Glossing a story in order with Core (gold added after each sentence) removes about half the morpheme edits of glossing from scratch (Amis 51\%,

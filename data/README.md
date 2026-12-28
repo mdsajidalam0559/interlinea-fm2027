@@ -12,4 +12,5 @@ The build removes every training row whose id, transcription, gloss line or segm
 sentence, and for new_set languages also rows sharing a word 5-gram or a 20-character substring with a test input.
 Expected sizes: train 7,600 rows, dev 1,383, test 1,806 (test rows carry inputs only).
 
-The surprise-track inputs (Sakha, Shughni) are in `surprise/data/`, converted from the organisers' CSVs.
+The surprise-track data (Sakha, Shughni) are not redistributed either: `surprise/build_surprise_data.py` rebuilds
+`surprise/data/*.jsonl` from the organisers' CSVs (`data/surprise/` of https://github.com/field-matters/ST2027).

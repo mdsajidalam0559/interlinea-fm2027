@@ -41,7 +41,7 @@ No model is trained or fine-tuned. The main submission in both tracks is `v9_mai
 | `preds/` | Prediction files: drafts, Core, LLM runs, hybrids (dev and test) |
 | `results/` | Summary JSON files behind every number in the paper |
 | `submissions/` | Submitted CSVs per run and the Codabench upload ZIPs (`submissions/codabench/MANIFEST.md`) |
-| `surprise/` | Optional surprise track: driver, card audit, outputs (`results_v2/` = submitted run; `results/` = superseded first run) |
+| `surprise/` | Optional surprise track: data builder, driver, card audit, outputs (`results_v2/` = submitted run; `results/` = superseded first run) |
 | `paper/` | `main.pdf`, LaTeX sources and per-sentence analysis records (`paper/latex/*_extra/`) |
 | `docs/` | System summary and reproduction guide |
 | `tests/` | `check_release.py`: verifies every upload ZIP against the manifest (CPU, seconds) |

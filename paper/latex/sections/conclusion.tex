@@ -3,12 +3,10 @@
 
 On our data, a few annotator sentences helped a glosser that did not know the conventions when
 they shared the text's source, repairing tag naming and recurring word forms; sentences from the other sources we
-evaluated harmed it, as did a small lexicon where the model knew the conventions. Source compatibility and
-reference-set size help explain this (a development-data pattern only). Without a
-same-source training split, a word-level Core--LLM hybrid beat Core on blocked halves of two stories (its selection split).
+evaluated harmed it, as did a small lexicon where the model knew the conventions (a development-data pattern).
 \iftestscores
-On test, the main run scores 0.210 (\existing{}) and 0.478 (\newset{}), and the hybrid beats Core alone in all four
-low-resource languages; three of five advance predictions held, one in part (Appendix~\ref{app:tuning}).
+On test the main run scores 0.210 and 0.478; the hybrid beat Core in all four low-resource languages without candidate
+analyses, in three with them; three of five advance predictions held, one in part (App.~\ref{app:tuning}).
 \else
 Test scores and the outcomes of our advance predictions (Appendix~\ref{app:tuning}) follow in the final version.
 \fi

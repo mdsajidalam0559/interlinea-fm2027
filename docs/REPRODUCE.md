@@ -38,8 +38,9 @@ The analysis scripts read the per-sentence records from `paper/*_extra/`; create
 - PolyGloss drafts: `fm27/polygloss_infer.py` (`kaggle_kernels/pg-test-beam4/run.py`).
 - LLM runs: `fm27/llm_gloss.py` with `--backend vllm --model Qwen/Qwen3-32B-AWQ --tp 2` (`kaggle_kernels/*/run.py`;
   the final test runs are `llm-clean2`, `llm-evidence` and `llm-repair`).
-- Surprise track: `python surprise/run_surprise.py draft|core|llm|hybrid` inside a work copy whose `data/dev.jsonl`
-  and `data/test.jsonl` are `surprise/data/*.jsonl` (see the docstring); then
+- Surprise track: first `python surprise/build_surprise_data.py <ST2027>/data/surprise` (builds `surprise/data/*.jsonl`
+  from the organisers' CSVs), then `python surprise/run_surprise.py draft|core|llm|hybrid` inside a work copy whose
+  `data/dev.jsonl` and `data/test.jsonl` are `surprise/data/*.jsonl` (see the docstring); then
   `python surprise/make_surprise_submission.py surprise/results_v2` and `python surprise/card_audit.py`.
 
 Quantised LLM inference is not bit-reproducible; the stored outputs in `preds/` and `surprise/results_v2/` are the
